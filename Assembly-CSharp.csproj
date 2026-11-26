@@ -71,6 +71,7 @@
     <Compile Include="Assets\XLua\Gen\UnityEngine_ResourcesWrap.cs" />
     <Compile Include="Assets\Script\StartSceneCS\PlayerDataManager.cs" />
     <Compile Include="Assets\XLua\Gen\Tutorial_ICalcWrap.cs" />
+    <Compile Include="Assets\Script\Player\PlayerMoveCS.cs" />
     <Compile Include="Assets\插件\UnityExcelImporterX\Example\Scripts\MstItemCategoryEnum.cs" />
     <Compile Include="Assets\XLua\Gen\UnityEngine_ColorWrap.cs" />
     <Compile Include="Assets\XLua\Gen\WrapPusher.cs" />
