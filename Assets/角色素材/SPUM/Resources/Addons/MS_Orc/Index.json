@@ -1,0 +1,385 @@
+{
+    "Name": "MS_Orc",
+    "Path": "Assets/SPUM/Resources/Addons",
+    "Version": "",
+    "CreationDate": "2025-12-04 16:09:49",
+    "SpumAnimationData": [],
+    "SpumTextureData": [
+        {
+            "Name": "Orc_Hair_01",
+            "UnitType": "Unit",
+            "PartType": "Hair",
+            "SubType": "Orc_Hair_01",
+            "PartSubType": "",
+            "Path": "UnitParts/Hair/MS_Orc/Orc_Hair_01"
+        },
+        {
+            "Name": "Orc_Hair_02",
+            "UnitType": "Unit",
+            "PartType": "Hair",
+            "SubType": "Orc_Hair_02",
+            "PartSubType": "",
+            "Path": "UnitParts/Hair/MS_Orc/Orc_Hair_02"
+        },
+        {
+            "Name": "Orc_Hair_03",
+            "UnitType": "Unit",
+            "PartType": "Hair",
+            "SubType": "Orc_Hair_03",
+            "PartSubType": "",
+            "Path": "UnitParts/Hair/MS_Orc/Orc_Hair_03"
+        },
+        {
+            "Name": "Orc_Mouse_01 ",
+            "UnitType": "Unit",
+            "PartType": "FaceHair",
+            "SubType": "Orc_Mouse_01 ",
+            "PartSubType": "",
+            "Path": "UnitParts/FaceHair/MS_Orc/Orc_Mouse_01 "
+        },
+        {
+            "Name": "Orc_Mouse_01",
+            "UnitType": "Unit",
+            "PartType": "FaceHair",
+            "SubType": "Orc_Mouse_01",
+            "PartSubType": "",
+            "Path": "UnitParts/FaceHair/MS_Orc/Orc_Mouse_01"
+        },
+        {
+            "Name": "Orc_Mouse_02",
+            "UnitType": "Unit",
+            "PartType": "FaceHair",
+            "SubType": "Orc_Mouse_02",
+            "PartSubType": "",
+            "Path": "UnitParts/FaceHair/MS_Orc/Orc_Mouse_02"
+        },
+        {
+            "Name": "Orc_Mouse_03",
+            "UnitType": "Unit",
+            "PartType": "FaceHair",
+            "SubType": "Orc_Mouse_03",
+            "PartSubType": "",
+            "Path": "UnitParts/FaceHair/MS_Orc/Orc_Mouse_03"
+        },
+        {
+            "Name": "Orc_Mouse_04",
+            "UnitType": "Unit",
+            "PartType": "FaceHair",
+            "SubType": "Orc_Mouse_04",
+            "PartSubType": "",
+            "Path": "UnitParts/FaceHair/MS_Orc/Orc_Mouse_04"
+        },
+        {
+            "Name": "Orc_Cloth_01",
+            "UnitType": "Unit",
+            "PartType": "Cloth",
+            "SubType": "Body",
+            "PartSubType": "",
+            "Path": "UnitParts/Cloth/MS_Orc/Orc_Cloth_01"
+        },
+        {
+            "Name": "Orc_Cloth_02",
+            "UnitType": "Unit",
+            "PartType": "Cloth",
+            "SubType": "Body",
+            "PartSubType": "",
+            "Path": "UnitParts/Cloth/MS_Orc/Orc_Cloth_02"
+        },
+        {
+            "Name": "Orc_Cloth_03",
+            "UnitType": "Unit",
+            "PartType": "Cloth",
+            "SubType": "Body",
+            "PartSubType": "",
+            "Path": "UnitParts/Cloth/MS_Orc/Orc_Cloth_03"
+        },
+        {
+            "Name": "Orc_Cloth_04",
+            "UnitType": "Unit",
+            "PartType": "Cloth",
+            "SubType": "Body",
+            "PartSubType": "",
+            "Path": "UnitParts/Cloth/MS_Orc/Orc_Cloth_04"
+        },
+        {
+            "Name": "Orc_Cloth_05",
+            "UnitType": "Unit",
+            "PartType": "Cloth",
+            "SubType": "Body",
+            "PartSubType": "",
+            "Path": "UnitParts/Cloth/MS_Orc/Orc_Cloth_05"
+        },
+        {
+            "Name": "Orc_Pant_01",
+            "UnitType": "Unit",
+            "PartType": "Pant",
+            "SubType": "Left",
+            "PartSubType": "",
+            "Path": "UnitParts/Pant/MS_Orc/Orc_Pant_01"
+        },
+        {
+            "Name": "Orc_Pant_01",
+            "UnitType": "Unit",
+            "PartType": "Pant",
+            "SubType": "Right",
+            "PartSubType": "",
+            "Path": "UnitParts/Pant/MS_Orc/Orc_Pant_01"
+        },
+        {
+            "Name": "Orc_Pant_02",
+            "UnitType": "Unit",
+            "PartType": "Pant",
+            "SubType": "Left",
+            "PartSubType": "",
+            "Path": "UnitParts/Pant/MS_Orc/Orc_Pant_02"
+        },
+        {
+            "Name": "Orc_Pant_02",
+            "UnitType": "Unit",
+            "PartType": "Pant",
+            "SubType": "Right",
+            "PartSubType": "",
+            "Path": "UnitParts/Pant/MS_Orc/Orc_Pant_02"
+        },
+        {
+            "Name": "Orc_Pant_03",
+            "UnitType": "Unit",
+            "PartType": "Pant",
+            "SubType": "Left",
+            "PartSubType": "",
+            "Path": "UnitParts/Pant/MS_Orc/Orc_Pant_03"
+        },
+        {
+            "Name": "Orc_Pant_03",
+            "UnitType": "Unit",
+            "PartType": "Pant",
+            "SubType": "Right",
+            "PartSubType": "",
+            "Path": "UnitParts/Pant/MS_Orc/Orc_Pant_03"
+        },
+        {
+            "Name": "Orc_Pant_04",
+            "UnitType": "Unit",
+            "PartType": "Pant",
+            "SubType": "Left",
+            "PartSubType": "",
+            "Path": "UnitParts/Pant/MS_Orc/Orc_Pant_04"
+        },
+        {
+            "Name": "Orc_Pant_04",
+            "UnitType": "Unit",
+            "PartType": "Pant",
+            "SubType": "Right",
+            "PartSubType": "",
+            "Path": "UnitParts/Pant/MS_Orc/Orc_Pant_04"
+        },
+        {
+            "Name": "Orc_Helmet_02",
+            "UnitType": "Unit",
+            "PartType": "Helmet",
+            "SubType": "Orc_Helmet_02",
+            "PartSubType": "",
+            "Path": "UnitParts/Helmet/MS_Orc/Orc_Helmet_02"
+        },
+        {
+            "Name": "Orc_Helmet_03",
+            "UnitType": "Unit",
+            "PartType": "Helmet",
+            "SubType": "Orc_Helmet_03",
+            "PartSubType": "",
+            "Path": "UnitParts/Helmet/MS_Orc/Orc_Helmet_03"
+        },
+        {
+            "Name": "Orc_Helmet_04",
+            "UnitType": "Unit",
+            "PartType": "Helmet",
+            "SubType": "Orc_Helmet_04",
+            "PartSubType": "",
+            "Path": "UnitParts/Helmet/MS_Orc/Orc_Helmet_04"
+        },
+        {
+            "Name": "Orc_Helmet_05",
+            "UnitType": "Unit",
+            "PartType": "Helmet",
+            "SubType": "Orc_Helmet_05",
+            "PartSubType": "",
+            "Path": "UnitParts/Helmet/MS_Orc/Orc_Helmet_05"
+        },
+        {
+            "Name": "Orc_Helmet_06",
+            "UnitType": "Unit",
+            "PartType": "Helmet",
+            "SubType": "Orc_Helmet_06",
+            "PartSubType": "",
+            "Path": "UnitParts/Helmet/MS_Orc/Orc_Helmet_06"
+        },
+        {
+            "Name": "Orc_Armor_01",
+            "UnitType": "Unit",
+            "PartType": "Armor",
+            "SubType": "Body",
+            "PartSubType": "",
+            "Path": "UnitParts/Armor/MS_Orc/Orc_Armor_01"
+        },
+        {
+            "Name": "Orc_Armor_01",
+            "UnitType": "Unit",
+            "PartType": "Armor",
+            "SubType": "Left",
+            "PartSubType": "",
+            "Path": "UnitParts/Armor/MS_Orc/Orc_Armor_01"
+        },
+        {
+            "Name": "Orc_Armor_02",
+            "UnitType": "Unit",
+            "PartType": "Armor",
+            "SubType": "Body",
+            "PartSubType": "",
+            "Path": "UnitParts/Armor/MS_Orc/Orc_Armor_02"
+        },
+        {
+            "Name": "Orc_Armor_02",
+            "UnitType": "Unit",
+            "PartType": "Armor",
+            "SubType": "Left",
+            "PartSubType": "",
+            "Path": "UnitParts/Armor/MS_Orc/Orc_Armor_02"
+        },
+        {
+            "Name": "Orc_Armor_02",
+            "UnitType": "Unit",
+            "PartType": "Armor",
+            "SubType": "Right",
+            "PartSubType": "",
+            "Path": "UnitParts/Armor/MS_Orc/Orc_Armor_02"
+        },
+        {
+            "Name": "Orc_Armor_03",
+            "UnitType": "Unit",
+            "PartType": "Armor",
+            "SubType": "Body",
+            "PartSubType": "",
+            "Path": "UnitParts/Armor/MS_Orc/Orc_Armor_03"
+        },
+        {
+            "Name": "Orc_Armor_03",
+            "UnitType": "Unit",
+            "PartType": "Armor",
+            "SubType": "Left",
+            "PartSubType": "",
+            "Path": "UnitParts/Armor/MS_Orc/Orc_Armor_03"
+        },
+        {
+            "Name": "Orc_Armor_04",
+            "UnitType": "Unit",
+            "PartType": "Armor",
+            "SubType": "Body",
+            "PartSubType": "",
+            "Path": "UnitParts/Armor/MS_Orc/Orc_Armor_04"
+        },
+        {
+            "Name": "Orc_Weapon_05",
+            "UnitType": "Unit",
+            "PartType": "Weapons",
+            "SubType": "Orc_Weapon_05",
+            "PartSubType": "Sword",
+            "Path": "UnitParts/Weapons/Sword/MS_Orc/Orc_Weapon_05"
+        },
+        {
+            "Name": "Orc_Weapon_02",
+            "UnitType": "Unit",
+            "PartType": "Weapons",
+            "SubType": "Orc_Weapon_02",
+            "PartSubType": "Axe",
+            "Path": "UnitParts/Weapons/Axe/MS_Orc/Orc_Weapon_02"
+        },
+        {
+            "Name": "Orc_Weapon_06",
+            "UnitType": "Unit",
+            "PartType": "Weapons",
+            "SubType": "Orc_Weapon_06",
+            "PartSubType": "Axe",
+            "Path": "UnitParts/Weapons/Axe/MS_Orc/Orc_Weapon_06"
+        },
+        {
+            "Name": "Orc_Weapon_07",
+            "UnitType": "Unit",
+            "PartType": "Weapons",
+            "SubType": "Orc_Weapon_07",
+            "PartSubType": "Axe",
+            "Path": "UnitParts/Weapons/Axe/MS_Orc/Orc_Weapon_07"
+        },
+        {
+            "Name": "Orc_Weapon_03",
+            "UnitType": "Unit",
+            "PartType": "Weapons",
+            "SubType": "Orc_Weapon_03",
+            "PartSubType": "Bow",
+            "Path": "UnitParts/Weapons/Bow/MS_Orc/Orc_Weapon_03"
+        },
+        {
+            "Name": "Orc_Shield_01",
+            "UnitType": "Unit",
+            "PartType": "Weapons",
+            "SubType": "Orc_Shield_01",
+            "PartSubType": "Shield",
+            "Path": "UnitParts/Weapons/Shield/MS_Orc/Orc_Shield_01"
+        },
+        {
+            "Name": "Orc_Weapon_04",
+            "UnitType": "Unit",
+            "PartType": "Weapons",
+            "SubType": "Orc_Weapon_04",
+            "PartSubType": "Wand",
+            "Path": "UnitParts/Weapons/Wand/MS_Orc/Orc_Weapon_04"
+        },
+        {
+            "Name": "Orc_Weapon_08",
+            "UnitType": "Unit",
+            "PartType": "Weapons",
+            "SubType": "Orc_Weapon_08",
+            "PartSubType": "Wand",
+            "Path": "UnitParts/Weapons/Wand/MS_Orc/Orc_Weapon_08"
+        },
+        {
+            "Name": "Orc_Weapon_09",
+            "UnitType": "Unit",
+            "PartType": "Weapons",
+            "SubType": "Orc_Weapon_09",
+            "PartSubType": "Wand",
+            "Path": "UnitParts/Weapons/Wand/MS_Orc/Orc_Weapon_09"
+        },
+        {
+            "Name": "Orc_Weapon_01",
+            "UnitType": "Unit",
+            "PartType": "Weapons",
+            "SubType": "Orc_Weapon_01",
+            "PartSubType": "Mace",
+            "Path": "UnitParts/Weapons/Mace/MS_Orc/Orc_Weapon_01"
+        },
+        {
+            "Name": "Orc_Back_01",
+            "UnitType": "Unit",
+            "PartType": "Back",
+            "SubType": "Orc_Back_01",
+            "PartSubType": "",
+            "Path": "UnitParts/Back/MS_Orc/Orc_Back_01"
+        },
+        {
+            "Name": "Orc_Back_02",
+            "UnitType": "Unit",
+            "PartType": "Back",
+            "SubType": "Orc_Back_02",
+            "PartSubType": "",
+            "Path": "UnitParts/Back/MS_Orc/Orc_Back_02"
+        },
+        {
+            "Name": "Orc_Back_03",
+            "UnitType": "Unit",
+            "PartType": "Back",
+            "SubType": "Orc_Back_03",
+            "PartSubType": "",
+            "Path": "UnitParts/Back/MS_Orc/Orc_Back_03"
+        }
+    ]
+}

@@ -1,0 +1,75 @@
+{
+  "source": "C:\\Users\\esr\\Downloads\\已生成图像 1 (2).png",
+  "notes": [
+    "This atlas is extracted from a flattened design image, so text and artwork remain baked into extracted panels.",
+    "Use the individual transparent PNG files when you want direct Unity sprites, or slice star_frost_card_atlas.png using these rects."
+  ],
+  "atlas": {
+    "texture": "star_frost_card_atlas.png",
+    "coordinateSpace": "top-left pixels",
+    "sprites": {
+      "full_card_transparent": {
+        "x": 24,
+        "y": 24,
+        "width": 1060,
+        "height": 1484
+      },
+      "top_art_panel": {
+        "x": 1112,
+        "y": 24,
+        "width": 902,
+        "height": 780
+      },
+      "effect_panel_with_text": {
+        "x": 1112,
+        "y": 836,
+        "width": 902,
+        "height": 408
+      },
+      "title_bar_with_text": {
+        "x": 24,
+        "y": 1536,
+        "width": 902,
+        "height": 148
+      },
+      "cost_badge_with_number": {
+        "x": 958,
+        "y": 1536,
+        "width": 254,
+        "height": 258
+      },
+      "top_right_corner_ornament": {
+        "x": 1240,
+        "y": 1280,
+        "width": 185,
+        "height": 146
+      },
+      "bottom_left_corner_ornament": {
+        "x": 1452,
+        "y": 1280,
+        "width": 202,
+        "height": 198
+      },
+      "bottom_right_corner_ornament": {
+        "x": 1684,
+        "y": 1280,
+        "width": 192,
+        "height": 198
+      },
+      "bottom_center_gem": {
+        "x": 958,
+        "y": 1824,
+        "width": 215,
+        "height": 140
+      }
+    }
+  },
+  "recommendedUnityImport": {
+    "textureType": "Sprite (2D and UI)",
+    "spriteMode": "Multiple",
+    "maxSize": 2048,
+    "alphaIsTransparency": true,
+    "filterMode": "Bilinear",
+    "compression": "None for prototype, High Quality for production"
+  }
+}

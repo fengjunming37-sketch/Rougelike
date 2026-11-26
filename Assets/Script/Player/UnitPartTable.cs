@@ -1,0 +1,155 @@
+using System.Collections.Generic;
+using UnityEngine;
+
+/// <summary>
+/// 换装部件表：每个部件 Sprite 对应一个固定的数字 ID。
+/// 资产位置：Resources/UnitPartTable.asset（由 Tools/Unit/生成部件表 重新生成）
+///
+/// ID 采用"分类区间"：
+///   Body 1000 / Hair 2000 / Eyes 3000 / FaceHair 4000 / Cloth 5000
+///   Pant 6000 / Helmet 7000 / Armor 8000 / Back 9000
+///   Weapons/Sword 10000 / Axe 10500 / Bow 11000 / Shield 11500
+///   Spear 12000 / Wand 12500 / Hammer 13000 / Dagger 13500
+///   Mace 14000 / Others 14500 / Mount/Body 20000
+/// </summary>
+[CreateAssetMenu(fileName = "UnitPartTable", menuName = "Unit/部件表")]
+public class UnitPartTable : ScriptableObject
+{
+    [System.Serializable]
+    public class Entry
+    {
+        public int id;            // 数字 ID（存档只存这个）
+        public string name;       // Sprite 名
+        public string path;       // Resources 相对路径（不含扩展名）
+        public string category;   // Body / Hair / ... / Weapons/Sword
+        public string pack;       // ChosunSet / Elf / Legacy ...
+    }
+
+    public List<Entry> entries = new List<Entry>();
+
+    private Dictionary<int, Entry> byId;
+    private Dictionary<string, Entry> byPath;
+    private Dictionary<int, Sprite> spriteCache;
+
+    private static UnitPartTable instance;
+
+    public static UnitPartTable Instance
+    {
+        get
+        {
+            if (instance == null)
+            {
+                instance = Resources.Load<UnitPartTable>("UnitPartTable");
+                if (instance != null) instance.BuildIndex();
+            }
+            return instance;
+        }
+    }
+
+    private void OnEnable()
+    {
+        BuildIndex();
+    }
+
+    /// <summary>重建 ID / 路径索引。</summary>
+    public void BuildIndex()
+    {
+        if (entries == null) entries = new List<Entry>();
+
+        byId = new Dictionary<int, Entry>(entries.Count);
+        byPath = new Dictionary<string, Entry>(entries.Count);
+        spriteCache = new Dictionary<int, Sprite>(entries.Count);
+
+        for (int i = 0; i < entries.Count; i++)
+        {
+            Entry e = entries[i];
+            if (e == null) continue;
+
+            if (!byId.ContainsKey(e.id)) byId.Add(e.id, e);
+            if (!string.IsNullOrEmpty(e.path) && !byPath.ContainsKey(e.path)) byPath.Add(e.path, e);
+        }
+    }
+
+    /// <summary>按数字 ID 取条目。</summary>
+    public Entry GetEntry(int id)
+    {
+        if (byId == null) BuildIndex();
+        Entry e;
+        return byId.TryGetValue(id, out e) ? e : null;
+    }
+
+    /// <summary>按 Resources 路径取条目。</summary>
+    public Entry FindByPath(string path)
+    {
+        if (byPath == null) BuildIndex();
+        Entry e;
+        return (!string.IsNullOrEmpty(path) && byPath.TryGetValue(path, out e)) ? e : null;
+    }
+
+    /// <summary>按数字 ID 取 Sprite（带缓存）。</summary>
+    public Sprite GetSprite(int id)
+    {
+        Entry e = GetEntry(id);
+        return e == null ? null : GetSprite(e);
+    }
+
+    /// <summary>取条目对应的 Sprite（带缓存）。</summary>
+    public Sprite GetSprite(Entry e)
+    {
+        if (e == null || string.IsNullOrEmpty(e.path)) return null;
+        if (spriteCache == null) spriteCache = new Dictionary<int, Sprite>();
+
+        Sprite sprite;
+        if (spriteCache.TryGetValue(e.id, out sprite)) return sprite;
+
+        sprite = Resources.Load<Sprite>(e.path);
+        if (sprite == null)
+            Debug.LogWarning("UnitPartTable: 找不到 Sprite " + e.path + "（id=" + e.id + "）");
+
+        spriteCache[e.id] = sprite;
+        return sprite;
+    }
+
+    /// <summary>取某个分类下的所有条目。</summary>
+    public List<Entry> GetCategory(string category)
+    {
+        List<Entry> list = new List<Entry>();
+        if (string.IsNullOrEmpty(category)) return list;
+
+        for (int i = 0; i < entries.Count; i++)
+        {
+            Entry e = entries[i];
+            if (e != null && e.category == category) list.Add(e);
+        }
+        return list;
+    }
+
+    /// <summary>取某分类的起始 ID（区间判断用）。</summary>
+    public static int GetCategoryBase(string category)
+    {
+        switch (category)
+        {
+            case "Body": return 1000;
+            case "Hair": return 2000;
+            case "Eyes": return 3000;
+            case "FaceHair": return 4000;
+            case "Cloth": return 5000;
+            case "Pant": return 6000;
+            case "Helmet": return 7000;
+            case "Armor": return 8000;
+            case "Back": return 9000;
+            case "Weapons/Sword": return 10000;
+            case "Weapons/Axe": return 10500;
+            case "Weapons/Bow": return 11000;
+            case "Weapons/Shield": return 11500;
+            case "Weapons/Spear": return 12000;
+            case "Weapons/Wand": return 12500;
+            case "Weapons/Hammer": return 13000;
+            case "Weapons/Dagger": return 13500;
+            case "Weapons/Mace": return 14000;
+            case "Weapons/Others": return 14500;
+            case "Mount/Body": return 20000;
+            default: return 30000;
+        }
+    }
+}

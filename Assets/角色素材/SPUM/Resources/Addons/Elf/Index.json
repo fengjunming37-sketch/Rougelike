@@ -1,0 +1,1745 @@
+{
+    "Name": "Elf",
+    "Path": "Assets/SPUM/Resources/Addons",
+    "Version": "",
+    "CreationDate": "2025-12-04 16:09:48",
+    "SpumAnimationData": [],
+    "SpumTextureData": [
+        {
+            "Name": "New_Elf_1",
+            "UnitType": "Unit",
+            "PartType": "Body",
+            "SubType": "Arm_L",
+            "PartSubType": "",
+            "Path": "UnitParts/Body/Elf/New_Elf_1"
+        },
+        {
+            "Name": "New_Elf_1",
+            "UnitType": "Unit",
+            "PartType": "Body",
+            "SubType": "Arm_R",
+            "PartSubType": "",
+            "Path": "UnitParts/Body/Elf/New_Elf_1"
+        },
+        {
+            "Name": "New_Elf_1",
+            "UnitType": "Unit",
+            "PartType": "Body",
+            "SubType": "Body",
+            "PartSubType": "",
+            "Path": "UnitParts/Body/Elf/New_Elf_1"
+        },
+        {
+            "Name": "New_Elf_1",
+            "UnitType": "Unit",
+            "PartType": "Body",
+            "SubType": "Foot_L",
+            "PartSubType": "",
+            "Path": "UnitParts/Body/Elf/New_Elf_1"
+        },
+        {
+            "Name": "New_Elf_1",
+            "UnitType": "Unit",
+            "PartType": "Body",
+            "SubType": "Foot_R",
+            "PartSubType": "",
+            "Path": "UnitParts/Body/Elf/New_Elf_1"
+        },
+        {
+            "Name": "New_Elf_1",
+            "UnitType": "Unit",
+            "PartType": "Body",
+            "SubType": "Head",
+            "PartSubType": "",
+            "Path": "UnitParts/Body/Elf/New_Elf_1"
+        },
+        {
+            "Name": "New_Elf_2",
+            "UnitType": "Unit",
+            "PartType": "Body",
+            "SubType": "Arm_L",
+            "PartSubType": "",
+            "Path": "UnitParts/Body/Elf/New_Elf_2"
+        },
+        {
+            "Name": "New_Elf_2",
+            "UnitType": "Unit",
+            "PartType": "Body",
+            "SubType": "Arm_R",
+            "PartSubType": "",
+            "Path": "UnitParts/Body/Elf/New_Elf_2"
+        },
+        {
+            "Name": "New_Elf_2",
+            "UnitType": "Unit",
+            "PartType": "Body",
+            "SubType": "Body",
+            "PartSubType": "",
+            "Path": "UnitParts/Body/Elf/New_Elf_2"
+        },
+        {
+            "Name": "New_Elf_2",
+            "UnitType": "Unit",
+            "PartType": "Body",
+            "SubType": "Foot_L",
+            "PartSubType": "",
+            "Path": "UnitParts/Body/Elf/New_Elf_2"
+        },
+        {
+            "Name": "New_Elf_2",
+            "UnitType": "Unit",
+            "PartType": "Body",
+            "SubType": "Foot_R",
+            "PartSubType": "",
+            "Path": "UnitParts/Body/Elf/New_Elf_2"
+        },
+        {
+            "Name": "New_Elf_2",
+            "UnitType": "Unit",
+            "PartType": "Body",
+            "SubType": "Head",
+            "PartSubType": "",
+            "Path": "UnitParts/Body/Elf/New_Elf_2"
+        },
+        {
+            "Name": "Elf_Hair_01",
+            "UnitType": "Unit",
+            "PartType": "Hair",
+            "SubType": "Elf_Hair_01",
+            "PartSubType": "",
+            "Path": "UnitParts/Hair/Elf/Elf_Hair_01"
+        },
+        {
+            "Name": "Elf_Hair_02",
+            "UnitType": "Unit",
+            "PartType": "Hair",
+            "SubType": "Elf_Hair_02",
+            "PartSubType": "",
+            "Path": "UnitParts/Hair/Elf/Elf_Hair_02"
+        },
+        {
+            "Name": "Elf_Hair_03",
+            "UnitType": "Unit",
+            "PartType": "Hair",
+            "SubType": "Elf_Hair_03",
+            "PartSubType": "",
+            "Path": "UnitParts/Hair/Elf/Elf_Hair_03"
+        },
+        {
+            "Name": "Elf_Hair_04",
+            "UnitType": "Unit",
+            "PartType": "Hair",
+            "SubType": "Elf_Hair_04",
+            "PartSubType": "",
+            "Path": "UnitParts/Hair/Elf/Elf_Hair_04"
+        },
+        {
+            "Name": "Elf_Hair_05",
+            "UnitType": "Unit",
+            "PartType": "Hair",
+            "SubType": "Elf_Hair_05",
+            "PartSubType": "",
+            "Path": "UnitParts/Hair/Elf/Elf_Hair_05"
+        },
+        {
+            "Name": "Elf_Hair_06",
+            "UnitType": "Unit",
+            "PartType": "Hair",
+            "SubType": "Elf_Hair_06",
+            "PartSubType": "",
+            "Path": "UnitParts/Hair/Elf/Elf_Hair_06"
+        },
+        {
+            "Name": "Elf_Hair_07",
+            "UnitType": "Unit",
+            "PartType": "Hair",
+            "SubType": "Elf_Hair_07",
+            "PartSubType": "",
+            "Path": "UnitParts/Hair/Elf/Elf_Hair_07"
+        },
+        {
+            "Name": "Elf_Cloth_01",
+            "UnitType": "Unit",
+            "PartType": "Cloth",
+            "SubType": "Body",
+            "PartSubType": "",
+            "Path": "UnitParts/Cloth/Elf/Elf_Cloth_01"
+        },
+        {
+            "Name": "Elf_Cloth_01",
+            "UnitType": "Unit",
+            "PartType": "Cloth",
+            "SubType": "Left",
+            "PartSubType": "",
+            "Path": "UnitParts/Cloth/Elf/Elf_Cloth_01"
+        },
+        {
+            "Name": "Elf_Cloth_01",
+            "UnitType": "Unit",
+            "PartType": "Cloth",
+            "SubType": "Right",
+            "PartSubType": "",
+            "Path": "UnitParts/Cloth/Elf/Elf_Cloth_01"
+        },
+        {
+            "Name": "Elf_Cloth_02",
+            "UnitType": "Unit",
+            "PartType": "Cloth",
+            "SubType": "Body",
+            "PartSubType": "",
+            "Path": "UnitParts/Cloth/Elf/Elf_Cloth_02"
+        },
+        {
+            "Name": "Elf_Cloth_02",
+            "UnitType": "Unit",
+            "PartType": "Cloth",
+            "SubType": "Left",
+            "PartSubType": "",
+            "Path": "UnitParts/Cloth/Elf/Elf_Cloth_02"
+        },
+        {
+            "Name": "Elf_Cloth_02",
+            "UnitType": "Unit",
+            "PartType": "Cloth",
+            "SubType": "Right",
+            "PartSubType": "",
+            "Path": "UnitParts/Cloth/Elf/Elf_Cloth_02"
+        },
+        {
+            "Name": "Elf_Cloth_03",
+            "UnitType": "Unit",
+            "PartType": "Cloth",
+            "SubType": "Body",
+            "PartSubType": "",
+            "Path": "UnitParts/Cloth/Elf/Elf_Cloth_03"
+        },
+        {
+            "Name": "Elf_Cloth_03",
+            "UnitType": "Unit",
+            "PartType": "Cloth",
+            "SubType": "Left",
+            "PartSubType": "",
+            "Path": "UnitParts/Cloth/Elf/Elf_Cloth_03"
+        },
+        {
+            "Name": "Elf_Cloth_03",
+            "UnitType": "Unit",
+            "PartType": "Cloth",
+            "SubType": "Right",
+            "PartSubType": "",
+            "Path": "UnitParts/Cloth/Elf/Elf_Cloth_03"
+        },
+        {
+            "Name": "Elf_Cloth_04",
+            "UnitType": "Unit",
+            "PartType": "Cloth",
+            "SubType": "Body",
+            "PartSubType": "",
+            "Path": "UnitParts/Cloth/Elf/Elf_Cloth_04"
+        },
+        {
+            "Name": "Elf_Cloth_04",
+            "UnitType": "Unit",
+            "PartType": "Cloth",
+            "SubType": "Left",
+            "PartSubType": "",
+            "Path": "UnitParts/Cloth/Elf/Elf_Cloth_04"
+        },
+        {
+            "Name": "Elf_Cloth_04",
+            "UnitType": "Unit",
+            "PartType": "Cloth",
+            "SubType": "Right",
+            "PartSubType": "",
+            "Path": "UnitParts/Cloth/Elf/Elf_Cloth_04"
+        },
+        {
+            "Name": "Elf_Cloth_05",
+            "UnitType": "Unit",
+            "PartType": "Cloth",
+            "SubType": "Body",
+            "PartSubType": "",
+            "Path": "UnitParts/Cloth/Elf/Elf_Cloth_05"
+        },
+        {
+            "Name": "Elf_Cloth_05",
+            "UnitType": "Unit",
+            "PartType": "Cloth",
+            "SubType": "Left",
+            "PartSubType": "",
+            "Path": "UnitParts/Cloth/Elf/Elf_Cloth_05"
+        },
+        {
+            "Name": "Elf_Cloth_05",
+            "UnitType": "Unit",
+            "PartType": "Cloth",
+            "SubType": "Right",
+            "PartSubType": "",
+            "Path": "UnitParts/Cloth/Elf/Elf_Cloth_05"
+        },
+        {
+            "Name": "Elf_Cloth_06",
+            "UnitType": "Unit",
+            "PartType": "Cloth",
+            "SubType": "Body",
+            "PartSubType": "",
+            "Path": "UnitParts/Cloth/Elf/Elf_Cloth_06"
+        },
+        {
+            "Name": "Elf_Cloth_06",
+            "UnitType": "Unit",
+            "PartType": "Cloth",
+            "SubType": "Left",
+            "PartSubType": "",
+            "Path": "UnitParts/Cloth/Elf/Elf_Cloth_06"
+        },
+        {
+            "Name": "Elf_Cloth_06",
+            "UnitType": "Unit",
+            "PartType": "Cloth",
+            "SubType": "Right",
+            "PartSubType": "",
+            "Path": "UnitParts/Cloth/Elf/Elf_Cloth_06"
+        },
+        {
+            "Name": "Elf_Cloth_07",
+            "UnitType": "Unit",
+            "PartType": "Cloth",
+            "SubType": "Body",
+            "PartSubType": "",
+            "Path": "UnitParts/Cloth/Elf/Elf_Cloth_07"
+        },
+        {
+            "Name": "Elf_Cloth_07",
+            "UnitType": "Unit",
+            "PartType": "Cloth",
+            "SubType": "Left",
+            "PartSubType": "",
+            "Path": "UnitParts/Cloth/Elf/Elf_Cloth_07"
+        },
+        {
+            "Name": "Elf_Cloth_07",
+            "UnitType": "Unit",
+            "PartType": "Cloth",
+            "SubType": "Right",
+            "PartSubType": "",
+            "Path": "UnitParts/Cloth/Elf/Elf_Cloth_07"
+        },
+        {
+            "Name": "Elf_Cloth_08",
+            "UnitType": "Unit",
+            "PartType": "Cloth",
+            "SubType": "Body",
+            "PartSubType": "",
+            "Path": "UnitParts/Cloth/Elf/Elf_Cloth_08"
+        },
+        {
+            "Name": "Elf_Cloth_08",
+            "UnitType": "Unit",
+            "PartType": "Cloth",
+            "SubType": "Left",
+            "PartSubType": "",
+            "Path": "UnitParts/Cloth/Elf/Elf_Cloth_08"
+        },
+        {
+            "Name": "Elf_Cloth_08",
+            "UnitType": "Unit",
+            "PartType": "Cloth",
+            "SubType": "Right",
+            "PartSubType": "",
+            "Path": "UnitParts/Cloth/Elf/Elf_Cloth_08"
+        },
+        {
+            "Name": "Elf_Cloth_09",
+            "UnitType": "Unit",
+            "PartType": "Cloth",
+            "SubType": "Body",
+            "PartSubType": "",
+            "Path": "UnitParts/Cloth/Elf/Elf_Cloth_09"
+        },
+        {
+            "Name": "Elf_Cloth_09",
+            "UnitType": "Unit",
+            "PartType": "Cloth",
+            "SubType": "Left",
+            "PartSubType": "",
+            "Path": "UnitParts/Cloth/Elf/Elf_Cloth_09"
+        },
+        {
+            "Name": "Elf_Cloth_09",
+            "UnitType": "Unit",
+            "PartType": "Cloth",
+            "SubType": "Right",
+            "PartSubType": "",
+            "Path": "UnitParts/Cloth/Elf/Elf_Cloth_09"
+        },
+        {
+            "Name": "Elf_Cloth_10",
+            "UnitType": "Unit",
+            "PartType": "Cloth",
+            "SubType": "Body",
+            "PartSubType": "",
+            "Path": "UnitParts/Cloth/Elf/Elf_Cloth_10"
+        },
+        {
+            "Name": "Elf_Cloth_11",
+            "UnitType": "Unit",
+            "PartType": "Cloth",
+            "SubType": "Body",
+            "PartSubType": "",
+            "Path": "UnitParts/Cloth/Elf/Elf_Cloth_11"
+        },
+        {
+            "Name": "Elf_Cloth_11",
+            "UnitType": "Unit",
+            "PartType": "Cloth",
+            "SubType": "Left",
+            "PartSubType": "",
+            "Path": "UnitParts/Cloth/Elf/Elf_Cloth_11"
+        },
+        {
+            "Name": "Elf_Cloth_11",
+            "UnitType": "Unit",
+            "PartType": "Cloth",
+            "SubType": "Right",
+            "PartSubType": "",
+            "Path": "UnitParts/Cloth/Elf/Elf_Cloth_11"
+        },
+        {
+            "Name": "Elf_Cloth_12",
+            "UnitType": "Unit",
+            "PartType": "Cloth",
+            "SubType": "Body",
+            "PartSubType": "",
+            "Path": "UnitParts/Cloth/Elf/Elf_Cloth_12"
+        },
+        {
+            "Name": "Elf_Cloth_12",
+            "UnitType": "Unit",
+            "PartType": "Cloth",
+            "SubType": "Left",
+            "PartSubType": "",
+            "Path": "UnitParts/Cloth/Elf/Elf_Cloth_12"
+        },
+        {
+            "Name": "Elf_Cloth_12",
+            "UnitType": "Unit",
+            "PartType": "Cloth",
+            "SubType": "Right",
+            "PartSubType": "",
+            "Path": "UnitParts/Cloth/Elf/Elf_Cloth_12"
+        },
+        {
+            "Name": "Elf_Cloth_13",
+            "UnitType": "Unit",
+            "PartType": "Cloth",
+            "SubType": "Body",
+            "PartSubType": "",
+            "Path": "UnitParts/Cloth/Elf/Elf_Cloth_13"
+        },
+        {
+            "Name": "Elf_Cloth_13",
+            "UnitType": "Unit",
+            "PartType": "Cloth",
+            "SubType": "Left",
+            "PartSubType": "",
+            "Path": "UnitParts/Cloth/Elf/Elf_Cloth_13"
+        },
+        {
+            "Name": "Elf_Cloth_13",
+            "UnitType": "Unit",
+            "PartType": "Cloth",
+            "SubType": "Right",
+            "PartSubType": "",
+            "Path": "UnitParts/Cloth/Elf/Elf_Cloth_13"
+        },
+        {
+            "Name": "Elf_Cloth_14",
+            "UnitType": "Unit",
+            "PartType": "Cloth",
+            "SubType": "Body",
+            "PartSubType": "",
+            "Path": "UnitParts/Cloth/Elf/Elf_Cloth_14"
+        },
+        {
+            "Name": "Elf_Cloth_14",
+            "UnitType": "Unit",
+            "PartType": "Cloth",
+            "SubType": "Left",
+            "PartSubType": "",
+            "Path": "UnitParts/Cloth/Elf/Elf_Cloth_14"
+        },
+        {
+            "Name": "Elf_Cloth_15",
+            "UnitType": "Unit",
+            "PartType": "Cloth",
+            "SubType": "Body",
+            "PartSubType": "",
+            "Path": "UnitParts/Cloth/Elf/Elf_Cloth_15"
+        },
+        {
+            "Name": "Elf_Cloth_15",
+            "UnitType": "Unit",
+            "PartType": "Cloth",
+            "SubType": "Left",
+            "PartSubType": "",
+            "Path": "UnitParts/Cloth/Elf/Elf_Cloth_15"
+        },
+        {
+            "Name": "Elf_Cloth_15",
+            "UnitType": "Unit",
+            "PartType": "Cloth",
+            "SubType": "Right",
+            "PartSubType": "",
+            "Path": "UnitParts/Cloth/Elf/Elf_Cloth_15"
+        },
+        {
+            "Name": "Elf_Cloth_16",
+            "UnitType": "Unit",
+            "PartType": "Cloth",
+            "SubType": "Body",
+            "PartSubType": "",
+            "Path": "UnitParts/Cloth/Elf/Elf_Cloth_16"
+        },
+        {
+            "Name": "Elf_Cloth_16",
+            "UnitType": "Unit",
+            "PartType": "Cloth",
+            "SubType": "Left",
+            "PartSubType": "",
+            "Path": "UnitParts/Cloth/Elf/Elf_Cloth_16"
+        },
+        {
+            "Name": "Elf_Cloth_16",
+            "UnitType": "Unit",
+            "PartType": "Cloth",
+            "SubType": "Right",
+            "PartSubType": "",
+            "Path": "UnitParts/Cloth/Elf/Elf_Cloth_16"
+        },
+        {
+            "Name": "Elf_Cloth_17",
+            "UnitType": "Unit",
+            "PartType": "Cloth",
+            "SubType": "Body",
+            "PartSubType": "",
+            "Path": "UnitParts/Cloth/Elf/Elf_Cloth_17"
+        },
+        {
+            "Name": "Elf_Cloth_17",
+            "UnitType": "Unit",
+            "PartType": "Cloth",
+            "SubType": "Left",
+            "PartSubType": "",
+            "Path": "UnitParts/Cloth/Elf/Elf_Cloth_17"
+        },
+        {
+            "Name": "Elf_Cloth_17",
+            "UnitType": "Unit",
+            "PartType": "Cloth",
+            "SubType": "Right",
+            "PartSubType": "",
+            "Path": "UnitParts/Cloth/Elf/Elf_Cloth_17"
+        },
+        {
+            "Name": "Elf_Cloth_18",
+            "UnitType": "Unit",
+            "PartType": "Cloth",
+            "SubType": "Body",
+            "PartSubType": "",
+            "Path": "UnitParts/Cloth/Elf/Elf_Cloth_18"
+        },
+        {
+            "Name": "Elf_Cloth_18",
+            "UnitType": "Unit",
+            "PartType": "Cloth",
+            "SubType": "Left",
+            "PartSubType": "",
+            "Path": "UnitParts/Cloth/Elf/Elf_Cloth_18"
+        },
+        {
+            "Name": "Elf_Cloth_18",
+            "UnitType": "Unit",
+            "PartType": "Cloth",
+            "SubType": "Right",
+            "PartSubType": "",
+            "Path": "UnitParts/Cloth/Elf/Elf_Cloth_18"
+        },
+        {
+            "Name": "Elf_Cloth_19",
+            "UnitType": "Unit",
+            "PartType": "Cloth",
+            "SubType": "Body",
+            "PartSubType": "",
+            "Path": "UnitParts/Cloth/Elf/Elf_Cloth_19"
+        },
+        {
+            "Name": "Elf_Cloth_19",
+            "UnitType": "Unit",
+            "PartType": "Cloth",
+            "SubType": "Left",
+            "PartSubType": "",
+            "Path": "UnitParts/Cloth/Elf/Elf_Cloth_19"
+        },
+        {
+            "Name": "Elf_Cloth_19",
+            "UnitType": "Unit",
+            "PartType": "Cloth",
+            "SubType": "Right",
+            "PartSubType": "",
+            "Path": "UnitParts/Cloth/Elf/Elf_Cloth_19"
+        },
+        {
+            "Name": "Elf_Cloth_20",
+            "UnitType": "Unit",
+            "PartType": "Cloth",
+            "SubType": "Body",
+            "PartSubType": "",
+            "Path": "UnitParts/Cloth/Elf/Elf_Cloth_20"
+        },
+        {
+            "Name": "Elf_Cloth_20",
+            "UnitType": "Unit",
+            "PartType": "Cloth",
+            "SubType": "Left",
+            "PartSubType": "",
+            "Path": "UnitParts/Cloth/Elf/Elf_Cloth_20"
+        },
+        {
+            "Name": "Elf_Cloth_20",
+            "UnitType": "Unit",
+            "PartType": "Cloth",
+            "SubType": "Right",
+            "PartSubType": "",
+            "Path": "UnitParts/Cloth/Elf/Elf_Cloth_20"
+        },
+        {
+            "Name": "Elf_Pant_01",
+            "UnitType": "Unit",
+            "PartType": "Pant",
+            "SubType": "Left",
+            "PartSubType": "",
+            "Path": "UnitParts/Pant/Elf/Elf_Pant_01"
+        },
+        {
+            "Name": "Elf_Pant_01",
+            "UnitType": "Unit",
+            "PartType": "Pant",
+            "SubType": "Right",
+            "PartSubType": "",
+            "Path": "UnitParts/Pant/Elf/Elf_Pant_01"
+        },
+        {
+            "Name": "Elf_Pant_02",
+            "UnitType": "Unit",
+            "PartType": "Pant",
+            "SubType": "Left",
+            "PartSubType": "",
+            "Path": "UnitParts/Pant/Elf/Elf_Pant_02"
+        },
+        {
+            "Name": "Elf_Pant_02",
+            "UnitType": "Unit",
+            "PartType": "Pant",
+            "SubType": "Right",
+            "PartSubType": "",
+            "Path": "UnitParts/Pant/Elf/Elf_Pant_02"
+        },
+        {
+            "Name": "Elf_Pant_03",
+            "UnitType": "Unit",
+            "PartType": "Pant",
+            "SubType": "Left",
+            "PartSubType": "",
+            "Path": "UnitParts/Pant/Elf/Elf_Pant_03"
+        },
+        {
+            "Name": "Elf_Pant_03",
+            "UnitType": "Unit",
+            "PartType": "Pant",
+            "SubType": "Right",
+            "PartSubType": "",
+            "Path": "UnitParts/Pant/Elf/Elf_Pant_03"
+        },
+        {
+            "Name": "Elf_Pant_04",
+            "UnitType": "Unit",
+            "PartType": "Pant",
+            "SubType": "Left",
+            "PartSubType": "",
+            "Path": "UnitParts/Pant/Elf/Elf_Pant_04"
+        },
+        {
+            "Name": "Elf_Pant_04",
+            "UnitType": "Unit",
+            "PartType": "Pant",
+            "SubType": "Right",
+            "PartSubType": "",
+            "Path": "UnitParts/Pant/Elf/Elf_Pant_04"
+        },
+        {
+            "Name": "Elf_Pant_05",
+            "UnitType": "Unit",
+            "PartType": "Pant",
+            "SubType": "Left",
+            "PartSubType": "",
+            "Path": "UnitParts/Pant/Elf/Elf_Pant_05"
+        },
+        {
+            "Name": "Elf_Pant_05",
+            "UnitType": "Unit",
+            "PartType": "Pant",
+            "SubType": "Right",
+            "PartSubType": "",
+            "Path": "UnitParts/Pant/Elf/Elf_Pant_05"
+        },
+        {
+            "Name": "Elf_Pant_06",
+            "UnitType": "Unit",
+            "PartType": "Pant",
+            "SubType": "Left",
+            "PartSubType": "",
+            "Path": "UnitParts/Pant/Elf/Elf_Pant_06"
+        },
+        {
+            "Name": "Elf_Pant_06",
+            "UnitType": "Unit",
+            "PartType": "Pant",
+            "SubType": "Right",
+            "PartSubType": "",
+            "Path": "UnitParts/Pant/Elf/Elf_Pant_06"
+        },
+        {
+            "Name": "Elf_Pant_07",
+            "UnitType": "Unit",
+            "PartType": "Pant",
+            "SubType": "Left",
+            "PartSubType": "",
+            "Path": "UnitParts/Pant/Elf/Elf_Pant_07"
+        },
+        {
+            "Name": "Elf_Pant_07",
+            "UnitType": "Unit",
+            "PartType": "Pant",
+            "SubType": "Right",
+            "PartSubType": "",
+            "Path": "UnitParts/Pant/Elf/Elf_Pant_07"
+        },
+        {
+            "Name": "Elf_Pant_08",
+            "UnitType": "Unit",
+            "PartType": "Pant",
+            "SubType": "Left",
+            "PartSubType": "",
+            "Path": "UnitParts/Pant/Elf/Elf_Pant_08"
+        },
+        {
+            "Name": "Elf_Pant_08",
+            "UnitType": "Unit",
+            "PartType": "Pant",
+            "SubType": "Right",
+            "PartSubType": "",
+            "Path": "UnitParts/Pant/Elf/Elf_Pant_08"
+        },
+        {
+            "Name": "Elf_Pant_09",
+            "UnitType": "Unit",
+            "PartType": "Pant",
+            "SubType": "Left",
+            "PartSubType": "",
+            "Path": "UnitParts/Pant/Elf/Elf_Pant_09"
+        },
+        {
+            "Name": "Elf_Pant_09",
+            "UnitType": "Unit",
+            "PartType": "Pant",
+            "SubType": "Right",
+            "PartSubType": "",
+            "Path": "UnitParts/Pant/Elf/Elf_Pant_09"
+        },
+        {
+            "Name": "Elf_Pant_10",
+            "UnitType": "Unit",
+            "PartType": "Pant",
+            "SubType": "Left",
+            "PartSubType": "",
+            "Path": "UnitParts/Pant/Elf/Elf_Pant_10"
+        },
+        {
+            "Name": "Elf_Pant_10",
+            "UnitType": "Unit",
+            "PartType": "Pant",
+            "SubType": "Right",
+            "PartSubType": "",
+            "Path": "UnitParts/Pant/Elf/Elf_Pant_10"
+        },
+        {
+            "Name": "Elf_Pant_11",
+            "UnitType": "Unit",
+            "PartType": "Pant",
+            "SubType": "Left",
+            "PartSubType": "",
+            "Path": "UnitParts/Pant/Elf/Elf_Pant_11"
+        },
+        {
+            "Name": "Elf_Pant_11",
+            "UnitType": "Unit",
+            "PartType": "Pant",
+            "SubType": "Right",
+            "PartSubType": "",
+            "Path": "UnitParts/Pant/Elf/Elf_Pant_11"
+        },
+        {
+            "Name": "Elf_Pant_12",
+            "UnitType": "Unit",
+            "PartType": "Pant",
+            "SubType": "Left",
+            "PartSubType": "",
+            "Path": "UnitParts/Pant/Elf/Elf_Pant_12"
+        },
+        {
+            "Name": "Elf_Pant_12",
+            "UnitType": "Unit",
+            "PartType": "Pant",
+            "SubType": "Right",
+            "PartSubType": "",
+            "Path": "UnitParts/Pant/Elf/Elf_Pant_12"
+        },
+        {
+            "Name": "Elf_Pant_13",
+            "UnitType": "Unit",
+            "PartType": "Pant",
+            "SubType": "Left",
+            "PartSubType": "",
+            "Path": "UnitParts/Pant/Elf/Elf_Pant_13"
+        },
+        {
+            "Name": "Elf_Pant_13",
+            "UnitType": "Unit",
+            "PartType": "Pant",
+            "SubType": "Right",
+            "PartSubType": "",
+            "Path": "UnitParts/Pant/Elf/Elf_Pant_13"
+        },
+        {
+            "Name": "Elf_Pant_14",
+            "UnitType": "Unit",
+            "PartType": "Pant",
+            "SubType": "Left",
+            "PartSubType": "",
+            "Path": "UnitParts/Pant/Elf/Elf_Pant_14"
+        },
+        {
+            "Name": "Elf_Pant_14",
+            "UnitType": "Unit",
+            "PartType": "Pant",
+            "SubType": "Right",
+            "PartSubType": "",
+            "Path": "UnitParts/Pant/Elf/Elf_Pant_14"
+        },
+        {
+            "Name": "Elf_Pant_15",
+            "UnitType": "Unit",
+            "PartType": "Pant",
+            "SubType": "Left",
+            "PartSubType": "",
+            "Path": "UnitParts/Pant/Elf/Elf_Pant_15"
+        },
+        {
+            "Name": "Elf_Pant_15",
+            "UnitType": "Unit",
+            "PartType": "Pant",
+            "SubType": "Right",
+            "PartSubType": "",
+            "Path": "UnitParts/Pant/Elf/Elf_Pant_15"
+        },
+        {
+            "Name": "Elf_Pant_16",
+            "UnitType": "Unit",
+            "PartType": "Pant",
+            "SubType": "Left",
+            "PartSubType": "",
+            "Path": "UnitParts/Pant/Elf/Elf_Pant_16"
+        },
+        {
+            "Name": "Elf_Pant_16",
+            "UnitType": "Unit",
+            "PartType": "Pant",
+            "SubType": "Right",
+            "PartSubType": "",
+            "Path": "UnitParts/Pant/Elf/Elf_Pant_16"
+        },
+        {
+            "Name": "Elf_Pant_17",
+            "UnitType": "Unit",
+            "PartType": "Pant",
+            "SubType": "Left",
+            "PartSubType": "",
+            "Path": "UnitParts/Pant/Elf/Elf_Pant_17"
+        },
+        {
+            "Name": "Elf_Pant_17",
+            "UnitType": "Unit",
+            "PartType": "Pant",
+            "SubType": "Right",
+            "PartSubType": "",
+            "Path": "UnitParts/Pant/Elf/Elf_Pant_17"
+        },
+        {
+            "Name": "Elf_Pant_18",
+            "UnitType": "Unit",
+            "PartType": "Pant",
+            "SubType": "Left",
+            "PartSubType": "",
+            "Path": "UnitParts/Pant/Elf/Elf_Pant_18"
+        },
+        {
+            "Name": "Elf_Pant_18",
+            "UnitType": "Unit",
+            "PartType": "Pant",
+            "SubType": "Right",
+            "PartSubType": "",
+            "Path": "UnitParts/Pant/Elf/Elf_Pant_18"
+        },
+        {
+            "Name": "Elf_Pant_19",
+            "UnitType": "Unit",
+            "PartType": "Pant",
+            "SubType": "Left",
+            "PartSubType": "",
+            "Path": "UnitParts/Pant/Elf/Elf_Pant_19"
+        },
+        {
+            "Name": "Elf_Pant_19",
+            "UnitType": "Unit",
+            "PartType": "Pant",
+            "SubType": "Right",
+            "PartSubType": "",
+            "Path": "UnitParts/Pant/Elf/Elf_Pant_19"
+        },
+        {
+            "Name": "Elf_Pant_20",
+            "UnitType": "Unit",
+            "PartType": "Pant",
+            "SubType": "Left",
+            "PartSubType": "",
+            "Path": "UnitParts/Pant/Elf/Elf_Pant_20"
+        },
+        {
+            "Name": "Elf_Pant_20",
+            "UnitType": "Unit",
+            "PartType": "Pant",
+            "SubType": "Right",
+            "PartSubType": "",
+            "Path": "UnitParts/Pant/Elf/Elf_Pant_20"
+        },
+        {
+            "Name": "Elf_Helmet_01",
+            "UnitType": "Unit",
+            "PartType": "Helmet",
+            "SubType": "Elf_Helmet_01",
+            "PartSubType": "",
+            "Path": "UnitParts/Helmet/Elf/Elf_Helmet_01"
+        },
+        {
+            "Name": "Elf_Helmet_02",
+            "UnitType": "Unit",
+            "PartType": "Helmet",
+            "SubType": "Elf_Helmet_02",
+            "PartSubType": "",
+            "Path": "UnitParts/Helmet/Elf/Elf_Helmet_02"
+        },
+        {
+            "Name": "Elf_Helmet_03",
+            "UnitType": "Unit",
+            "PartType": "Helmet",
+            "SubType": "Elf_Helmet_03",
+            "PartSubType": "",
+            "Path": "UnitParts/Helmet/Elf/Elf_Helmet_03"
+        },
+        {
+            "Name": "Elf_Helmet_04",
+            "UnitType": "Unit",
+            "PartType": "Helmet",
+            "SubType": "Elf_Helmet_04",
+            "PartSubType": "",
+            "Path": "UnitParts/Helmet/Elf/Elf_Helmet_04"
+        },
+        {
+            "Name": "Elf_Helmet_05",
+            "UnitType": "Unit",
+            "PartType": "Helmet",
+            "SubType": "Elf_Helmet_05",
+            "PartSubType": "",
+            "Path": "UnitParts/Helmet/Elf/Elf_Helmet_05"
+        },
+        {
+            "Name": "Elf_Helmet_06",
+            "UnitType": "Unit",
+            "PartType": "Helmet",
+            "SubType": "Elf_Helmet_06",
+            "PartSubType": "",
+            "Path": "UnitParts/Helmet/Elf/Elf_Helmet_06"
+        },
+        {
+            "Name": "Elf_Helmet_07",
+            "UnitType": "Unit",
+            "PartType": "Helmet",
+            "SubType": "Elf_Helmet_07",
+            "PartSubType": "",
+            "Path": "UnitParts/Helmet/Elf/Elf_Helmet_07"
+        },
+        {
+            "Name": "Elf_Helmet_08",
+            "UnitType": "Unit",
+            "PartType": "Helmet",
+            "SubType": "Elf_Helmet_08",
+            "PartSubType": "",
+            "Path": "UnitParts/Helmet/Elf/Elf_Helmet_08"
+        },
+        {
+            "Name": "Elf_Helmet_09",
+            "UnitType": "Unit",
+            "PartType": "Helmet",
+            "SubType": "Elf_Helmet_09",
+            "PartSubType": "",
+            "Path": "UnitParts/Helmet/Elf/Elf_Helmet_09"
+        },
+        {
+            "Name": "Elf_Helmet_10",
+            "UnitType": "Unit",
+            "PartType": "Helmet",
+            "SubType": "Elf_Helmet_10",
+            "PartSubType": "",
+            "Path": "UnitParts/Helmet/Elf/Elf_Helmet_10"
+        },
+        {
+            "Name": "Elf_Helmet_11",
+            "UnitType": "Unit",
+            "PartType": "Helmet",
+            "SubType": "Elf_Helmet_11",
+            "PartSubType": "",
+            "Path": "UnitParts/Helmet/Elf/Elf_Helmet_11"
+        },
+        {
+            "Name": "Elf_Helmet_12",
+            "UnitType": "Unit",
+            "PartType": "Helmet",
+            "SubType": "Elf_Helmet_12",
+            "PartSubType": "",
+            "Path": "UnitParts/Helmet/Elf/Elf_Helmet_12"
+        },
+        {
+            "Name": "Elf_Helmet_13",
+            "UnitType": "Unit",
+            "PartType": "Helmet",
+            "SubType": "Elf_Helmet_13",
+            "PartSubType": "",
+            "Path": "UnitParts/Helmet/Elf/Elf_Helmet_13"
+        },
+        {
+            "Name": "Elf_Helmet_14",
+            "UnitType": "Unit",
+            "PartType": "Helmet",
+            "SubType": "Elf_Helmet_14",
+            "PartSubType": "",
+            "Path": "UnitParts/Helmet/Elf/Elf_Helmet_14"
+        },
+        {
+            "Name": "Elf_Helmet_15",
+            "UnitType": "Unit",
+            "PartType": "Helmet",
+            "SubType": "Elf_Helmet_15",
+            "PartSubType": "",
+            "Path": "UnitParts/Helmet/Elf/Elf_Helmet_15"
+        },
+        {
+            "Name": "Elf_Helmet_16",
+            "UnitType": "Unit",
+            "PartType": "Helmet",
+            "SubType": "Elf_Helmet_16",
+            "PartSubType": "",
+            "Path": "UnitParts/Helmet/Elf/Elf_Helmet_16"
+        },
+        {
+            "Name": "Elf_Helmet_17",
+            "UnitType": "Unit",
+            "PartType": "Helmet",
+            "SubType": "Elf_Helmet_17",
+            "PartSubType": "",
+            "Path": "UnitParts/Helmet/Elf/Elf_Helmet_17"
+        },
+        {
+            "Name": "Elf_Helmet_18",
+            "UnitType": "Unit",
+            "PartType": "Helmet",
+            "SubType": "Elf_Helmet_18",
+            "PartSubType": "",
+            "Path": "UnitParts/Helmet/Elf/Elf_Helmet_18"
+        },
+        {
+            "Name": "Elf_Helmet_19",
+            "UnitType": "Unit",
+            "PartType": "Helmet",
+            "SubType": "Elf_Helmet_19",
+            "PartSubType": "",
+            "Path": "UnitParts/Helmet/Elf/Elf_Helmet_19"
+        },
+        {
+            "Name": "Elf_Helmet_20",
+            "UnitType": "Unit",
+            "PartType": "Helmet",
+            "SubType": "Elf_Helmet_20",
+            "PartSubType": "",
+            "Path": "UnitParts/Helmet/Elf/Elf_Helmet_20"
+        },
+        {
+            "Name": "Elf_Armor_01",
+            "UnitType": "Unit",
+            "PartType": "Armor",
+            "SubType": "Left",
+            "PartSubType": "",
+            "Path": "UnitParts/Armor/Elf/Elf_Armor_01"
+        },
+        {
+            "Name": "Elf_Armor_01",
+            "UnitType": "Unit",
+            "PartType": "Armor",
+            "SubType": "Right",
+            "PartSubType": "",
+            "Path": "UnitParts/Armor/Elf/Elf_Armor_01"
+        },
+        {
+            "Name": "Elf_Armor_02",
+            "UnitType": "Unit",
+            "PartType": "Armor",
+            "SubType": "Body",
+            "PartSubType": "",
+            "Path": "UnitParts/Armor/Elf/Elf_Armor_02"
+        },
+        {
+            "Name": "Elf_Armor_02",
+            "UnitType": "Unit",
+            "PartType": "Armor",
+            "SubType": "Left",
+            "PartSubType": "",
+            "Path": "UnitParts/Armor/Elf/Elf_Armor_02"
+        },
+        {
+            "Name": "Elf_Armor_02",
+            "UnitType": "Unit",
+            "PartType": "Armor",
+            "SubType": "Right",
+            "PartSubType": "",
+            "Path": "UnitParts/Armor/Elf/Elf_Armor_02"
+        },
+        {
+            "Name": "Elf_Armor_03",
+            "UnitType": "Unit",
+            "PartType": "Armor",
+            "SubType": "Left",
+            "PartSubType": "",
+            "Path": "UnitParts/Armor/Elf/Elf_Armor_03"
+        },
+        {
+            "Name": "Elf_Armor_03",
+            "UnitType": "Unit",
+            "PartType": "Armor",
+            "SubType": "Right",
+            "PartSubType": "",
+            "Path": "UnitParts/Armor/Elf/Elf_Armor_03"
+        },
+        {
+            "Name": "Elf_Armor_04",
+            "UnitType": "Unit",
+            "PartType": "Armor",
+            "SubType": "Body",
+            "PartSubType": "",
+            "Path": "UnitParts/Armor/Elf/Elf_Armor_04"
+        },
+        {
+            "Name": "Elf_Armor_04",
+            "UnitType": "Unit",
+            "PartType": "Armor",
+            "SubType": "Left",
+            "PartSubType": "",
+            "Path": "UnitParts/Armor/Elf/Elf_Armor_04"
+        },
+        {
+            "Name": "Elf_Armor_04",
+            "UnitType": "Unit",
+            "PartType": "Armor",
+            "SubType": "Right",
+            "PartSubType": "",
+            "Path": "UnitParts/Armor/Elf/Elf_Armor_04"
+        },
+        {
+            "Name": "Elf_Armor_05",
+            "UnitType": "Unit",
+            "PartType": "Armor",
+            "SubType": "Left",
+            "PartSubType": "",
+            "Path": "UnitParts/Armor/Elf/Elf_Armor_05"
+        },
+        {
+            "Name": "Elf_Armor_06",
+            "UnitType": "Unit",
+            "PartType": "Armor",
+            "SubType": "Body",
+            "PartSubType": "",
+            "Path": "UnitParts/Armor/Elf/Elf_Armor_06"
+        },
+        {
+            "Name": "Elf_Armor_06",
+            "UnitType": "Unit",
+            "PartType": "Armor",
+            "SubType": "Left",
+            "PartSubType": "",
+            "Path": "UnitParts/Armor/Elf/Elf_Armor_06"
+        },
+        {
+            "Name": "Elf_Armor_06",
+            "UnitType": "Unit",
+            "PartType": "Armor",
+            "SubType": "Right",
+            "PartSubType": "",
+            "Path": "UnitParts/Armor/Elf/Elf_Armor_06"
+        },
+        {
+            "Name": "Elf_Armor_07",
+            "UnitType": "Unit",
+            "PartType": "Armor",
+            "SubType": "Body",
+            "PartSubType": "",
+            "Path": "UnitParts/Armor/Elf/Elf_Armor_07"
+        },
+        {
+            "Name": "Elf_Armor_07",
+            "UnitType": "Unit",
+            "PartType": "Armor",
+            "SubType": "Left",
+            "PartSubType": "",
+            "Path": "UnitParts/Armor/Elf/Elf_Armor_07"
+        },
+        {
+            "Name": "Elf_Armor_07",
+            "UnitType": "Unit",
+            "PartType": "Armor",
+            "SubType": "Right",
+            "PartSubType": "",
+            "Path": "UnitParts/Armor/Elf/Elf_Armor_07"
+        },
+        {
+            "Name": "Elf_Armor_08",
+            "UnitType": "Unit",
+            "PartType": "Armor",
+            "SubType": "Left",
+            "PartSubType": "",
+            "Path": "UnitParts/Armor/Elf/Elf_Armor_08"
+        },
+        {
+            "Name": "Elf_Armor_08",
+            "UnitType": "Unit",
+            "PartType": "Armor",
+            "SubType": "Right",
+            "PartSubType": "",
+            "Path": "UnitParts/Armor/Elf/Elf_Armor_08"
+        },
+        {
+            "Name": "Elf_Armor_09",
+            "UnitType": "Unit",
+            "PartType": "Armor",
+            "SubType": "Left",
+            "PartSubType": "",
+            "Path": "UnitParts/Armor/Elf/Elf_Armor_09"
+        },
+        {
+            "Name": "Elf_Armor_09",
+            "UnitType": "Unit",
+            "PartType": "Armor",
+            "SubType": "Right",
+            "PartSubType": "",
+            "Path": "UnitParts/Armor/Elf/Elf_Armor_09"
+        },
+        {
+            "Name": "Elf_Armor_10",
+            "UnitType": "Unit",
+            "PartType": "Armor",
+            "SubType": "Body",
+            "PartSubType": "",
+            "Path": "UnitParts/Armor/Elf/Elf_Armor_10"
+        },
+        {
+            "Name": "Elf_Armor_10",
+            "UnitType": "Unit",
+            "PartType": "Armor",
+            "SubType": "Left",
+            "PartSubType": "",
+            "Path": "UnitParts/Armor/Elf/Elf_Armor_10"
+        },
+        {
+            "Name": "Elf_Armor_10",
+            "UnitType": "Unit",
+            "PartType": "Armor",
+            "SubType": "Right",
+            "PartSubType": "",
+            "Path": "UnitParts/Armor/Elf/Elf_Armor_10"
+        },
+        {
+            "Name": "Elf_Armor_11",
+            "UnitType": "Unit",
+            "PartType": "Armor",
+            "SubType": "Left",
+            "PartSubType": "",
+            "Path": "UnitParts/Armor/Elf/Elf_Armor_11"
+        },
+        {
+            "Name": "Elf_Armor_11",
+            "UnitType": "Unit",
+            "PartType": "Armor",
+            "SubType": "Right",
+            "PartSubType": "",
+            "Path": "UnitParts/Armor/Elf/Elf_Armor_11"
+        },
+        {
+            "Name": "Elf_Armor_12",
+            "UnitType": "Unit",
+            "PartType": "Armor",
+            "SubType": "Body",
+            "PartSubType": "",
+            "Path": "UnitParts/Armor/Elf/Elf_Armor_12"
+        },
+        {
+            "Name": "Elf_Armor_12",
+            "UnitType": "Unit",
+            "PartType": "Armor",
+            "SubType": "Left",
+            "PartSubType": "",
+            "Path": "UnitParts/Armor/Elf/Elf_Armor_12"
+        },
+        {
+            "Name": "Elf_Armor_12",
+            "UnitType": "Unit",
+            "PartType": "Armor",
+            "SubType": "Right",
+            "PartSubType": "",
+            "Path": "UnitParts/Armor/Elf/Elf_Armor_12"
+        },
+        {
+            "Name": "Elf_Armor_13",
+            "UnitType": "Unit",
+            "PartType": "Armor",
+            "SubType": "Body",
+            "PartSubType": "",
+            "Path": "UnitParts/Armor/Elf/Elf_Armor_13"
+        },
+        {
+            "Name": "Elf_Armor_13",
+            "UnitType": "Unit",
+            "PartType": "Armor",
+            "SubType": "Left",
+            "PartSubType": "",
+            "Path": "UnitParts/Armor/Elf/Elf_Armor_13"
+        },
+        {
+            "Name": "Elf_Armor_14",
+            "UnitType": "Unit",
+            "PartType": "Armor",
+            "SubType": "Left",
+            "PartSubType": "",
+            "Path": "UnitParts/Armor/Elf/Elf_Armor_14"
+        },
+        {
+            "Name": "Elf_Armor_14",
+            "UnitType": "Unit",
+            "PartType": "Armor",
+            "SubType": "Right",
+            "PartSubType": "",
+            "Path": "UnitParts/Armor/Elf/Elf_Armor_14"
+        },
+        {
+            "Name": "Elf_Armor_15",
+            "UnitType": "Unit",
+            "PartType": "Armor",
+            "SubType": "Left",
+            "PartSubType": "",
+            "Path": "UnitParts/Armor/Elf/Elf_Armor_15"
+        },
+        {
+            "Name": "Elf_Armor_15",
+            "UnitType": "Unit",
+            "PartType": "Armor",
+            "SubType": "Right",
+            "PartSubType": "",
+            "Path": "UnitParts/Armor/Elf/Elf_Armor_15"
+        },
+        {
+            "Name": "Elf_Armor_16",
+            "UnitType": "Unit",
+            "PartType": "Armor",
+            "SubType": "Body",
+            "PartSubType": "",
+            "Path": "UnitParts/Armor/Elf/Elf_Armor_16"
+        },
+        {
+            "Name": "Elf_Armor_16",
+            "UnitType": "Unit",
+            "PartType": "Armor",
+            "SubType": "Left",
+            "PartSubType": "",
+            "Path": "UnitParts/Armor/Elf/Elf_Armor_16"
+        },
+        {
+            "Name": "Elf_Armor_16",
+            "UnitType": "Unit",
+            "PartType": "Armor",
+            "SubType": "Right",
+            "PartSubType": "",
+            "Path": "UnitParts/Armor/Elf/Elf_Armor_16"
+        },
+        {
+            "Name": "Elf_Armor_17",
+            "UnitType": "Unit",
+            "PartType": "Armor",
+            "SubType": "Left",
+            "PartSubType": "",
+            "Path": "UnitParts/Armor/Elf/Elf_Armor_17"
+        },
+        {
+            "Name": "Elf_Armor_17",
+            "UnitType": "Unit",
+            "PartType": "Armor",
+            "SubType": "Right",
+            "PartSubType": "",
+            "Path": "UnitParts/Armor/Elf/Elf_Armor_17"
+        },
+        {
+            "Name": "Elf_Armor_18",
+            "UnitType": "Unit",
+            "PartType": "Armor",
+            "SubType": "Body",
+            "PartSubType": "",
+            "Path": "UnitParts/Armor/Elf/Elf_Armor_18"
+        },
+        {
+            "Name": "Elf_Armor_18",
+            "UnitType": "Unit",
+            "PartType": "Armor",
+            "SubType": "Left",
+            "PartSubType": "",
+            "Path": "UnitParts/Armor/Elf/Elf_Armor_18"
+        },
+        {
+            "Name": "Elf_Armor_18",
+            "UnitType": "Unit",
+            "PartType": "Armor",
+            "SubType": "Right",
+            "PartSubType": "",
+            "Path": "UnitParts/Armor/Elf/Elf_Armor_18"
+        },
+        {
+            "Name": "Elf_Armor_19",
+            "UnitType": "Unit",
+            "PartType": "Armor",
+            "SubType": "Left",
+            "PartSubType": "",
+            "Path": "UnitParts/Armor/Elf/Elf_Armor_19"
+        },
+        {
+            "Name": "Elf_Armor_19",
+            "UnitType": "Unit",
+            "PartType": "Armor",
+            "SubType": "Right",
+            "PartSubType": "",
+            "Path": "UnitParts/Armor/Elf/Elf_Armor_19"
+        },
+        {
+            "Name": "Elf_Weapon_03",
+            "UnitType": "Unit",
+            "PartType": "Weapons",
+            "SubType": "Elf_Weapon_03",
+            "PartSubType": "Sword",
+            "Path": "UnitParts/Weapons/Sword/Elf/Elf_Weapon_03"
+        },
+        {
+            "Name": "Elf_Weapon_05",
+            "UnitType": "Unit",
+            "PartType": "Weapons",
+            "SubType": "Elf_Weapon_05",
+            "PartSubType": "Sword",
+            "Path": "UnitParts/Weapons/Sword/Elf/Elf_Weapon_05"
+        },
+        {
+            "Name": "Elf_Weapon_07",
+            "UnitType": "Unit",
+            "PartType": "Weapons",
+            "SubType": "Elf_Weapon_07",
+            "PartSubType": "Sword",
+            "Path": "UnitParts/Weapons/Sword/Elf/Elf_Weapon_07"
+        },
+        {
+            "Name": "Elf_Weapon_08",
+            "UnitType": "Unit",
+            "PartType": "Weapons",
+            "SubType": "Elf_Weapon_08",
+            "PartSubType": "Sword",
+            "Path": "UnitParts/Weapons/Sword/Elf/Elf_Weapon_08"
+        },
+        {
+            "Name": "Elf_Weapon_11",
+            "UnitType": "Unit",
+            "PartType": "Weapons",
+            "SubType": "Elf_Weapon_11",
+            "PartSubType": "Sword",
+            "Path": "UnitParts/Weapons/Sword/Elf/Elf_Weapon_11"
+        },
+        {
+            "Name": "Elf_Weapon_13",
+            "UnitType": "Unit",
+            "PartType": "Weapons",
+            "SubType": "Elf_Weapon_13",
+            "PartSubType": "Sword",
+            "Path": "UnitParts/Weapons/Sword/Elf/Elf_Weapon_13"
+        },
+        {
+            "Name": "Elf_Weapon_17",
+            "UnitType": "Unit",
+            "PartType": "Weapons",
+            "SubType": "Elf_Weapon_17",
+            "PartSubType": "Sword",
+            "Path": "UnitParts/Weapons/Sword/Elf/Elf_Weapon_17"
+        },
+        {
+            "Name": "Elf_Weapon_19",
+            "UnitType": "Unit",
+            "PartType": "Weapons",
+            "SubType": "Elf_Weapon_19",
+            "PartSubType": "Sword",
+            "Path": "UnitParts/Weapons/Sword/Elf/Elf_Weapon_19"
+        },
+        {
+            "Name": "Elf_Weapon_02",
+            "UnitType": "Unit",
+            "PartType": "Weapons",
+            "SubType": "Elf_Weapon_02",
+            "PartSubType": "Bow",
+            "Path": "UnitParts/Weapons/Bow/Elf/Elf_Weapon_02"
+        },
+        {
+            "Name": "Elf_Weapon_06",
+            "UnitType": "Unit",
+            "PartType": "Weapons",
+            "SubType": "Elf_Weapon_06",
+            "PartSubType": "Bow",
+            "Path": "UnitParts/Weapons/Bow/Elf/Elf_Weapon_06"
+        },
+        {
+            "Name": "Elf_Weapon_14",
+            "UnitType": "Unit",
+            "PartType": "Weapons",
+            "SubType": "Elf_Weapon_14",
+            "PartSubType": "Bow",
+            "Path": "UnitParts/Weapons/Bow/Elf/Elf_Weapon_14"
+        },
+        {
+            "Name": "Elf_Weapon_18",
+            "UnitType": "Unit",
+            "PartType": "Weapons",
+            "SubType": "Elf_Weapon_18",
+            "PartSubType": "Bow",
+            "Path": "UnitParts/Weapons/Bow/Elf/Elf_Weapon_18"
+        },
+        {
+            "Name": "Elf_Shield_01",
+            "UnitType": "Unit",
+            "PartType": "Weapons",
+            "SubType": "Elf_Shield_01",
+            "PartSubType": "Shield",
+            "Path": "UnitParts/Weapons/Shield/Elf/Elf_Shield_01"
+        },
+        {
+            "Name": "Elf_Shield_02",
+            "UnitType": "Unit",
+            "PartType": "Weapons",
+            "SubType": "Elf_Shield_02",
+            "PartSubType": "Shield",
+            "Path": "UnitParts/Weapons/Shield/Elf/Elf_Shield_02"
+        },
+        {
+            "Name": "Elf_Shield_03",
+            "UnitType": "Unit",
+            "PartType": "Weapons",
+            "SubType": "Elf_Shield_03",
+            "PartSubType": "Shield",
+            "Path": "UnitParts/Weapons/Shield/Elf/Elf_Shield_03"
+        },
+        {
+            "Name": "Elf_Shield_04",
+            "UnitType": "Unit",
+            "PartType": "Weapons",
+            "SubType": "Elf_Shield_04",
+            "PartSubType": "Shield",
+            "Path": "UnitParts/Weapons/Shield/Elf/Elf_Shield_04"
+        },
+        {
+            "Name": "Elf_Weapon_16",
+            "UnitType": "Unit",
+            "PartType": "Weapons",
+            "SubType": "Elf_Weapon_16",
+            "PartSubType": "Shield",
+            "Path": "UnitParts/Weapons/Shield/Elf/Elf_Weapon_16"
+        },
+        {
+            "Name": "Elf_Weapon_01",
+            "UnitType": "Unit",
+            "PartType": "Weapons",
+            "SubType": "Elf_Weapon_01",
+            "PartSubType": "Wand",
+            "Path": "UnitParts/Weapons/Wand/Elf/Elf_Weapon_01"
+        },
+        {
+            "Name": "Elf_Weapon_04",
+            "UnitType": "Unit",
+            "PartType": "Weapons",
+            "SubType": "Elf_Weapon_04",
+            "PartSubType": "Wand",
+            "Path": "UnitParts/Weapons/Wand/Elf/Elf_Weapon_04"
+        },
+        {
+            "Name": "Elf_Weapon_09",
+            "UnitType": "Unit",
+            "PartType": "Weapons",
+            "SubType": "Elf_Weapon_09",
+            "PartSubType": "Wand",
+            "Path": "UnitParts/Weapons/Wand/Elf/Elf_Weapon_09"
+        },
+        {
+            "Name": "Elf_Weapon_10",
+            "UnitType": "Unit",
+            "PartType": "Weapons",
+            "SubType": "Elf_Weapon_10",
+            "PartSubType": "Wand",
+            "Path": "UnitParts/Weapons/Wand/Elf/Elf_Weapon_10"
+        },
+        {
+            "Name": "Elf_Weapon_12",
+            "UnitType": "Unit",
+            "PartType": "Weapons",
+            "SubType": "Elf_Weapon_12",
+            "PartSubType": "Wand",
+            "Path": "UnitParts/Weapons/Wand/Elf/Elf_Weapon_12"
+        },
+        {
+            "Name": "Elf_Weapon_15",
+            "UnitType": "Unit",
+            "PartType": "Weapons",
+            "SubType": "Elf_Weapon_15",
+            "PartSubType": "Wand",
+            "Path": "UnitParts/Weapons/Wand/Elf/Elf_Weapon_15"
+        },
+        {
+            "Name": "Elf_Weapon_20",
+            "UnitType": "Unit",
+            "PartType": "Weapons",
+            "SubType": "Elf_Weapon_20",
+            "PartSubType": "Wand",
+            "Path": "UnitParts/Weapons/Wand/Elf/Elf_Weapon_20"
+        },
+        {
+            "Name": "Elf_Back_01",
+            "UnitType": "Unit",
+            "PartType": "Back",
+            "SubType": "Elf_Back_01",
+            "PartSubType": "",
+            "Path": "UnitParts/Back/Elf/Elf_Back_01"
+        },
+        {
+            "Name": "Elf_Back_02",
+            "UnitType": "Unit",
+            "PartType": "Back",
+            "SubType": "Elf_Back_02",
+            "PartSubType": "",
+            "Path": "UnitParts/Back/Elf/Elf_Back_02"
+        },
+        {
+            "Name": "Elf_Back_03",
+            "UnitType": "Unit",
+            "PartType": "Back",
+            "SubType": "Elf_Back_03",
+            "PartSubType": "",
+            "Path": "UnitParts/Back/Elf/Elf_Back_03"
+        },
+        {
+            "Name": "Elf_Back_04",
+            "UnitType": "Unit",
+            "PartType": "Back",
+            "SubType": "Elf_Back_04",
+            "PartSubType": "",
+            "Path": "UnitParts/Back/Elf/Elf_Back_04"
+        },
+        {
+            "Name": "Elf_Back_05",
+            "UnitType": "Unit",
+            "PartType": "Back",
+            "SubType": "Elf_Back_05",
+            "PartSubType": "",
+            "Path": "UnitParts/Back/Elf/Elf_Back_05"
+        },
+        {
+            "Name": "Elf_Back_06",
+            "UnitType": "Unit",
+            "PartType": "Back",
+            "SubType": "Elf_Back_06",
+            "PartSubType": "",
+            "Path": "UnitParts/Back/Elf/Elf_Back_06"
+        },
+        {
+            "Name": "Elf_Back_07",
+            "UnitType": "Unit",
+            "PartType": "Back",
+            "SubType": "Elf_Back_07",
+            "PartSubType": "",
+            "Path": "UnitParts/Back/Elf/Elf_Back_07"
+        },
+        {
+            "Name": "Elf_Back_08",
+            "UnitType": "Unit",
+            "PartType": "Back",
+            "SubType": "Elf_Back_08",
+            "PartSubType": "",
+            "Path": "UnitParts/Back/Elf/Elf_Back_08"
+        },
+        {
+            "Name": "Elf_Back_09",
+            "UnitType": "Unit",
+            "PartType": "Back",
+            "SubType": "Elf_Back_09",
+            "PartSubType": "",
+            "Path": "UnitParts/Back/Elf/Elf_Back_09"
+        },
+        {
+            "Name": "Elf_Back_10",
+            "UnitType": "Unit",
+            "PartType": "Back",
+            "SubType": "Elf_Back_10",
+            "PartSubType": "",
+            "Path": "UnitParts/Back/Elf/Elf_Back_10"
+        },
+        {
+            "Name": "Elf_Back_11",
+            "UnitType": "Unit",
+            "PartType": "Back",
+            "SubType": "Elf_Back_11",
+            "PartSubType": "",
+            "Path": "UnitParts/Back/Elf/Elf_Back_11"
+        },
+        {
+            "Name": "Elf_Back_12",
+            "UnitType": "Unit",
+            "PartType": "Back",
+            "SubType": "Elf_Back_12",
+            "PartSubType": "",
+            "Path": "UnitParts/Back/Elf/Elf_Back_12"
+        }
+    ]
+}

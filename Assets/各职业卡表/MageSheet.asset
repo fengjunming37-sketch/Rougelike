@@ -1,0 +1,141 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2143d9027b3d53948aaca68907470f19, type: 3}
+  m_Name: MageSheet
+  m_EditorClassIdentifier: 
+  CardSheet:
+  - id: 1
+    name: "\u57FA\u7840\u6CD5\u672F"
+    effect: "\u9020\u6210\u57FA\u7840\u6CD5\u529B\u4F24\u5BB3"
+    cost: 0
+    type: 1
+    price: 0
+  - id: 2
+    name: "\u51B0\u51BB"
+    effect: "\u964D\u4F4E\u5468\u56F4\u654C\u4EBA\u7684\u79FB\u52A8\u901F\u5EA6"
+    cost: 2
+    type: 1
+    price: 0
+  - id: 3
+    name: "\u6CD5\u5E08\u6062\u590D"
+    effect: "\u6062\u590D10\u70B9\u751F\u547D\u503C"
+    cost: 2
+    type: 1
+    price: 0
+  - id: 4
+    name: "\u706B\u7403"
+    effect: "\u9020\u6210\u8303\u56F4\u4F24\u5BB3"
+    cost: 1
+    type: 1
+    price: 0
+  - id: 5
+    name: "\u5965\u672F\u589E\u5E45"
+    effect: "\u63D0\u5347\u4E00\u70B9\u80FD\u91CF\u4E0A\u9650"
+    cost: 3
+    type: 1
+    price: 0
+  - id: 6
+    name: "\u5960\u5B9A"
+    effect: "\u63D0\u53475\u70B9\u57FA\u7840\u6CD5\u529B"
+    cost: 2
+    type: 1
+    price: 0
+  - id: 7
+    name: "\u9884\u53D6"
+    effect: "\u62BD\u53D62\u5F20\u5361\u724C"
+    cost: 2
+    type: 1
+    price: 0
+  - id: 8
+    name: "\u8FDE\u51FB\u706B\u7403"
+    effect: "\u9020\u6210x\u6B21\u8303\u56F4\u4F24\u5BB3\uFF08x\u4E3A\u8FDE\u6CD5\u65F6\u95F4\u5185\u7684\u6CD5\u672F\u603B\u503C\uFF09"
+    cost: 3
+    type: 1
+    price: 0
+  - id: 9
+    name: "\u6D8C\u6D41\u901F\u7387"
+    effect: "\u63D0\u9AD815s\u5185\u7684\u80FD\u91CF\u6062\u590D\u901F\u7387"
+    cost: 4
+    type: 1
+    price: 0
+  - id: 10
+    name: "\u96F7\u9706"
+    effect: nk
+    cost: 5
+    type: 1
+    price: 0
+  - id: 11
+    name: "\u66B4\u98CE"
+    effect: "\u53EC\u5524\u4E00\u9053\u65CB\u98CE\uFF0C\u65CB\u98CE\u5185\u7684\u654C\u4EBA\u6301\u7EED\u53D7\u5230\u4F24\u5BB3\u4E14\u65E0\u6CD5\u79FB\u52A8"
+    cost: 5
+    type: 1
+    price: 0
+  - id: 12
+    name: "\u706B\u5143\u7D20"
+    effect: "\u751F\u6210X\u4E2A\u706B\u7403\u5230\u624B\u724C\u4E2D\uFF08x\u4E3A\u57FA\u7840\u6CD5\u529B/10\uFF0C\u6700\u5C0F\u4E3A1\uFF09"
+    cost: 6
+    type: 1
+    price: 0
+  - id: 13
+    name: "\u9006\u8F6C"
+    effect: "\u56DE\u590D\u6240\u6709\u80FD\u91CF"
+    cost: 10
+    type: 1
+    price: 0
+  - id: 14
+    name: "\u7269\u6CD5\u7686\u4FEE"
+    effect: "\u63D0\u9AD810X\u57FA\u7840\u653B\u51FB\u529B\uFF08x\u4E3A\u57FA\u7840\u6CD5\u529B/10\uFF0C\u6700\u5C0F\u4E3A1\uFF09"
+    cost: 7
+    type: 1
+    price: 0
+  - id: 15
+    name: "\u51DD\u5251\u94C1"
+    effect: "\u53EC\u5524\u4E00\u628A\u94C1\u5251\u73AF\u7ED5\u5468\u56F4"
+    cost: 6
+    type: 1
+    price: 0
+  - id: 16
+    name: "\u5251\u901A\u7384"
+    effect: "\u53EC\u5524\u4E00\u628A\u7384\u5251\u73AF\u7ED5\u5468\u56F4\uFF0C\u7384\u5251\u53EF\u4EE5\u63D0\u9AD8\u57FA\u7840\u6CD5\u529B\u503C"
+    cost: 6
+    type: 1
+    price: 0
+  - id: 17
+    name: "\u5251\u96E8"
+    effect: "\u53EC\u5524\u94C1\u5251\u548C\u7384\u5251\uFF0C\u5FEB\u901F\u73AF\u7ED5\u5468\u56F4\u3002"
+    cost: 8
+    type: 1
+    price: 0
+  - id: 18
+    name: "\u901A\u5DEB\u4E4B\u672F"
+    effect: "\u63D0\u9AD850\u70B9\u57FA\u7840\u6CD5\u529B\uFF0C\u63D0\u9AD830s\u5185\u7684\u80FD\u91CF\u6062\u590D\u901F\u7387"
+    cost: 9
+    type: 1
+    price: 0
+  - id: 19
+    name: "\u706B\u795E"
+    effect: "\u53EC\u5524X\u4E2A\u706B\u7403\u73AF\u7ED5\u5468\u56F4\uFF08x\u4E3A\u4F7F\u7528\u706B\u795E\u65F6\u7684\u706B\u7403\u6570\u91CF\uFF09"
+    cost: 10
+    type: 1
+    price: 0
+  - id: 20
+    name: "\u9668\u706D"
+    effect: "\u5BF9\u5168\u56FE\u5185\u6240\u6709\u654C\u4EBA\u9020\u6210\u4F24\u5BB3"
+    cost: 10
+    type: 1
+    price: 0
+  - id: 21
+    name: "\u94F8\u5251"
+    effect: "\u6DFB\u52A0\u51DD\u5251\u94C1\u548C\u5251\u901A\u7384\u5230\u624B\u724C\u4E2D"
+    cost: 5
+    type: 1
+    price: 0

@@ -1,0 +1,3885 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a3f81c6d47b94e2d8c5a0f7b6e1d9c42, type: 3}
+  m_Name: UnitPartTable
+  m_EditorClassIdentifier: 
+  entries:
+  - id: 1000
+    name: 'New_Elf_1'
+    path: 'UnitParts/Body/Elf/New_Elf_1'
+    category: 'Body'
+    pack: 'Elf'
+  - id: 1001
+    name: 'New_Elf_2'
+    path: 'UnitParts/Body/Elf/New_Elf_2'
+    category: 'Body'
+    pack: 'Elf'
+  - id: 1002
+    name: 'Devil_1'
+    path: 'UnitParts/Body/Legacy/Devil_1'
+    category: 'Body'
+    pack: 'Legacy'
+  - id: 1003
+    name: 'Elf_1'
+    path: 'UnitParts/Body/Legacy/Elf_1'
+    category: 'Body'
+    pack: 'Legacy'
+  - id: 1004
+    name: 'Elf_2'
+    path: 'UnitParts/Body/Legacy/Elf_2'
+    category: 'Body'
+    pack: 'Legacy'
+  - id: 1005
+    name: 'Human_1'
+    path: 'UnitParts/Body/Legacy/Human_1'
+    category: 'Body'
+    pack: 'Legacy'
+  - id: 1006
+    name: 'Human_2'
+    path: 'UnitParts/Body/Legacy/Human_2'
+    category: 'Body'
+    pack: 'Legacy'
+  - id: 1007
+    name: 'Human_3'
+    path: 'UnitParts/Body/Legacy/Human_3'
+    category: 'Body'
+    pack: 'Legacy'
+  - id: 1008
+    name: 'Human_4'
+    path: 'UnitParts/Body/Legacy/Human_4'
+    category: 'Body'
+    pack: 'Legacy'
+  - id: 1009
+    name: 'Human_5'
+    path: 'UnitParts/Body/Legacy/Human_5'
+    category: 'Body'
+    pack: 'Legacy'
+  - id: 1010
+    name: 'Orc_1'
+    path: 'UnitParts/Body/Legacy/Orc_1'
+    category: 'Body'
+    pack: 'Legacy'
+  - id: 1011
+    name: 'Orc_2'
+    path: 'UnitParts/Body/Legacy/Orc_2'
+    category: 'Body'
+    pack: 'Legacy'
+  - id: 1012
+    name: 'Orc_3'
+    path: 'UnitParts/Body/Legacy/Orc_3'
+    category: 'Body'
+    pack: 'Legacy'
+  - id: 1013
+    name: 'Orc_4'
+    path: 'UnitParts/Body/Legacy/Orc_4'
+    category: 'Body'
+    pack: 'Legacy'
+  - id: 1014
+    name: 'Skelton_1'
+    path: 'UnitParts/Body/Legacy/Skelton_1'
+    category: 'Body'
+    pack: 'Legacy'
+  - id: 1015
+    name: 'Zombie_1'
+    path: 'UnitParts/Body/Undead/Zombie_1'
+    category: 'Body'
+    pack: 'Undead'
+  - id: 1016
+    name: 'Zombie_2'
+    path: 'UnitParts/Body/Undead/Zombie_2'
+    category: 'Body'
+    pack: 'Undead'
+  - id: 1017
+    name: 'Zombie_3'
+    path: 'UnitParts/Body/Undead/Zombie_3'
+    category: 'Body'
+    pack: 'Undead'
+  - id: 1018
+    name: 'Zombie_4'
+    path: 'UnitParts/Body/Undead/Zombie_4'
+    category: 'Body'
+    pack: 'Undead'
+  - id: 1019
+    name: 'Zombie_5'
+    path: 'UnitParts/Body/Undead/Zombie_5'
+    category: 'Body'
+    pack: 'Undead'
+  - id: 1020
+    name: 'Zombie_6'
+    path: 'UnitParts/Body/Undead/Zombie_6'
+    category: 'Body'
+    pack: 'Undead'
+  - id: 2000
+    name: 'Elf_Hair_01'
+    path: 'UnitParts/Hair/Elf/Elf_Hair_01'
+    category: 'Hair'
+    pack: 'Elf'
+  - id: 2001
+    name: 'Elf_Hair_02'
+    path: 'UnitParts/Hair/Elf/Elf_Hair_02'
+    category: 'Hair'
+    pack: 'Elf'
+  - id: 2002
+    name: 'Elf_Hair_03'
+    path: 'UnitParts/Hair/Elf/Elf_Hair_03'
+    category: 'Hair'
+    pack: 'Elf'
+  - id: 2003
+    name: 'Elf_Hair_04'
+    path: 'UnitParts/Hair/Elf/Elf_Hair_04'
+    category: 'Hair'
+    pack: 'Elf'
+  - id: 2004
+    name: 'Elf_Hair_05'
+    path: 'UnitParts/Hair/Elf/Elf_Hair_05'
+    category: 'Hair'
+    pack: 'Elf'
+  - id: 2005
+    name: 'Elf_Hair_06'
+    path: 'UnitParts/Hair/Elf/Elf_Hair_06'
+    category: 'Hair'
+    pack: 'Elf'
+  - id: 2006
+    name: 'Elf_Hair_07'
+    path: 'UnitParts/Hair/Elf/Elf_Hair_07'
+    category: 'Hair'
+    pack: 'Elf'
+  - id: 2007
+    name: 'Hair_1'
+    path: 'UnitParts/Hair/Legacy/Hair_1'
+    category: 'Hair'
+    pack: 'Legacy'
+  - id: 2008
+    name: 'Hair_2'
+    path: 'UnitParts/Hair/Legacy/Hair_2'
+    category: 'Hair'
+    pack: 'Legacy'
+  - id: 2009
+    name: 'Hair_3'
+    path: 'UnitParts/Hair/Legacy/Hair_3'
+    category: 'Hair'
+    pack: 'Legacy'
+  - id: 2010
+    name: 'Hair_4'
+    path: 'UnitParts/Hair/Legacy/Hair_4'
+    category: 'Hair'
+    pack: 'Legacy'
+  - id: 2011
+    name: 'Hair_5'
+    path: 'UnitParts/Hair/Legacy/Hair_5'
+    category: 'Hair'
+    pack: 'Legacy'
+  - id: 2012
+    name: 'Hair_6'
+    path: 'UnitParts/Hair/Legacy/Hair_6'
+    category: 'Hair'
+    pack: 'Legacy'
+  - id: 2013
+    name: 'Hair_7'
+    path: 'UnitParts/Hair/Legacy/Hair_7'
+    category: 'Hair'
+    pack: 'Legacy'
+  - id: 2014
+    name: 'Hair_8'
+    path: 'UnitParts/Hair/Legacy/Hair_8'
+    category: 'Hair'
+    pack: 'Legacy'
+  - id: 2015
+    name: 'Hair_9'
+    path: 'UnitParts/Hair/Legacy/Hair_9'
+    category: 'Hair'
+    pack: 'Legacy'
+  - id: 2016
+    name: 'Orc_Hair_01'
+    path: 'UnitParts/Hair/MS_Orc/Orc_Hair_01'
+    category: 'Hair'
+    pack: 'MS_Orc'
+  - id: 2017
+    name: 'Orc_Hair_02'
+    path: 'UnitParts/Hair/MS_Orc/Orc_Hair_02'
+    category: 'Hair'
+    pack: 'MS_Orc'
+  - id: 2018
+    name: 'Orc_Hair_03'
+    path: 'UnitParts/Hair/MS_Orc/Orc_Hair_03'
+    category: 'Hair'
+    pack: 'MS_Orc'
+  - id: 2019
+    name: 'Hair_m01'
+    path: 'UnitParts/Hair/ModernPackVer1/Hair_m01'
+    category: 'Hair'
+    pack: 'ModernPackVer1'
+  - id: 2020
+    name: 'Hair_m02'
+    path: 'UnitParts/Hair/ModernPackVer1/Hair_m02'
+    category: 'Hair'
+    pack: 'ModernPackVer1'
+  - id: 2021
+    name: 'Hair_m03'
+    path: 'UnitParts/Hair/ModernPackVer1/Hair_m03'
+    category: 'Hair'
+    pack: 'ModernPackVer1'
+  - id: 2022
+    name: 'Hair_m04'
+    path: 'UnitParts/Hair/ModernPackVer1/Hair_m04'
+    category: 'Hair'
+    pack: 'ModernPackVer1'
+  - id: 2023
+    name: 'Hair_m05'
+    path: 'UnitParts/Hair/ModernPackVer1/Hair_m05'
+    category: 'Hair'
+    pack: 'ModernPackVer1'
+  - id: 2024
+    name: 'Hair_m06'
+    path: 'UnitParts/Hair/ModernPackVer1/Hair_m06'
+    category: 'Hair'
+    pack: 'ModernPackVer1'
+  - id: 2025
+    name: 'Hair_m07'
+    path: 'UnitParts/Hair/ModernPackVer1/Hair_m07'
+    category: 'Hair'
+    pack: 'ModernPackVer1'
+  - id: 2026
+    name: 'Hair_m08'
+    path: 'UnitParts/Hair/ModernPackVer1/Hair_m08'
+    category: 'Hair'
+    pack: 'ModernPackVer1'
+  - id: 2027
+    name: 'Hair_m09'
+    path: 'UnitParts/Hair/ModernPackVer1/Hair_m09'
+    category: 'Hair'
+    pack: 'ModernPackVer1'
+  - id: 2028
+    name: 'Hair_m10'
+    path: 'UnitParts/Hair/ModernPackVer1/Hair_m10'
+    category: 'Hair'
+    pack: 'ModernPackVer1'
+  - id: 2029
+    name: 'Hair_m11'
+    path: 'UnitParts/Hair/ModernPackVer1/Hair_m11'
+    category: 'Hair'
+    pack: 'ModernPackVer1'
+  - id: 2030
+    name: 'Hair_m12'
+    path: 'UnitParts/Hair/ModernPackVer1/Hair_m12'
+    category: 'Hair'
+    pack: 'ModernPackVer1'
+  - id: 2031
+    name: 'Hair_m13'
+    path: 'UnitParts/Hair/ModernPackVer1/Hair_m13'
+    category: 'Hair'
+    pack: 'ModernPackVer1'
+  - id: 2032
+    name: 'Hair_Archer_1'
+    path: 'UnitParts/Hair/RetroHeroes/Hair_Archer_1'
+    category: 'Hair'
+    pack: 'RetroHeroes'
+  - id: 2033
+    name: 'Hair_Arhcer_2'
+    path: 'UnitParts/Hair/RetroHeroes/Hair_Arhcer_2'
+    category: 'Hair'
+    pack: 'RetroHeroes'
+  - id: 2034
+    name: 'Hair_Healer_1'
+    path: 'UnitParts/Hair/RetroHeroes/Hair_Healer_1'
+    category: 'Hair'
+    pack: 'RetroHeroes'
+  - id: 2035
+    name: 'Hair_Healer_2'
+    path: 'UnitParts/Hair/RetroHeroes/Hair_Healer_2'
+    category: 'Hair'
+    pack: 'RetroHeroes'
+  - id: 2036
+    name: 'Hair_Knight_1'
+    path: 'UnitParts/Hair/RetroHeroes/Hair_Knight_1'
+    category: 'Hair'
+    pack: 'RetroHeroes'
+  - id: 2037
+    name: 'Hair_Knight_2'
+    path: 'UnitParts/Hair/RetroHeroes/Hair_Knight_2'
+    category: 'Hair'
+    pack: 'RetroHeroes'
+  - id: 2038
+    name: 'Hair_Rogue_1'
+    path: 'UnitParts/Hair/RetroHeroes/Hair_Rogue_1'
+    category: 'Hair'
+    pack: 'RetroHeroes'
+  - id: 2039
+    name: 'Hair_Rogue_2'
+    path: 'UnitParts/Hair/RetroHeroes/Hair_Rogue_2'
+    category: 'Hair'
+    pack: 'RetroHeroes'
+  - id: 2040
+    name: 'Hair_Sorcerer'
+    path: 'UnitParts/Hair/RetroHeroes/Hair_Sorcerer'
+    category: 'Hair'
+    pack: 'RetroHeroes'
+  - id: 2041
+    name: 'Hair_Sorceress'
+    path: 'UnitParts/Hair/RetroHeroes/Hair_Sorceress'
+    category: 'Hair'
+    pack: 'RetroHeroes'
+  - id: 2042
+    name: 'Normal_Hair1'
+    path: 'UnitParts/Hair/Ver121/Normal_Hair1'
+    category: 'Hair'
+    pack: 'Ver121'
+  - id: 2043
+    name: 'Normal_Hair10'
+    path: 'UnitParts/Hair/Ver121/Normal_Hair10'
+    category: 'Hair'
+    pack: 'Ver121'
+  - id: 2044
+    name: 'Normal_Hair11'
+    path: 'UnitParts/Hair/Ver121/Normal_Hair11'
+    category: 'Hair'
+    pack: 'Ver121'
+  - id: 2045
+    name: 'Normal_Hair12'
+    path: 'UnitParts/Hair/Ver121/Normal_Hair12'
+    category: 'Hair'
+    pack: 'Ver121'
+  - id: 2046
+    name: 'Normal_Hair13'
+    path: 'UnitParts/Hair/Ver121/Normal_Hair13'
+    category: 'Hair'
+    pack: 'Ver121'
+  - id: 2047
+    name: 'Normal_Hair2'
+    path: 'UnitParts/Hair/Ver121/Normal_Hair2'
+    category: 'Hair'
+    pack: 'Ver121'
+  - id: 2048
+    name: 'Normal_Hair3'
+    path: 'UnitParts/Hair/Ver121/Normal_Hair3'
+    category: 'Hair'
+    pack: 'Ver121'
+  - id: 2049
+    name: 'Normal_Hair4'
+    path: 'UnitParts/Hair/Ver121/Normal_Hair4'
+    category: 'Hair'
+    pack: 'Ver121'
+  - id: 2050
+    name: 'Normal_Hair5'
+    path: 'UnitParts/Hair/Ver121/Normal_Hair5'
+    category: 'Hair'
+    pack: 'Ver121'
+  - id: 2051
+    name: 'Normal_Hair6'
+    path: 'UnitParts/Hair/Ver121/Normal_Hair6'
+    category: 'Hair'
+    pack: 'Ver121'
+  - id: 2052
+    name: 'Normal_Hair7'
+    path: 'UnitParts/Hair/Ver121/Normal_Hair7'
+    category: 'Hair'
+    pack: 'Ver121'
+  - id: 2053
+    name: 'Normal_Hair8'
+    path: 'UnitParts/Hair/Ver121/Normal_Hair8'
+    category: 'Hair'
+    pack: 'Ver121'
+  - id: 2054
+    name: 'Normal_Hair9'
+    path: 'UnitParts/Hair/Ver121/Normal_Hair9'
+    category: 'Hair'
+    pack: 'Ver121'
+  - id: 2055
+    name: 'New_Hair_01'
+    path: 'UnitParts/Hair/Ver300/New_Hair_01'
+    category: 'Hair'
+    pack: 'Ver300'
+  - id: 2056
+    name: 'New_Hair_02'
+    path: 'UnitParts/Hair/Ver300/New_Hair_02'
+    category: 'Hair'
+    pack: 'Ver300'
+  - id: 2057
+    name: 'New_Hair_03'
+    path: 'UnitParts/Hair/Ver300/New_Hair_03'
+    category: 'Hair'
+    pack: 'Ver300'
+  - id: 2058
+    name: 'New_Hair_04'
+    path: 'UnitParts/Hair/Ver300/New_Hair_04'
+    category: 'Hair'
+    pack: 'Ver300'
+  - id: 2059
+    name: 'New_Hair_05'
+    path: 'UnitParts/Hair/Ver300/New_Hair_05'
+    category: 'Hair'
+    pack: 'Ver300'
+  - id: 2060
+    name: 'New_Hair_06'
+    path: 'UnitParts/Hair/Ver300/New_Hair_06'
+    category: 'Hair'
+    pack: 'Ver300'
+  - id: 2061
+    name: 'New_Hair_07'
+    path: 'UnitParts/Hair/Ver300/New_Hair_07'
+    category: 'Hair'
+    pack: 'Ver300'
+  - id: 2062
+    name: 'New_Hair_08'
+    path: 'UnitParts/Hair/Ver300/New_Hair_08'
+    category: 'Hair'
+    pack: 'Ver300'
+  - id: 2063
+    name: 'New_Hair_09'
+    path: 'UnitParts/Hair/Ver300/New_Hair_09'
+    category: 'Hair'
+    pack: 'Ver300'
+  - id: 2064
+    name: 'New_Hair_10'
+    path: 'UnitParts/Hair/Ver300/New_Hair_10'
+    category: 'Hair'
+    pack: 'Ver300'
+  - id: 2065
+    name: 'New_Hair_11'
+    path: 'UnitParts/Hair/Ver300/New_Hair_11'
+    category: 'Hair'
+    pack: 'Ver300'
+  - id: 2066
+    name: 'New_Hair_12'
+    path: 'UnitParts/Hair/Ver300/New_Hair_12'
+    category: 'Hair'
+    pack: 'Ver300'
+  - id: 2067
+    name: 'New_Hair_13'
+    path: 'UnitParts/Hair/Ver300/New_Hair_13'
+    category: 'Hair'
+    pack: 'Ver300'
+  - id: 2068
+    name: 'New_Hair_14'
+    path: 'UnitParts/Hair/Ver300/New_Hair_14'
+    category: 'Hair'
+    pack: 'Ver300'
+  - id: 2069
+    name: 'New_Hair_15'
+    path: 'UnitParts/Hair/Ver300/New_Hair_15'
+    category: 'Hair'
+    pack: 'Ver300'
+  - id: 2070
+    name: 'New_Hair_16'
+    path: 'UnitParts/Hair/Ver300/New_Hair_16'
+    category: 'Hair'
+    pack: 'Ver300'
+  - id: 2071
+    name: 'New_Hair_17'
+    path: 'UnitParts/Hair/Ver300/New_Hair_17'
+    category: 'Hair'
+    pack: 'Ver300'
+  - id: 2072
+    name: 'New_Hair_18'
+    path: 'UnitParts/Hair/Ver300/New_Hair_18'
+    category: 'Hair'
+    pack: 'Ver300'
+  - id: 2073
+    name: 'New_Hair_19'
+    path: 'UnitParts/Hair/Ver300/New_Hair_19'
+    category: 'Hair'
+    pack: 'Ver300'
+  - id: 2074
+    name: 'New_Hair_20'
+    path: 'UnitParts/Hair/Ver300/New_Hair_20'
+    category: 'Hair'
+    pack: 'Ver300'
+  - id: 3000
+    name: 'Eye'
+    path: 'UnitParts/Eyes/Legacy/Eye'
+    category: 'Eyes'
+    pack: 'Legacy'
+  - id: 3001
+    name: 'Eye0'
+    path: 'UnitParts/Eyes/Legacy/Eye0'
+    category: 'Eyes'
+    pack: 'Legacy'
+  - id: 3002
+    name: 'Eye1'
+    path: 'UnitParts/Eyes/Legacy/Eye1'
+    category: 'Eyes'
+    pack: 'Legacy'
+  - id: 3003
+    name: 'Eye10'
+    path: 'UnitParts/Eyes/Legacy/Eye10'
+    category: 'Eyes'
+    pack: 'Legacy'
+  - id: 3004
+    name: 'Eye11'
+    path: 'UnitParts/Eyes/Legacy/Eye11'
+    category: 'Eyes'
+    pack: 'Legacy'
+  - id: 3005
+    name: 'Eye16'
+    path: 'UnitParts/Eyes/Legacy/Eye16'
+    category: 'Eyes'
+    pack: 'Legacy'
+  - id: 3006
+    name: 'Eye2'
+    path: 'UnitParts/Eyes/Legacy/Eye2'
+    category: 'Eyes'
+    pack: 'Legacy'
+  - id: 3007
+    name: 'Eye3'
+    path: 'UnitParts/Eyes/Legacy/Eye3'
+    category: 'Eyes'
+    pack: 'Legacy'
+  - id: 3008
+    name: 'Eye4'
+    path: 'UnitParts/Eyes/Legacy/Eye4'
+    category: 'Eyes'
+    pack: 'Legacy'
+  - id: 3009
+    name: 'Eye5'
+    path: 'UnitParts/Eyes/Legacy/Eye5'
+    category: 'Eyes'
+    pack: 'Legacy'
+  - id: 3010
+    name: 'Eye6'
+    path: 'UnitParts/Eyes/Legacy/Eye6'
+    category: 'Eyes'
+    pack: 'Legacy'
+  - id: 3011
+    name: 'Eye7'
+    path: 'UnitParts/Eyes/Legacy/Eye7'
+    category: 'Eyes'
+    pack: 'Legacy'
+  - id: 3012
+    name: 'Eye8'
+    path: 'UnitParts/Eyes/Legacy/Eye8'
+    category: 'Eyes'
+    pack: 'Legacy'
+  - id: 3013
+    name: 'Eye9'
+    path: 'UnitParts/Eyes/Legacy/Eye9'
+    category: 'Eyes'
+    pack: 'Legacy'
+  - id: 3014
+    name: 'Eye_Close'
+    path: 'UnitParts/Eyes/Legacy/Eye_Close'
+    category: 'Eyes'
+    pack: 'Legacy'
+  - id: 4000
+    name: 'FaceHair_1'
+    path: 'UnitParts/FaceHair/Legacy/FaceHair_1'
+    category: 'FaceHair'
+    pack: 'Legacy'
+  - id: 4001
+    name: 'FaceHair_2'
+    path: 'UnitParts/FaceHair/Legacy/FaceHair_2'
+    category: 'FaceHair'
+    pack: 'Legacy'
+  - id: 4002
+    name: 'FaceHair_3'
+    path: 'UnitParts/FaceHair/Legacy/FaceHair_3'
+    category: 'FaceHair'
+    pack: 'Legacy'
+  - id: 4003
+    name: 'FaceHair_4'
+    path: 'UnitParts/FaceHair/Legacy/FaceHair_4'
+    category: 'FaceHair'
+    pack: 'Legacy'
+  - id: 4004
+    name: 'FaceHair_5'
+    path: 'UnitParts/FaceHair/Legacy/FaceHair_5'
+    category: 'FaceHair'
+    pack: 'Legacy'
+  - id: 4005
+    name: 'Orc_Mouse_01'
+    path: 'UnitParts/FaceHair/MS_Orc/Orc_Mouse_01'
+    category: 'FaceHair'
+    pack: 'MS_Orc'
+  - id: 4006
+    name: 'Orc_Mouse_01 '
+    path: 'UnitParts/FaceHair/MS_Orc/Orc_Mouse_01 '
+    category: 'FaceHair'
+    pack: 'MS_Orc'
+  - id: 4007
+    name: 'Orc_Mouse_02'
+    path: 'UnitParts/FaceHair/MS_Orc/Orc_Mouse_02'
+    category: 'FaceHair'
+    pack: 'MS_Orc'
+  - id: 4008
+    name: 'Orc_Mouse_03'
+    path: 'UnitParts/FaceHair/MS_Orc/Orc_Mouse_03'
+    category: 'FaceHair'
+    pack: 'MS_Orc'
+  - id: 4009
+    name: 'Orc_Mouse_04'
+    path: 'UnitParts/FaceHair/MS_Orc/Orc_Mouse_04'
+    category: 'FaceHair'
+    pack: 'MS_Orc'
+  - id: 4010
+    name: 'face_acc_m01'
+    path: 'UnitParts/FaceHair/ModernPackVer1/face_acc_m01'
+    category: 'FaceHair'
+    pack: 'ModernPackVer1'
+  - id: 4011
+    name: 'face_acc_m02'
+    path: 'UnitParts/FaceHair/ModernPackVer1/face_acc_m02'
+    category: 'FaceHair'
+    pack: 'ModernPackVer1'
+  - id: 4012
+    name: 'face_acc_m03'
+    path: 'UnitParts/FaceHair/ModernPackVer1/face_acc_m03'
+    category: 'FaceHair'
+    pack: 'ModernPackVer1'
+  - id: 4013
+    name: 'face_acc_m04'
+    path: 'UnitParts/FaceHair/ModernPackVer1/face_acc_m04'
+    category: 'FaceHair'
+    pack: 'ModernPackVer1'
+  - id: 4014
+    name: 'face_acc_m05'
+    path: 'UnitParts/FaceHair/ModernPackVer1/face_acc_m05'
+    category: 'FaceHair'
+    pack: 'ModernPackVer1'
+  - id: 4015
+    name: 'face_acc_m06'
+    path: 'UnitParts/FaceHair/ModernPackVer1/face_acc_m06'
+    category: 'FaceHair'
+    pack: 'ModernPackVer1'
+  - id: 4016
+    name: 'face_cheek'
+    path: 'UnitParts/FaceHair/ModernPackVer1/face_cheek'
+    category: 'FaceHair'
+    pack: 'ModernPackVer1'
+  - id: 4017
+    name: 'face_eyelash'
+    path: 'UnitParts/FaceHair/ModernPackVer1/face_eyelash'
+    category: 'FaceHair'
+    pack: 'ModernPackVer1'
+  - id: 4018
+    name: 'face_lip'
+    path: 'UnitParts/FaceHair/ModernPackVer1/face_lip'
+    category: 'FaceHair'
+    pack: 'ModernPackVer1'
+  - id: 4019
+    name: 'Normal_Mustache1'
+    path: 'UnitParts/FaceHair/Ver121/Normal_Mustache1'
+    category: 'FaceHair'
+    pack: 'Ver121'
+  - id: 4020
+    name: 'Normal_Mustache2'
+    path: 'UnitParts/FaceHair/Ver121/Normal_Mustache2'
+    category: 'FaceHair'
+    pack: 'Ver121'
+  - id: 5000
+    name: 'Cloth_Body_001'
+    path: 'UnitParts/Cloth/ChosunSet/Cloth_Body_001'
+    category: 'Cloth'
+    pack: 'ChosunSet'
+  - id: 5001
+    name: 'Cloth_Body_002'
+    path: 'UnitParts/Cloth/ChosunSet/Cloth_Body_002'
+    category: 'Cloth'
+    pack: 'ChosunSet'
+  - id: 5002
+    name: 'Cloth_Body_003'
+    path: 'UnitParts/Cloth/ChosunSet/Cloth_Body_003'
+    category: 'Cloth'
+    pack: 'ChosunSet'
+  - id: 5003
+    name: 'Cloth_Body_004'
+    path: 'UnitParts/Cloth/ChosunSet/Cloth_Body_004'
+    category: 'Cloth'
+    pack: 'ChosunSet'
+  - id: 5004
+    name: 'Cloth_Body_005'
+    path: 'UnitParts/Cloth/ChosunSet/Cloth_Body_005'
+    category: 'Cloth'
+    pack: 'ChosunSet'
+  - id: 5005
+    name: 'Cloth_Body_010'
+    path: 'UnitParts/Cloth/ChosunSet/Cloth_Body_010'
+    category: 'Cloth'
+    pack: 'ChosunSet'
+  - id: 5006
+    name: 'Cloth_Body_011'
+    path: 'UnitParts/Cloth/ChosunSet/Cloth_Body_011'
+    category: 'Cloth'
+    pack: 'ChosunSet'
+  - id: 5007
+    name: 'Cloth_Body_012'
+    path: 'UnitParts/Cloth/ChosunSet/Cloth_Body_012'
+    category: 'Cloth'
+    pack: 'ChosunSet'
+  - id: 5008
+    name: 'Cloth_Body_013'
+    path: 'UnitParts/Cloth/ChosunSet/Cloth_Body_013'
+    category: 'Cloth'
+    pack: 'ChosunSet'
+  - id: 5009
+    name: 'Cloth_Left_001'
+    path: 'UnitParts/Cloth/ChosunSet/Cloth_Left_001'
+    category: 'Cloth'
+    pack: 'ChosunSet'
+  - id: 5010
+    name: 'Cloth_Left_002'
+    path: 'UnitParts/Cloth/ChosunSet/Cloth_Left_002'
+    category: 'Cloth'
+    pack: 'ChosunSet'
+  - id: 5011
+    name: 'Cloth_Left_003'
+    path: 'UnitParts/Cloth/ChosunSet/Cloth_Left_003'
+    category: 'Cloth'
+    pack: 'ChosunSet'
+  - id: 5012
+    name: 'Cloth_Left_004'
+    path: 'UnitParts/Cloth/ChosunSet/Cloth_Left_004'
+    category: 'Cloth'
+    pack: 'ChosunSet'
+  - id: 5013
+    name: 'Cloth_Left_005'
+    path: 'UnitParts/Cloth/ChosunSet/Cloth_Left_005'
+    category: 'Cloth'
+    pack: 'ChosunSet'
+  - id: 5014
+    name: 'Cloth_Left_010'
+    path: 'UnitParts/Cloth/ChosunSet/Cloth_Left_010'
+    category: 'Cloth'
+    pack: 'ChosunSet'
+  - id: 5015
+    name: 'Cloth_Left_011'
+    path: 'UnitParts/Cloth/ChosunSet/Cloth_Left_011'
+    category: 'Cloth'
+    pack: 'ChosunSet'
+  - id: 5016
+    name: 'Cloth_Left_012'
+    path: 'UnitParts/Cloth/ChosunSet/Cloth_Left_012'
+    category: 'Cloth'
+    pack: 'ChosunSet'
+  - id: 5017
+    name: 'Cloth_Left_013'
+    path: 'UnitParts/Cloth/ChosunSet/Cloth_Left_013'
+    category: 'Cloth'
+    pack: 'ChosunSet'
+  - id: 5018
+    name: 'Cloth_Right_001'
+    path: 'UnitParts/Cloth/ChosunSet/Cloth_Right_001'
+    category: 'Cloth'
+    pack: 'ChosunSet'
+  - id: 5019
+    name: 'Cloth_Right_002'
+    path: 'UnitParts/Cloth/ChosunSet/Cloth_Right_002'
+    category: 'Cloth'
+    pack: 'ChosunSet'
+  - id: 5020
+    name: 'Cloth_Right_003'
+    path: 'UnitParts/Cloth/ChosunSet/Cloth_Right_003'
+    category: 'Cloth'
+    pack: 'ChosunSet'
+  - id: 5021
+    name: 'Cloth_Right_004'
+    path: 'UnitParts/Cloth/ChosunSet/Cloth_Right_004'
+    category: 'Cloth'
+    pack: 'ChosunSet'
+  - id: 5022
+    name: 'Cloth_Right_005'
+    path: 'UnitParts/Cloth/ChosunSet/Cloth_Right_005'
+    category: 'Cloth'
+    pack: 'ChosunSet'
+  - id: 5023
+    name: 'Cloth_Right_010'
+    path: 'UnitParts/Cloth/ChosunSet/Cloth_Right_010'
+    category: 'Cloth'
+    pack: 'ChosunSet'
+  - id: 5024
+    name: 'Cloth_Right_011'
+    path: 'UnitParts/Cloth/ChosunSet/Cloth_Right_011'
+    category: 'Cloth'
+    pack: 'ChosunSet'
+  - id: 5025
+    name: 'Cloth_Right_012'
+    path: 'UnitParts/Cloth/ChosunSet/Cloth_Right_012'
+    category: 'Cloth'
+    pack: 'ChosunSet'
+  - id: 5026
+    name: 'Cloth_Right_013'
+    path: 'UnitParts/Cloth/ChosunSet/Cloth_Right_013'
+    category: 'Cloth'
+    pack: 'ChosunSet'
+  - id: 5027
+    name: 'Cloth_body_006'
+    path: 'UnitParts/Cloth/ChosunSet/Cloth_body_006'
+    category: 'Cloth'
+    pack: 'ChosunSet'
+  - id: 5028
+    name: 'Cloth_body_007'
+    path: 'UnitParts/Cloth/ChosunSet/Cloth_body_007'
+    category: 'Cloth'
+    pack: 'ChosunSet'
+  - id: 5029
+    name: 'Cloth_body_008'
+    path: 'UnitParts/Cloth/ChosunSet/Cloth_body_008'
+    category: 'Cloth'
+    pack: 'ChosunSet'
+  - id: 5030
+    name: 'Cloth_body_009'
+    path: 'UnitParts/Cloth/ChosunSet/Cloth_body_009'
+    category: 'Cloth'
+    pack: 'ChosunSet'
+  - id: 5031
+    name: 'Elf_Cloth_01'
+    path: 'UnitParts/Cloth/Elf/Elf_Cloth_01'
+    category: 'Cloth'
+    pack: 'Elf'
+  - id: 5032
+    name: 'Elf_Cloth_02'
+    path: 'UnitParts/Cloth/Elf/Elf_Cloth_02'
+    category: 'Cloth'
+    pack: 'Elf'
+  - id: 5033
+    name: 'Elf_Cloth_03'
+    path: 'UnitParts/Cloth/Elf/Elf_Cloth_03'
+    category: 'Cloth'
+    pack: 'Elf'
+  - id: 5034
+    name: 'Elf_Cloth_04'
+    path: 'UnitParts/Cloth/Elf/Elf_Cloth_04'
+    category: 'Cloth'
+    pack: 'Elf'
+  - id: 5035
+    name: 'Elf_Cloth_05'
+    path: 'UnitParts/Cloth/Elf/Elf_Cloth_05'
+    category: 'Cloth'
+    pack: 'Elf'
+  - id: 5036
+    name: 'Elf_Cloth_06'
+    path: 'UnitParts/Cloth/Elf/Elf_Cloth_06'
+    category: 'Cloth'
+    pack: 'Elf'
+  - id: 5037
+    name: 'Elf_Cloth_07'
+    path: 'UnitParts/Cloth/Elf/Elf_Cloth_07'
+    category: 'Cloth'
+    pack: 'Elf'
+  - id: 5038
+    name: 'Elf_Cloth_08'
+    path: 'UnitParts/Cloth/Elf/Elf_Cloth_08'
+    category: 'Cloth'
+    pack: 'Elf'
+  - id: 5039
+    name: 'Elf_Cloth_09'
+    path: 'UnitParts/Cloth/Elf/Elf_Cloth_09'
+    category: 'Cloth'
+    pack: 'Elf'
+  - id: 5040
+    name: 'Elf_Cloth_10'
+    path: 'UnitParts/Cloth/Elf/Elf_Cloth_10'
+    category: 'Cloth'
+    pack: 'Elf'
+  - id: 5041
+    name: 'Elf_Cloth_11'
+    path: 'UnitParts/Cloth/Elf/Elf_Cloth_11'
+    category: 'Cloth'
+    pack: 'Elf'
+  - id: 5042
+    name: 'Elf_Cloth_12'
+    path: 'UnitParts/Cloth/Elf/Elf_Cloth_12'
+    category: 'Cloth'
+    pack: 'Elf'
+  - id: 5043
+    name: 'Elf_Cloth_13'
+    path: 'UnitParts/Cloth/Elf/Elf_Cloth_13'
+    category: 'Cloth'
+    pack: 'Elf'
+  - id: 5044
+    name: 'Elf_Cloth_14'
+    path: 'UnitParts/Cloth/Elf/Elf_Cloth_14'
+    category: 'Cloth'
+    pack: 'Elf'
+  - id: 5045
+    name: 'Elf_Cloth_15'
+    path: 'UnitParts/Cloth/Elf/Elf_Cloth_15'
+    category: 'Cloth'
+    pack: 'Elf'
+  - id: 5046
+    name: 'Elf_Cloth_16'
+    path: 'UnitParts/Cloth/Elf/Elf_Cloth_16'
+    category: 'Cloth'
+    pack: 'Elf'
+  - id: 5047
+    name: 'Elf_Cloth_17'
+    path: 'UnitParts/Cloth/Elf/Elf_Cloth_17'
+    category: 'Cloth'
+    pack: 'Elf'
+  - id: 5048
+    name: 'Elf_Cloth_18'
+    path: 'UnitParts/Cloth/Elf/Elf_Cloth_18'
+    category: 'Cloth'
+    pack: 'Elf'
+  - id: 5049
+    name: 'Elf_Cloth_19'
+    path: 'UnitParts/Cloth/Elf/Elf_Cloth_19'
+    category: 'Cloth'
+    pack: 'Elf'
+  - id: 5050
+    name: 'Elf_Cloth_20'
+    path: 'UnitParts/Cloth/Elf/Elf_Cloth_20'
+    category: 'Cloth'
+    pack: 'Elf'
+  - id: 5051
+    name: 'Cloth_1'
+    path: 'UnitParts/Cloth/Legacy/Cloth_1'
+    category: 'Cloth'
+    pack: 'Legacy'
+  - id: 5052
+    name: 'Cloth_10'
+    path: 'UnitParts/Cloth/Legacy/Cloth_10'
+    category: 'Cloth'
+    pack: 'Legacy'
+  - id: 5053
+    name: 'Cloth_11'
+    path: 'UnitParts/Cloth/Legacy/Cloth_11'
+    category: 'Cloth'
+    pack: 'Legacy'
+  - id: 5054
+    name: 'Cloth_12'
+    path: 'UnitParts/Cloth/Legacy/Cloth_12'
+    category: 'Cloth'
+    pack: 'Legacy'
+  - id: 5055
+    name: 'Cloth_2'
+    path: 'UnitParts/Cloth/Legacy/Cloth_2'
+    category: 'Cloth'
+    pack: 'Legacy'
+  - id: 5056
+    name: 'Cloth_3'
+    path: 'UnitParts/Cloth/Legacy/Cloth_3'
+    category: 'Cloth'
+    pack: 'Legacy'
+  - id: 5057
+    name: 'Cloth_4'
+    path: 'UnitParts/Cloth/Legacy/Cloth_4'
+    category: 'Cloth'
+    pack: 'Legacy'
+  - id: 5058
+    name: 'Cloth_5'
+    path: 'UnitParts/Cloth/Legacy/Cloth_5'
+    category: 'Cloth'
+    pack: 'Legacy'
+  - id: 5059
+    name: 'Cloth_6'
+    path: 'UnitParts/Cloth/Legacy/Cloth_6'
+    category: 'Cloth'
+    pack: 'Legacy'
+  - id: 5060
+    name: 'Cloth_7'
+    path: 'UnitParts/Cloth/Legacy/Cloth_7'
+    category: 'Cloth'
+    pack: 'Legacy'
+  - id: 5061
+    name: 'Cloth_8'
+    path: 'UnitParts/Cloth/Legacy/Cloth_8'
+    category: 'Cloth'
+    pack: 'Legacy'
+  - id: 5062
+    name: 'Cloth_9'
+    path: 'UnitParts/Cloth/Legacy/Cloth_9'
+    category: 'Cloth'
+    pack: 'Legacy'
+  - id: 5063
+    name: 'F_SR_Cloth'
+    path: 'UnitParts/Cloth/Legacy/F_SR_Cloth'
+    category: 'Cloth'
+    pack: 'Legacy'
+  - id: 5064
+    name: 'Orc_Cloth_01'
+    path: 'UnitParts/Cloth/MS_Orc/Orc_Cloth_01'
+    category: 'Cloth'
+    pack: 'MS_Orc'
+  - id: 5065
+    name: 'Orc_Cloth_02'
+    path: 'UnitParts/Cloth/MS_Orc/Orc_Cloth_02'
+    category: 'Cloth'
+    pack: 'MS_Orc'
+  - id: 5066
+    name: 'Orc_Cloth_03'
+    path: 'UnitParts/Cloth/MS_Orc/Orc_Cloth_03'
+    category: 'Cloth'
+    pack: 'MS_Orc'
+  - id: 5067
+    name: 'Orc_Cloth_04'
+    path: 'UnitParts/Cloth/MS_Orc/Orc_Cloth_04'
+    category: 'Cloth'
+    pack: 'MS_Orc'
+  - id: 5068
+    name: 'Orc_Cloth_05'
+    path: 'UnitParts/Cloth/MS_Orc/Orc_Cloth_05'
+    category: 'Cloth'
+    pack: 'MS_Orc'
+  - id: 5069
+    name: 'dress_1'
+    path: 'UnitParts/Cloth/ModernPackVer1/dress_1'
+    category: 'Cloth'
+    pack: 'ModernPackVer1'
+  - id: 5070
+    name: 'dress_1_c1'
+    path: 'UnitParts/Cloth/ModernPackVer1/dress_1_c1'
+    category: 'Cloth'
+    pack: 'ModernPackVer1'
+  - id: 5071
+    name: 'dress_1_c2'
+    path: 'UnitParts/Cloth/ModernPackVer1/dress_1_c2'
+    category: 'Cloth'
+    pack: 'ModernPackVer1'
+  - id: 5072
+    name: 'dress_1_g'
+    path: 'UnitParts/Cloth/ModernPackVer1/dress_1_g'
+    category: 'Cloth'
+    pack: 'ModernPackVer1'
+  - id: 5073
+    name: 'dress_2'
+    path: 'UnitParts/Cloth/ModernPackVer1/dress_2'
+    category: 'Cloth'
+    pack: 'ModernPackVer1'
+  - id: 5074
+    name: 'dress_2_c1'
+    path: 'UnitParts/Cloth/ModernPackVer1/dress_2_c1'
+    category: 'Cloth'
+    pack: 'ModernPackVer1'
+  - id: 5075
+    name: 'dress_2_c2'
+    path: 'UnitParts/Cloth/ModernPackVer1/dress_2_c2'
+    category: 'Cloth'
+    pack: 'ModernPackVer1'
+  - id: 5076
+    name: 'dress_2_g'
+    path: 'UnitParts/Cloth/ModernPackVer1/dress_2_g'
+    category: 'Cloth'
+    pack: 'ModernPackVer1'
+  - id: 5077
+    name: 'dress_3'
+    path: 'UnitParts/Cloth/ModernPackVer1/dress_3'
+    category: 'Cloth'
+    pack: 'ModernPackVer1'
+  - id: 5078
+    name: 'dress_3_c1'
+    path: 'UnitParts/Cloth/ModernPackVer1/dress_3_c1'
+    category: 'Cloth'
+    pack: 'ModernPackVer1'
+  - id: 5079
+    name: 'dress_3_c2'
+    path: 'UnitParts/Cloth/ModernPackVer1/dress_3_c2'
+    category: 'Cloth'
+    pack: 'ModernPackVer1'
+  - id: 5080
+    name: 'dress_3_g'
+    path: 'UnitParts/Cloth/ModernPackVer1/dress_3_g'
+    category: 'Cloth'
+    pack: 'ModernPackVer1'
+  - id: 5081
+    name: 'dress_4'
+    path: 'UnitParts/Cloth/ModernPackVer1/dress_4'
+    category: 'Cloth'
+    pack: 'ModernPackVer1'
+  - id: 5082
+    name: 'dress_4_c1'
+    path: 'UnitParts/Cloth/ModernPackVer1/dress_4_c1'
+    category: 'Cloth'
+    pack: 'ModernPackVer1'
+  - id: 5083
+    name: 'dress_4_c2'
+    path: 'UnitParts/Cloth/ModernPackVer1/dress_4_c2'
+    category: 'Cloth'
+    pack: 'ModernPackVer1'
+  - id: 5084
+    name: 'dress_4_g'
+    path: 'UnitParts/Cloth/ModernPackVer1/dress_4_g'
+    category: 'Cloth'
+    pack: 'ModernPackVer1'
+  - id: 5085
+    name: 'dress_5'
+    path: 'UnitParts/Cloth/ModernPackVer1/dress_5'
+    category: 'Cloth'
+    pack: 'ModernPackVer1'
+  - id: 5086
+    name: 'dress_5_c1'
+    path: 'UnitParts/Cloth/ModernPackVer1/dress_5_c1'
+    category: 'Cloth'
+    pack: 'ModernPackVer1'
+  - id: 5087
+    name: 'dress_5_c2'
+    path: 'UnitParts/Cloth/ModernPackVer1/dress_5_c2'
+    category: 'Cloth'
+    pack: 'ModernPackVer1'
+  - id: 5088
+    name: 'dress_5_g'
+    path: 'UnitParts/Cloth/ModernPackVer1/dress_5_g'
+    category: 'Cloth'
+    pack: 'ModernPackVer1'
+  - id: 5089
+    name: 'farmer'
+    path: 'UnitParts/Cloth/ModernPackVer1/farmer'
+    category: 'Cloth'
+    pack: 'ModernPackVer1'
+  - id: 5090
+    name: 'farmer_c1'
+    path: 'UnitParts/Cloth/ModernPackVer1/farmer_c1'
+    category: 'Cloth'
+    pack: 'ModernPackVer1'
+  - id: 5091
+    name: 'farmer_c2'
+    path: 'UnitParts/Cloth/ModernPackVer1/farmer_c2'
+    category: 'Cloth'
+    pack: 'ModernPackVer1'
+  - id: 5092
+    name: 'farmer_g'
+    path: 'UnitParts/Cloth/ModernPackVer1/farmer_g'
+    category: 'Cloth'
+    pack: 'ModernPackVer1'
+  - id: 5093
+    name: 'hoodie'
+    path: 'UnitParts/Cloth/ModernPackVer1/hoodie'
+    category: 'Cloth'
+    pack: 'ModernPackVer1'
+  - id: 5094
+    name: 'hoodie_c1'
+    path: 'UnitParts/Cloth/ModernPackVer1/hoodie_c1'
+    category: 'Cloth'
+    pack: 'ModernPackVer1'
+  - id: 5095
+    name: 'hoodie_c2'
+    path: 'UnitParts/Cloth/ModernPackVer1/hoodie_c2'
+    category: 'Cloth'
+    pack: 'ModernPackVer1'
+  - id: 5096
+    name: 'suit_1'
+    path: 'UnitParts/Cloth/ModernPackVer1/suit_1'
+    category: 'Cloth'
+    pack: 'ModernPackVer1'
+  - id: 5097
+    name: 'suit_1_c1'
+    path: 'UnitParts/Cloth/ModernPackVer1/suit_1_c1'
+    category: 'Cloth'
+    pack: 'ModernPackVer1'
+  - id: 5098
+    name: 'suit_1_c2'
+    path: 'UnitParts/Cloth/ModernPackVer1/suit_1_c2'
+    category: 'Cloth'
+    pack: 'ModernPackVer1'
+  - id: 5099
+    name: 'suit_1_g'
+    path: 'UnitParts/Cloth/ModernPackVer1/suit_1_g'
+    category: 'Cloth'
+    pack: 'ModernPackVer1'
+  - id: 5100
+    name: 'suit_2'
+    path: 'UnitParts/Cloth/ModernPackVer1/suit_2'
+    category: 'Cloth'
+    pack: 'ModernPackVer1'
+  - id: 5101
+    name: 'suit_2_c1'
+    path: 'UnitParts/Cloth/ModernPackVer1/suit_2_c1'
+    category: 'Cloth'
+    pack: 'ModernPackVer1'
+  - id: 5102
+    name: 'suit_2_c2'
+    path: 'UnitParts/Cloth/ModernPackVer1/suit_2_c2'
+    category: 'Cloth'
+    pack: 'ModernPackVer1'
+  - id: 5103
+    name: 'suit_2_g'
+    path: 'UnitParts/Cloth/ModernPackVer1/suit_2_g'
+    category: 'Cloth'
+    pack: 'ModernPackVer1'
+  - id: 5104
+    name: 'suit_3'
+    path: 'UnitParts/Cloth/ModernPackVer1/suit_3'
+    category: 'Cloth'
+    pack: 'ModernPackVer1'
+  - id: 5105
+    name: 'suit_3_c1'
+    path: 'UnitParts/Cloth/ModernPackVer1/suit_3_c1'
+    category: 'Cloth'
+    pack: 'ModernPackVer1'
+  - id: 5106
+    name: 'suit_3_c2'
+    path: 'UnitParts/Cloth/ModernPackVer1/suit_3_c2'
+    category: 'Cloth'
+    pack: 'ModernPackVer1'
+  - id: 5107
+    name: 'suit_3_g'
+    path: 'UnitParts/Cloth/ModernPackVer1/suit_3_g'
+    category: 'Cloth'
+    pack: 'ModernPackVer1'
+  - id: 5108
+    name: 'tee_1'
+    path: 'UnitParts/Cloth/ModernPackVer1/tee_1'
+    category: 'Cloth'
+    pack: 'ModernPackVer1'
+  - id: 5109
+    name: 'tee_1_c1'
+    path: 'UnitParts/Cloth/ModernPackVer1/tee_1_c1'
+    category: 'Cloth'
+    pack: 'ModernPackVer1'
+  - id: 5110
+    name: 'tee_1_g1'
+    path: 'UnitParts/Cloth/ModernPackVer1/tee_1_g1'
+    category: 'Cloth'
+    pack: 'ModernPackVer1'
+  - id: 5111
+    name: 'tee_1_g2'
+    path: 'UnitParts/Cloth/ModernPackVer1/tee_1_g2'
+    category: 'Cloth'
+    pack: 'ModernPackVer1'
+  - id: 5112
+    name: 'tee_2'
+    path: 'UnitParts/Cloth/ModernPackVer1/tee_2'
+    category: 'Cloth'
+    pack: 'ModernPackVer1'
+  - id: 5113
+    name: 'tee_2_c1'
+    path: 'UnitParts/Cloth/ModernPackVer1/tee_2_c1'
+    category: 'Cloth'
+    pack: 'ModernPackVer1'
+  - id: 5114
+    name: 'tee_2_c2'
+    path: 'UnitParts/Cloth/ModernPackVer1/tee_2_c2'
+    category: 'Cloth'
+    pack: 'ModernPackVer1'
+  - id: 5115
+    name: 'tee_2_g'
+    path: 'UnitParts/Cloth/ModernPackVer1/tee_2_g'
+    category: 'Cloth'
+    pack: 'ModernPackVer1'
+  - id: 5116
+    name: 'tee_3'
+    path: 'UnitParts/Cloth/ModernPackVer1/tee_3'
+    category: 'Cloth'
+    pack: 'ModernPackVer1'
+  - id: 5117
+    name: 'tee_3_c1'
+    path: 'UnitParts/Cloth/ModernPackVer1/tee_3_c1'
+    category: 'Cloth'
+    pack: 'ModernPackVer1'
+  - id: 5118
+    name: 'tee_3_c2'
+    path: 'UnitParts/Cloth/ModernPackVer1/tee_3_c2'
+    category: 'Cloth'
+    pack: 'ModernPackVer1'
+  - id: 5119
+    name: 'tee_3_g'
+    path: 'UnitParts/Cloth/ModernPackVer1/tee_3_g'
+    category: 'Cloth'
+    pack: 'ModernPackVer1'
+  - id: 5120
+    name: 'winter1'
+    path: 'UnitParts/Cloth/ModernPackVer1/winter1'
+    category: 'Cloth'
+    pack: 'ModernPackVer1'
+  - id: 5121
+    name: 'winter1_c1'
+    path: 'UnitParts/Cloth/ModernPackVer1/winter1_c1'
+    category: 'Cloth'
+    pack: 'ModernPackVer1'
+  - id: 5122
+    name: 'winter1_c2'
+    path: 'UnitParts/Cloth/ModernPackVer1/winter1_c2'
+    category: 'Cloth'
+    pack: 'ModernPackVer1'
+  - id: 5123
+    name: 'winter1_g'
+    path: 'UnitParts/Cloth/ModernPackVer1/winter1_g'
+    category: 'Cloth'
+    pack: 'ModernPackVer1'
+  - id: 5124
+    name: 'winter2'
+    path: 'UnitParts/Cloth/ModernPackVer1/winter2'
+    category: 'Cloth'
+    pack: 'ModernPackVer1'
+  - id: 5125
+    name: 'winter2_c1'
+    path: 'UnitParts/Cloth/ModernPackVer1/winter2_c1'
+    category: 'Cloth'
+    pack: 'ModernPackVer1'
+  - id: 5126
+    name: 'winter2_c2'
+    path: 'UnitParts/Cloth/ModernPackVer1/winter2_c2'
+    category: 'Cloth'
+    pack: 'ModernPackVer1'
+  - id: 5127
+    name: 'winter2_g'
+    path: 'UnitParts/Cloth/ModernPackVer1/winter2_g'
+    category: 'Cloth'
+    pack: 'ModernPackVer1'
+  - id: 5128
+    name: 'winter3'
+    path: 'UnitParts/Cloth/ModernPackVer1/winter3'
+    category: 'Cloth'
+    pack: 'ModernPackVer1'
+  - id: 5129
+    name: 'winter3_c1'
+    path: 'UnitParts/Cloth/ModernPackVer1/winter3_c1'
+    category: 'Cloth'
+    pack: 'ModernPackVer1'
+  - id: 5130
+    name: 'winter3_c2'
+    path: 'UnitParts/Cloth/ModernPackVer1/winter3_c2'
+    category: 'Cloth'
+    pack: 'ModernPackVer1'
+  - id: 5131
+    name: 'winter3_g'
+    path: 'UnitParts/Cloth/ModernPackVer1/winter3_g'
+    category: 'Cloth'
+    pack: 'ModernPackVer1'
+  - id: 5132
+    name: 'Cloth_Body_01'
+    path: 'UnitParts/Cloth/PaladinSet/Cloth_Body_01'
+    category: 'Cloth'
+    pack: 'PaladinSet'
+  - id: 5133
+    name: 'Cloth_Body_02'
+    path: 'UnitParts/Cloth/PaladinSet/Cloth_Body_02'
+    category: 'Cloth'
+    pack: 'PaladinSet'
+  - id: 5134
+    name: 'Cloth_Body_03'
+    path: 'UnitParts/Cloth/PaladinSet/Cloth_Body_03'
+    category: 'Cloth'
+    pack: 'PaladinSet'
+  - id: 5135
+    name: 'Cloth_Body_04'
+    path: 'UnitParts/Cloth/PaladinSet/Cloth_Body_04'
+    category: 'Cloth'
+    pack: 'PaladinSet'
+  - id: 5136
+    name: 'Cloth_Body_05'
+    path: 'UnitParts/Cloth/PaladinSet/Cloth_Body_05'
+    category: 'Cloth'
+    pack: 'PaladinSet'
+  - id: 5137
+    name: 'Cloth_Body_06'
+    path: 'UnitParts/Cloth/PaladinSet/Cloth_Body_06'
+    category: 'Cloth'
+    pack: 'PaladinSet'
+  - id: 5138
+    name: 'Cloth_Left_01'
+    path: 'UnitParts/Cloth/PaladinSet/Cloth_Left_01'
+    category: 'Cloth'
+    pack: 'PaladinSet'
+  - id: 5139
+    name: 'Cloth_Left_02'
+    path: 'UnitParts/Cloth/PaladinSet/Cloth_Left_02'
+    category: 'Cloth'
+    pack: 'PaladinSet'
+  - id: 5140
+    name: 'Cloth_Left_03'
+    path: 'UnitParts/Cloth/PaladinSet/Cloth_Left_03'
+    category: 'Cloth'
+    pack: 'PaladinSet'
+  - id: 5141
+    name: 'Cloth_Left_04'
+    path: 'UnitParts/Cloth/PaladinSet/Cloth_Left_04'
+    category: 'Cloth'
+    pack: 'PaladinSet'
+  - id: 5142
+    name: 'Cloth_Left_05'
+    path: 'UnitParts/Cloth/PaladinSet/Cloth_Left_05'
+    category: 'Cloth'
+    pack: 'PaladinSet'
+  - id: 5143
+    name: 'Cloth_Left_06'
+    path: 'UnitParts/Cloth/PaladinSet/Cloth_Left_06'
+    category: 'Cloth'
+    pack: 'PaladinSet'
+  - id: 5144
+    name: 'Cloth_Right_01'
+    path: 'UnitParts/Cloth/PaladinSet/Cloth_Right_01'
+    category: 'Cloth'
+    pack: 'PaladinSet'
+  - id: 5145
+    name: 'Cloth_Right_02'
+    path: 'UnitParts/Cloth/PaladinSet/Cloth_Right_02'
+    category: 'Cloth'
+    pack: 'PaladinSet'
+  - id: 5146
+    name: 'Cloth_Right_03'
+    path: 'UnitParts/Cloth/PaladinSet/Cloth_Right_03'
+    category: 'Cloth'
+    pack: 'PaladinSet'
+  - id: 5147
+    name: 'Cloth_Right_04'
+    path: 'UnitParts/Cloth/PaladinSet/Cloth_Right_04'
+    category: 'Cloth'
+    pack: 'PaladinSet'
+  - id: 5148
+    name: 'Cloth_Right_05'
+    path: 'UnitParts/Cloth/PaladinSet/Cloth_Right_05'
+    category: 'Cloth'
+    pack: 'PaladinSet'
+  - id: 5149
+    name: 'Cloth_Right_06'
+    path: 'UnitParts/Cloth/PaladinSet/Cloth_Right_06'
+    category: 'Cloth'
+    pack: 'PaladinSet'
+  - id: 5150
+    name: 'Cloth_Archer_1'
+    path: 'UnitParts/Cloth/RetroHeroes/Cloth_Archer_1'
+    category: 'Cloth'
+    pack: 'RetroHeroes'
+  - id: 5151
+    name: 'Cloth_Archer_2'
+    path: 'UnitParts/Cloth/RetroHeroes/Cloth_Archer_2'
+    category: 'Cloth'
+    pack: 'RetroHeroes'
+  - id: 5152
+    name: 'Cloth_Healer_1'
+    path: 'UnitParts/Cloth/RetroHeroes/Cloth_Healer_1'
+    category: 'Cloth'
+    pack: 'RetroHeroes'
+  - id: 5153
+    name: 'Cloth_Healer_2'
+    path: 'UnitParts/Cloth/RetroHeroes/Cloth_Healer_2'
+    category: 'Cloth'
+    pack: 'RetroHeroes'
+  - id: 5154
+    name: 'Cloth_Knight_1'
+    path: 'UnitParts/Cloth/RetroHeroes/Cloth_Knight_1'
+    category: 'Cloth'
+    pack: 'RetroHeroes'
+  - id: 5155
+    name: 'Cloth_Knight_2'
+    path: 'UnitParts/Cloth/RetroHeroes/Cloth_Knight_2'
+    category: 'Cloth'
+    pack: 'RetroHeroes'
+  - id: 5156
+    name: 'Cloth_Rogue_1'
+    path: 'UnitParts/Cloth/RetroHeroes/Cloth_Rogue_1'
+    category: 'Cloth'
+    pack: 'RetroHeroes'
+  - id: 5157
+    name: 'Cloth_Rogue_2'
+    path: 'UnitParts/Cloth/RetroHeroes/Cloth_Rogue_2'
+    category: 'Cloth'
+    pack: 'RetroHeroes'
+  - id: 5158
+    name: 'Cloth_Sorcerer'
+    path: 'UnitParts/Cloth/RetroHeroes/Cloth_Sorcerer'
+    category: 'Cloth'
+    pack: 'RetroHeroes'
+  - id: 5159
+    name: 'Cloth_Sorceress'
+    path: 'UnitParts/Cloth/RetroHeroes/Cloth_Sorceress'
+    category: 'Cloth'
+    pack: 'RetroHeroes'
+  - id: 5160
+    name: 'Undead_Cloth_01'
+    path: 'UnitParts/Cloth/Undead/Undead_Cloth_01'
+    category: 'Cloth'
+    pack: 'Undead'
+  - id: 5161
+    name: 'Undead_Cloth_02'
+    path: 'UnitParts/Cloth/Undead/Undead_Cloth_02'
+    category: 'Cloth'
+    pack: 'Undead'
+  - id: 5162
+    name: 'Undead_Cloth_03'
+    path: 'UnitParts/Cloth/Undead/Undead_Cloth_03'
+    category: 'Cloth'
+    pack: 'Undead'
+  - id: 5163
+    name: 'Undead_Cloth_04'
+    path: 'UnitParts/Cloth/Undead/Undead_Cloth_04'
+    category: 'Cloth'
+    pack: 'Undead'
+  - id: 5164
+    name: 'Undead_Cloth_05'
+    path: 'UnitParts/Cloth/Undead/Undead_Cloth_05'
+    category: 'Cloth'
+    pack: 'Undead'
+  - id: 5165
+    name: 'Undead_Cloth_06'
+    path: 'UnitParts/Cloth/Undead/Undead_Cloth_06'
+    category: 'Cloth'
+    pack: 'Undead'
+  - id: 5166
+    name: 'Undead_Cloth_07'
+    path: 'UnitParts/Cloth/Undead/Undead_Cloth_07'
+    category: 'Cloth'
+    pack: 'Undead'
+  - id: 5167
+    name: 'Normal_Cloth1'
+    path: 'UnitParts/Cloth/Ver121/Normal_Cloth1'
+    category: 'Cloth'
+    pack: 'Ver121'
+  - id: 5168
+    name: 'New_Cloth_01'
+    path: 'UnitParts/Cloth/Ver300/New_Cloth_01'
+    category: 'Cloth'
+    pack: 'Ver300'
+  - id: 5169
+    name: 'New_Cloth_02'
+    path: 'UnitParts/Cloth/Ver300/New_Cloth_02'
+    category: 'Cloth'
+    pack: 'Ver300'
+  - id: 5170
+    name: 'New_Cloth_03'
+    path: 'UnitParts/Cloth/Ver300/New_Cloth_03'
+    category: 'Cloth'
+    pack: 'Ver300'
+  - id: 5171
+    name: 'New_Cloth_04'
+    path: 'UnitParts/Cloth/Ver300/New_Cloth_04'
+    category: 'Cloth'
+    pack: 'Ver300'
+  - id: 5172
+    name: 'New_Cloth_05'
+    path: 'UnitParts/Cloth/Ver300/New_Cloth_05'
+    category: 'Cloth'
+    pack: 'Ver300'
+  - id: 5173
+    name: 'New_Cloth_06'
+    path: 'UnitParts/Cloth/Ver300/New_Cloth_06'
+    category: 'Cloth'
+    pack: 'Ver300'
+  - id: 5174
+    name: 'New_Cloth_07'
+    path: 'UnitParts/Cloth/Ver300/New_Cloth_07'
+    category: 'Cloth'
+    pack: 'Ver300'
+  - id: 5175
+    name: 'New_Cloth_08'
+    path: 'UnitParts/Cloth/Ver300/New_Cloth_08'
+    category: 'Cloth'
+    pack: 'Ver300'
+  - id: 5176
+    name: 'New_Cloth_09'
+    path: 'UnitParts/Cloth/Ver300/New_Cloth_09'
+    category: 'Cloth'
+    pack: 'Ver300'
+  - id: 5177
+    name: 'New_Cloth_10'
+    path: 'UnitParts/Cloth/Ver300/New_Cloth_10'
+    category: 'Cloth'
+    pack: 'Ver300'
+  - id: 5178
+    name: 'New_Cloth_11'
+    path: 'UnitParts/Cloth/Ver300/New_Cloth_11'
+    category: 'Cloth'
+    pack: 'Ver300'
+  - id: 5179
+    name: 'New_Cloth_12'
+    path: 'UnitParts/Cloth/Ver300/New_Cloth_12'
+    category: 'Cloth'
+    pack: 'Ver300'
+  - id: 6000
+    name: 'Pant_Left_001'
+    path: 'UnitParts/Pant/ChosunSet/Pant_Left_001'
+    category: 'Pant'
+    pack: 'ChosunSet'
+  - id: 6001
+    name: 'Pant_Left_002'
+    path: 'UnitParts/Pant/ChosunSet/Pant_Left_002'
+    category: 'Pant'
+    pack: 'ChosunSet'
+  - id: 6002
+    name: 'Pant_Right_001'
+    path: 'UnitParts/Pant/ChosunSet/Pant_Right_001'
+    category: 'Pant'
+    pack: 'ChosunSet'
+  - id: 6003
+    name: 'Pant_Right_002'
+    path: 'UnitParts/Pant/ChosunSet/Pant_Right_002'
+    category: 'Pant'
+    pack: 'ChosunSet'
+  - id: 6004
+    name: 'Elf_Pant_01'
+    path: 'UnitParts/Pant/Elf/Elf_Pant_01'
+    category: 'Pant'
+    pack: 'Elf'
+  - id: 6005
+    name: 'Elf_Pant_02'
+    path: 'UnitParts/Pant/Elf/Elf_Pant_02'
+    category: 'Pant'
+    pack: 'Elf'
+  - id: 6006
+    name: 'Elf_Pant_03'
+    path: 'UnitParts/Pant/Elf/Elf_Pant_03'
+    category: 'Pant'
+    pack: 'Elf'
+  - id: 6007
+    name: 'Elf_Pant_04'
+    path: 'UnitParts/Pant/Elf/Elf_Pant_04'
+    category: 'Pant'
+    pack: 'Elf'
+  - id: 6008
+    name: 'Elf_Pant_05'
+    path: 'UnitParts/Pant/Elf/Elf_Pant_05'
+    category: 'Pant'
+    pack: 'Elf'
+  - id: 6009
+    name: 'Elf_Pant_06'
+    path: 'UnitParts/Pant/Elf/Elf_Pant_06'
+    category: 'Pant'
+    pack: 'Elf'
+  - id: 6010
+    name: 'Elf_Pant_07'
+    path: 'UnitParts/Pant/Elf/Elf_Pant_07'
+    category: 'Pant'
+    pack: 'Elf'
+  - id: 6011
+    name: 'Elf_Pant_08'
+    path: 'UnitParts/Pant/Elf/Elf_Pant_08'
+    category: 'Pant'
+    pack: 'Elf'
+  - id: 6012
+    name: 'Elf_Pant_09'
+    path: 'UnitParts/Pant/Elf/Elf_Pant_09'
+    category: 'Pant'
+    pack: 'Elf'
+  - id: 6013
+    name: 'Elf_Pant_10'
+    path: 'UnitParts/Pant/Elf/Elf_Pant_10'
+    category: 'Pant'
+    pack: 'Elf'
+  - id: 6014
+    name: 'Elf_Pant_11'
+    path: 'UnitParts/Pant/Elf/Elf_Pant_11'
+    category: 'Pant'
+    pack: 'Elf'
+  - id: 6015
+    name: 'Elf_Pant_12'
+    path: 'UnitParts/Pant/Elf/Elf_Pant_12'
+    category: 'Pant'
+    pack: 'Elf'
+  - id: 6016
+    name: 'Elf_Pant_13'
+    path: 'UnitParts/Pant/Elf/Elf_Pant_13'
+    category: 'Pant'
+    pack: 'Elf'
+  - id: 6017
+    name: 'Elf_Pant_14'
+    path: 'UnitParts/Pant/Elf/Elf_Pant_14'
+    category: 'Pant'
+    pack: 'Elf'
+  - id: 6018
+    name: 'Elf_Pant_15'
+    path: 'UnitParts/Pant/Elf/Elf_Pant_15'
+    category: 'Pant'
+    pack: 'Elf'
+  - id: 6019
+    name: 'Elf_Pant_16'
+    path: 'UnitParts/Pant/Elf/Elf_Pant_16'
+    category: 'Pant'
+    pack: 'Elf'
+  - id: 6020
+    name: 'Elf_Pant_17'
+    path: 'UnitParts/Pant/Elf/Elf_Pant_17'
+    category: 'Pant'
+    pack: 'Elf'
+  - id: 6021
+    name: 'Elf_Pant_18'
+    path: 'UnitParts/Pant/Elf/Elf_Pant_18'
+    category: 'Pant'
+    pack: 'Elf'
+  - id: 6022
+    name: 'Elf_Pant_19'
+    path: 'UnitParts/Pant/Elf/Elf_Pant_19'
+    category: 'Pant'
+    pack: 'Elf'
+  - id: 6023
+    name: 'Elf_Pant_20'
+    path: 'UnitParts/Pant/Elf/Elf_Pant_20'
+    category: 'Pant'
+    pack: 'Elf'
+  - id: 6024
+    name: 'F_SR_Pants'
+    path: 'UnitParts/Pant/Legacy/F_SR_Pants'
+    category: 'Pant'
+    pack: 'Legacy'
+  - id: 6025
+    name: 'Foot_1'
+    path: 'UnitParts/Pant/Legacy/Foot_1'
+    category: 'Pant'
+    pack: 'Legacy'
+  - id: 6026
+    name: 'Foot_2'
+    path: 'UnitParts/Pant/Legacy/Foot_2'
+    category: 'Pant'
+    pack: 'Legacy'
+  - id: 6027
+    name: 'Foot_3'
+    path: 'UnitParts/Pant/Legacy/Foot_3'
+    category: 'Pant'
+    pack: 'Legacy'
+  - id: 6028
+    name: 'Foot_4'
+    path: 'UnitParts/Pant/Legacy/Foot_4'
+    category: 'Pant'
+    pack: 'Legacy'
+  - id: 6029
+    name: 'Orc_Pant_01'
+    path: 'UnitParts/Pant/MS_Orc/Orc_Pant_01'
+    category: 'Pant'
+    pack: 'MS_Orc'
+  - id: 6030
+    name: 'Orc_Pant_02'
+    path: 'UnitParts/Pant/MS_Orc/Orc_Pant_02'
+    category: 'Pant'
+    pack: 'MS_Orc'
+  - id: 6031
+    name: 'Orc_Pant_03'
+    path: 'UnitParts/Pant/MS_Orc/Orc_Pant_03'
+    category: 'Pant'
+    pack: 'MS_Orc'
+  - id: 6032
+    name: 'Orc_Pant_04'
+    path: 'UnitParts/Pant/MS_Orc/Orc_Pant_04'
+    category: 'Pant'
+    pack: 'MS_Orc'
+  - id: 6033
+    name: 'Foot_m01'
+    path: 'UnitParts/Pant/ModernPackVer1/Foot_m01'
+    category: 'Pant'
+    pack: 'ModernPackVer1'
+  - id: 6034
+    name: 'Foot_m02'
+    path: 'UnitParts/Pant/ModernPackVer1/Foot_m02'
+    category: 'Pant'
+    pack: 'ModernPackVer1'
+  - id: 6035
+    name: 'Foot_m03'
+    path: 'UnitParts/Pant/ModernPackVer1/Foot_m03'
+    category: 'Pant'
+    pack: 'ModernPackVer1'
+  - id: 6036
+    name: 'Foot_m04'
+    path: 'UnitParts/Pant/ModernPackVer1/Foot_m04'
+    category: 'Pant'
+    pack: 'ModernPackVer1'
+  - id: 6037
+    name: 'Foot_m05'
+    path: 'UnitParts/Pant/ModernPackVer1/Foot_m05'
+    category: 'Pant'
+    pack: 'ModernPackVer1'
+  - id: 6038
+    name: 'Pant_Left_001'
+    path: 'UnitParts/Pant/PaladinSet/Pant_Left_001'
+    category: 'Pant'
+    pack: 'PaladinSet'
+  - id: 6039
+    name: 'Pant_Left_002'
+    path: 'UnitParts/Pant/PaladinSet/Pant_Left_002'
+    category: 'Pant'
+    pack: 'PaladinSet'
+  - id: 6040
+    name: 'Pant_Left_003'
+    path: 'UnitParts/Pant/PaladinSet/Pant_Left_003'
+    category: 'Pant'
+    pack: 'PaladinSet'
+  - id: 6041
+    name: 'Pant_Right_001'
+    path: 'UnitParts/Pant/PaladinSet/Pant_Right_001'
+    category: 'Pant'
+    pack: 'PaladinSet'
+  - id: 6042
+    name: 'Pant_Right_002'
+    path: 'UnitParts/Pant/PaladinSet/Pant_Right_002'
+    category: 'Pant'
+    pack: 'PaladinSet'
+  - id: 6043
+    name: 'Pant_Right_003'
+    path: 'UnitParts/Pant/PaladinSet/Pant_Right_003'
+    category: 'Pant'
+    pack: 'PaladinSet'
+  - id: 6044
+    name: 'Pant_Archer_2'
+    path: 'UnitParts/Pant/RetroHeroes/Pant_Archer_2'
+    category: 'Pant'
+    pack: 'RetroHeroes'
+  - id: 6045
+    name: 'Pant_Healer_1'
+    path: 'UnitParts/Pant/RetroHeroes/Pant_Healer_1'
+    category: 'Pant'
+    pack: 'RetroHeroes'
+  - id: 6046
+    name: 'Pant_Healer_2'
+    path: 'UnitParts/Pant/RetroHeroes/Pant_Healer_2'
+    category: 'Pant'
+    pack: 'RetroHeroes'
+  - id: 6047
+    name: 'Pant_Knight_1'
+    path: 'UnitParts/Pant/RetroHeroes/Pant_Knight_1'
+    category: 'Pant'
+    pack: 'RetroHeroes'
+  - id: 6048
+    name: 'Pant_Knight_2'
+    path: 'UnitParts/Pant/RetroHeroes/Pant_Knight_2'
+    category: 'Pant'
+    pack: 'RetroHeroes'
+  - id: 6049
+    name: 'Pant_Rogue_1'
+    path: 'UnitParts/Pant/RetroHeroes/Pant_Rogue_1'
+    category: 'Pant'
+    pack: 'RetroHeroes'
+  - id: 6050
+    name: 'Pant_Rogue_2'
+    path: 'UnitParts/Pant/RetroHeroes/Pant_Rogue_2'
+    category: 'Pant'
+    pack: 'RetroHeroes'
+  - id: 6051
+    name: 'Pant_Sorcerer'
+    path: 'UnitParts/Pant/RetroHeroes/Pant_Sorcerer'
+    category: 'Pant'
+    pack: 'RetroHeroes'
+  - id: 6052
+    name: 'Pant_Sorceress'
+    path: 'UnitParts/Pant/RetroHeroes/Pant_Sorceress'
+    category: 'Pant'
+    pack: 'RetroHeroes'
+  - id: 6053
+    name: 'Undead_Pant_01'
+    path: 'UnitParts/Pant/Undead/Undead_Pant_01'
+    category: 'Pant'
+    pack: 'Undead'
+  - id: 6054
+    name: 'Undead_Pant_02'
+    path: 'UnitParts/Pant/Undead/Undead_Pant_02'
+    category: 'Pant'
+    pack: 'Undead'
+  - id: 6055
+    name: 'Undead_Pant_03'
+    path: 'UnitParts/Pant/Undead/Undead_Pant_03'
+    category: 'Pant'
+    pack: 'Undead'
+  - id: 6056
+    name: 'Undead_Pant_04'
+    path: 'UnitParts/Pant/Undead/Undead_Pant_04'
+    category: 'Pant'
+    pack: 'Undead'
+  - id: 6057
+    name: 'Undead_Pant_05'
+    path: 'UnitParts/Pant/Undead/Undead_Pant_05'
+    category: 'Pant'
+    pack: 'Undead'
+  - id: 6058
+    name: 'New_Pant_01'
+    path: 'UnitParts/Pant/Ver300/New_Pant_01'
+    category: 'Pant'
+    pack: 'Ver300'
+  - id: 6059
+    name: 'New_Pant_02'
+    path: 'UnitParts/Pant/Ver300/New_Pant_02'
+    category: 'Pant'
+    pack: 'Ver300'
+  - id: 6060
+    name: 'New_Pant_03'
+    path: 'UnitParts/Pant/Ver300/New_Pant_03'
+    category: 'Pant'
+    pack: 'Ver300'
+  - id: 6061
+    name: 'New_Pant_04'
+    path: 'UnitParts/Pant/Ver300/New_Pant_04'
+    category: 'Pant'
+    pack: 'Ver300'
+  - id: 6062
+    name: 'New_Pant_05'
+    path: 'UnitParts/Pant/Ver300/New_Pant_05'
+    category: 'Pant'
+    pack: 'Ver300'
+  - id: 6063
+    name: 'New_Pant_06'
+    path: 'UnitParts/Pant/Ver300/New_Pant_06'
+    category: 'Pant'
+    pack: 'Ver300'
+  - id: 6064
+    name: 'New_Pant_07'
+    path: 'UnitParts/Pant/Ver300/New_Pant_07'
+    category: 'Pant'
+    pack: 'Ver300'
+  - id: 6065
+    name: 'New_Pant_08'
+    path: 'UnitParts/Pant/Ver300/New_Pant_08'
+    category: 'Pant'
+    pack: 'Ver300'
+  - id: 6066
+    name: 'New_Pant_09'
+    path: 'UnitParts/Pant/Ver300/New_Pant_09'
+    category: 'Pant'
+    pack: 'Ver300'
+  - id: 6067
+    name: 'New_Pant_10'
+    path: 'UnitParts/Pant/Ver300/New_Pant_10'
+    category: 'Pant'
+    pack: 'Ver300'
+  - id: 6068
+    name: 'New_Pant_11'
+    path: 'UnitParts/Pant/Ver300/New_Pant_11'
+    category: 'Pant'
+    pack: 'Ver300'
+  - id: 6069
+    name: 'New_Pant_12'
+    path: 'UnitParts/Pant/Ver300/New_Pant_12'
+    category: 'Pant'
+    pack: 'Ver300'
+  - id: 7000
+    name: 'Helmet_001'
+    path: 'UnitParts/Helmet/ChosunSet/Helmet_001'
+    category: 'Helmet'
+    pack: 'ChosunSet'
+  - id: 7001
+    name: 'Helmet_002'
+    path: 'UnitParts/Helmet/ChosunSet/Helmet_002'
+    category: 'Helmet'
+    pack: 'ChosunSet'
+  - id: 7002
+    name: 'Helmet_003'
+    path: 'UnitParts/Helmet/ChosunSet/Helmet_003'
+    category: 'Helmet'
+    pack: 'ChosunSet'
+  - id: 7003
+    name: 'Helmet_004'
+    path: 'UnitParts/Helmet/ChosunSet/Helmet_004'
+    category: 'Helmet'
+    pack: 'ChosunSet'
+  - id: 7004
+    name: 'Helmet_005'
+    path: 'UnitParts/Helmet/ChosunSet/Helmet_005'
+    category: 'Helmet'
+    pack: 'ChosunSet'
+  - id: 7005
+    name: 'Helmet_006'
+    path: 'UnitParts/Helmet/ChosunSet/Helmet_006'
+    category: 'Helmet'
+    pack: 'ChosunSet'
+  - id: 7006
+    name: 'Helmet_007'
+    path: 'UnitParts/Helmet/ChosunSet/Helmet_007'
+    category: 'Helmet'
+    pack: 'ChosunSet'
+  - id: 7007
+    name: 'Helmet_008'
+    path: 'UnitParts/Helmet/ChosunSet/Helmet_008'
+    category: 'Helmet'
+    pack: 'ChosunSet'
+  - id: 7008
+    name: 'Helmet_009'
+    path: 'UnitParts/Helmet/ChosunSet/Helmet_009'
+    category: 'Helmet'
+    pack: 'ChosunSet'
+  - id: 7009
+    name: 'Helmet_010'
+    path: 'UnitParts/Helmet/ChosunSet/Helmet_010'
+    category: 'Helmet'
+    pack: 'ChosunSet'
+  - id: 7010
+    name: 'Helmet_011'
+    path: 'UnitParts/Helmet/ChosunSet/Helmet_011'
+    category: 'Helmet'
+    pack: 'ChosunSet'
+  - id: 7011
+    name: 'Helmet_012'
+    path: 'UnitParts/Helmet/ChosunSet/Helmet_012'
+    category: 'Helmet'
+    pack: 'ChosunSet'
+  - id: 7012
+    name: 'Elf_Helmet_01'
+    path: 'UnitParts/Helmet/Elf/Elf_Helmet_01'
+    category: 'Helmet'
+    pack: 'Elf'
+  - id: 7013
+    name: 'Elf_Helmet_02'
+    path: 'UnitParts/Helmet/Elf/Elf_Helmet_02'
+    category: 'Helmet'
+    pack: 'Elf'
+  - id: 7014
+    name: 'Elf_Helmet_03'
+    path: 'UnitParts/Helmet/Elf/Elf_Helmet_03'
+    category: 'Helmet'
+    pack: 'Elf'
+  - id: 7015
+    name: 'Elf_Helmet_04'
+    path: 'UnitParts/Helmet/Elf/Elf_Helmet_04'
+    category: 'Helmet'
+    pack: 'Elf'
+  - id: 7016
+    name: 'Elf_Helmet_05'
+    path: 'UnitParts/Helmet/Elf/Elf_Helmet_05'
+    category: 'Helmet'
+    pack: 'Elf'
+  - id: 7017
+    name: 'Elf_Helmet_06'
+    path: 'UnitParts/Helmet/Elf/Elf_Helmet_06'
+    category: 'Helmet'
+    pack: 'Elf'
+  - id: 7018
+    name: 'Elf_Helmet_07'
+    path: 'UnitParts/Helmet/Elf/Elf_Helmet_07'
+    category: 'Helmet'
+    pack: 'Elf'
+  - id: 7019
+    name: 'Elf_Helmet_08'
+    path: 'UnitParts/Helmet/Elf/Elf_Helmet_08'
+    category: 'Helmet'
+    pack: 'Elf'
+  - id: 7020
+    name: 'Elf_Helmet_09'
+    path: 'UnitParts/Helmet/Elf/Elf_Helmet_09'
+    category: 'Helmet'
+    pack: 'Elf'
+  - id: 7021
+    name: 'Elf_Helmet_10'
+    path: 'UnitParts/Helmet/Elf/Elf_Helmet_10'
+    category: 'Helmet'
+    pack: 'Elf'
+  - id: 7022
+    name: 'Elf_Helmet_11'
+    path: 'UnitParts/Helmet/Elf/Elf_Helmet_11'
+    category: 'Helmet'
+    pack: 'Elf'
+  - id: 7023
+    name: 'Elf_Helmet_12'
+    path: 'UnitParts/Helmet/Elf/Elf_Helmet_12'
+    category: 'Helmet'
+    pack: 'Elf'
+  - id: 7024
+    name: 'Elf_Helmet_13'
+    path: 'UnitParts/Helmet/Elf/Elf_Helmet_13'
+    category: 'Helmet'
+    pack: 'Elf'
+  - id: 7025
+    name: 'Elf_Helmet_14'
+    path: 'UnitParts/Helmet/Elf/Elf_Helmet_14'
+    category: 'Helmet'
+    pack: 'Elf'
+  - id: 7026
+    name: 'Elf_Helmet_15'
+    path: 'UnitParts/Helmet/Elf/Elf_Helmet_15'
+    category: 'Helmet'
+    pack: 'Elf'
+  - id: 7027
+    name: 'Elf_Helmet_16'
+    path: 'UnitParts/Helmet/Elf/Elf_Helmet_16'
+    category: 'Helmet'
+    pack: 'Elf'
+  - id: 7028
+    name: 'Elf_Helmet_17'
+    path: 'UnitParts/Helmet/Elf/Elf_Helmet_17'
+    category: 'Helmet'
+    pack: 'Elf'
+  - id: 7029
+    name: 'Elf_Helmet_18'
+    path: 'UnitParts/Helmet/Elf/Elf_Helmet_18'
+    category: 'Helmet'
+    pack: 'Elf'
+  - id: 7030
+    name: 'Elf_Helmet_19'
+    path: 'UnitParts/Helmet/Elf/Elf_Helmet_19'
+    category: 'Helmet'
+    pack: 'Elf'
+  - id: 7031
+    name: 'Elf_Helmet_20'
+    path: 'UnitParts/Helmet/Elf/Elf_Helmet_20'
+    category: 'Helmet'
+    pack: 'Elf'
+  - id: 7032
+    name: 'F_SR_Helmet'
+    path: 'UnitParts/Helmet/Legacy/F_SR_Helmet'
+    category: 'Helmet'
+    pack: 'Legacy'
+  - id: 7033
+    name: 'Helmet_1'
+    path: 'UnitParts/Helmet/Legacy/Helmet_1'
+    category: 'Helmet'
+    pack: 'Legacy'
+  - id: 7034
+    name: 'Helmet_2'
+    path: 'UnitParts/Helmet/Legacy/Helmet_2'
+    category: 'Helmet'
+    pack: 'Legacy'
+  - id: 7035
+    name: 'Helmet_3'
+    path: 'UnitParts/Helmet/Legacy/Helmet_3'
+    category: 'Helmet'
+    pack: 'Legacy'
+  - id: 7036
+    name: 'Helmet_4'
+    path: 'UnitParts/Helmet/Legacy/Helmet_4'
+    category: 'Helmet'
+    pack: 'Legacy'
+  - id: 7037
+    name: 'Helmet_5'
+    path: 'UnitParts/Helmet/Legacy/Helmet_5'
+    category: 'Helmet'
+    pack: 'Legacy'
+  - id: 7038
+    name: 'Helmet_6'
+    path: 'UnitParts/Helmet/Legacy/Helmet_6'
+    category: 'Helmet'
+    pack: 'Legacy'
+  - id: 7039
+    name: 'Helmet_7'
+    path: 'UnitParts/Helmet/Legacy/Helmet_7'
+    category: 'Helmet'
+    pack: 'Legacy'
+  - id: 7040
+    name: 'Helmet_8'
+    path: 'UnitParts/Helmet/Legacy/Helmet_8'
+    category: 'Helmet'
+    pack: 'Legacy'
+  - id: 7041
+    name: 'Helmet_9'
+    path: 'UnitParts/Helmet/Legacy/Helmet_9'
+    category: 'Helmet'
+    pack: 'Legacy'
+  - id: 7042
+    name: 'Orc_Helmet_02'
+    path: 'UnitParts/Helmet/MS_Orc/Orc_Helmet_02'
+    category: 'Helmet'
+    pack: 'MS_Orc'
+  - id: 7043
+    name: 'Orc_Helmet_03'
+    path: 'UnitParts/Helmet/MS_Orc/Orc_Helmet_03'
+    category: 'Helmet'
+    pack: 'MS_Orc'
+  - id: 7044
+    name: 'Orc_Helmet_04'
+    path: 'UnitParts/Helmet/MS_Orc/Orc_Helmet_04'
+    category: 'Helmet'
+    pack: 'MS_Orc'
+  - id: 7045
+    name: 'Orc_Helmet_05'
+    path: 'UnitParts/Helmet/MS_Orc/Orc_Helmet_05'
+    category: 'Helmet'
+    pack: 'MS_Orc'
+  - id: 7046
+    name: 'Orc_Helmet_06'
+    path: 'UnitParts/Helmet/MS_Orc/Orc_Helmet_06'
+    category: 'Helmet'
+    pack: 'MS_Orc'
+  - id: 7047
+    name: 'Helmet_m01'
+    path: 'UnitParts/Helmet/ModernPackVer1/Helmet_m01'
+    category: 'Helmet'
+    pack: 'ModernPackVer1'
+  - id: 7048
+    name: 'Helmet_m01_black'
+    path: 'UnitParts/Helmet/ModernPackVer1/Helmet_m01_black'
+    category: 'Helmet'
+    pack: 'ModernPackVer1'
+  - id: 7049
+    name: 'Helmet_m01_blonde'
+    path: 'UnitParts/Helmet/ModernPackVer1/Helmet_m01_blonde'
+    category: 'Helmet'
+    pack: 'ModernPackVer1'
+  - id: 7050
+    name: 'Helmet_m01_brown'
+    path: 'UnitParts/Helmet/ModernPackVer1/Helmet_m01_brown'
+    category: 'Helmet'
+    pack: 'ModernPackVer1'
+  - id: 7051
+    name: 'Helmet_m01_color'
+    path: 'UnitParts/Helmet/ModernPackVer1/Helmet_m01_color'
+    category: 'Helmet'
+    pack: 'ModernPackVer1'
+  - id: 7052
+    name: 'Helmet_m02'
+    path: 'UnitParts/Helmet/ModernPackVer1/Helmet_m02'
+    category: 'Helmet'
+    pack: 'ModernPackVer1'
+  - id: 7053
+    name: 'Helmet_m02_black'
+    path: 'UnitParts/Helmet/ModernPackVer1/Helmet_m02_black'
+    category: 'Helmet'
+    pack: 'ModernPackVer1'
+  - id: 7054
+    name: 'Helmet_m02_blonde'
+    path: 'UnitParts/Helmet/ModernPackVer1/Helmet_m02_blonde'
+    category: 'Helmet'
+    pack: 'ModernPackVer1'
+  - id: 7055
+    name: 'Helmet_m02_brown'
+    path: 'UnitParts/Helmet/ModernPackVer1/Helmet_m02_brown'
+    category: 'Helmet'
+    pack: 'ModernPackVer1'
+  - id: 7056
+    name: 'Helmet_m02_color'
+    path: 'UnitParts/Helmet/ModernPackVer1/Helmet_m02_color'
+    category: 'Helmet'
+    pack: 'ModernPackVer1'
+  - id: 7057
+    name: 'Helmet_m03'
+    path: 'UnitParts/Helmet/ModernPackVer1/Helmet_m03'
+    category: 'Helmet'
+    pack: 'ModernPackVer1'
+  - id: 7058
+    name: 'Helmet_m03_black'
+    path: 'UnitParts/Helmet/ModernPackVer1/Helmet_m03_black'
+    category: 'Helmet'
+    pack: 'ModernPackVer1'
+  - id: 7059
+    name: 'Helmet_m03_blonde'
+    path: 'UnitParts/Helmet/ModernPackVer1/Helmet_m03_blonde'
+    category: 'Helmet'
+    pack: 'ModernPackVer1'
+  - id: 7060
+    name: 'Helmet_m03_brown'
+    path: 'UnitParts/Helmet/ModernPackVer1/Helmet_m03_brown'
+    category: 'Helmet'
+    pack: 'ModernPackVer1'
+  - id: 7061
+    name: 'Helmet_m03_color'
+    path: 'UnitParts/Helmet/ModernPackVer1/Helmet_m03_color'
+    category: 'Helmet'
+    pack: 'ModernPackVer1'
+  - id: 7062
+    name: 'Helmet_m04'
+    path: 'UnitParts/Helmet/ModernPackVer1/Helmet_m04'
+    category: 'Helmet'
+    pack: 'ModernPackVer1'
+  - id: 7063
+    name: 'Helmet_m04_black'
+    path: 'UnitParts/Helmet/ModernPackVer1/Helmet_m04_black'
+    category: 'Helmet'
+    pack: 'ModernPackVer1'
+  - id: 7064
+    name: 'Helmet_m04_blonde'
+    path: 'UnitParts/Helmet/ModernPackVer1/Helmet_m04_blonde'
+    category: 'Helmet'
+    pack: 'ModernPackVer1'
+  - id: 7065
+    name: 'Helmet_m04_brown'
+    path: 'UnitParts/Helmet/ModernPackVer1/Helmet_m04_brown'
+    category: 'Helmet'
+    pack: 'ModernPackVer1'
+  - id: 7066
+    name: 'Helmet_m04_color'
+    path: 'UnitParts/Helmet/ModernPackVer1/Helmet_m04_color'
+    category: 'Helmet'
+    pack: 'ModernPackVer1'
+  - id: 7067
+    name: 'Helmet_m05'
+    path: 'UnitParts/Helmet/ModernPackVer1/Helmet_m05'
+    category: 'Helmet'
+    pack: 'ModernPackVer1'
+  - id: 7068
+    name: 'Helmet_m05_black'
+    path: 'UnitParts/Helmet/ModernPackVer1/Helmet_m05_black'
+    category: 'Helmet'
+    pack: 'ModernPackVer1'
+  - id: 7069
+    name: 'Helmet_m05_blonde'
+    path: 'UnitParts/Helmet/ModernPackVer1/Helmet_m05_blonde'
+    category: 'Helmet'
+    pack: 'ModernPackVer1'
+  - id: 7070
+    name: 'Helmet_m05_brown'
+    path: 'UnitParts/Helmet/ModernPackVer1/Helmet_m05_brown'
+    category: 'Helmet'
+    pack: 'ModernPackVer1'
+  - id: 7071
+    name: 'Helmet_m05_color'
+    path: 'UnitParts/Helmet/ModernPackVer1/Helmet_m05_color'
+    category: 'Helmet'
+    pack: 'ModernPackVer1'
+  - id: 7072
+    name: 'Helmet_m06'
+    path: 'UnitParts/Helmet/ModernPackVer1/Helmet_m06'
+    category: 'Helmet'
+    pack: 'ModernPackVer1'
+  - id: 7073
+    name: 'Helmet_m06_black'
+    path: 'UnitParts/Helmet/ModernPackVer1/Helmet_m06_black'
+    category: 'Helmet'
+    pack: 'ModernPackVer1'
+  - id: 7074
+    name: 'Helmet_m06_blonde'
+    path: 'UnitParts/Helmet/ModernPackVer1/Helmet_m06_blonde'
+    category: 'Helmet'
+    pack: 'ModernPackVer1'
+  - id: 7075
+    name: 'Helmet_m06_brown'
+    path: 'UnitParts/Helmet/ModernPackVer1/Helmet_m06_brown'
+    category: 'Helmet'
+    pack: 'ModernPackVer1'
+  - id: 7076
+    name: 'Helmet_m06_color'
+    path: 'UnitParts/Helmet/ModernPackVer1/Helmet_m06_color'
+    category: 'Helmet'
+    pack: 'ModernPackVer1'
+  - id: 7077
+    name: 'Helmet_m07'
+    path: 'UnitParts/Helmet/ModernPackVer1/Helmet_m07'
+    category: 'Helmet'
+    pack: 'ModernPackVer1'
+  - id: 7078
+    name: 'Helmet_m07_black'
+    path: 'UnitParts/Helmet/ModernPackVer1/Helmet_m07_black'
+    category: 'Helmet'
+    pack: 'ModernPackVer1'
+  - id: 7079
+    name: 'Helmet_m07_blonde'
+    path: 'UnitParts/Helmet/ModernPackVer1/Helmet_m07_blonde'
+    category: 'Helmet'
+    pack: 'ModernPackVer1'
+  - id: 7080
+    name: 'Helmet_m07_brown'
+    path: 'UnitParts/Helmet/ModernPackVer1/Helmet_m07_brown'
+    category: 'Helmet'
+    pack: 'ModernPackVer1'
+  - id: 7081
+    name: 'Helmet_m07_color'
+    path: 'UnitParts/Helmet/ModernPackVer1/Helmet_m07_color'
+    category: 'Helmet'
+    pack: 'ModernPackVer1'
+  - id: 7082
+    name: 'Helmet_m08'
+    path: 'UnitParts/Helmet/ModernPackVer1/Helmet_m08'
+    category: 'Helmet'
+    pack: 'ModernPackVer1'
+  - id: 7083
+    name: 'Helmet_m08_black'
+    path: 'UnitParts/Helmet/ModernPackVer1/Helmet_m08_black'
+    category: 'Helmet'
+    pack: 'ModernPackVer1'
+  - id: 7084
+    name: 'Helmet_m08_blonde'
+    path: 'UnitParts/Helmet/ModernPackVer1/Helmet_m08_blonde'
+    category: 'Helmet'
+    pack: 'ModernPackVer1'
+  - id: 7085
+    name: 'Helmet_m08_brown'
+    path: 'UnitParts/Helmet/ModernPackVer1/Helmet_m08_brown'
+    category: 'Helmet'
+    pack: 'ModernPackVer1'
+  - id: 7086
+    name: 'Helmet_m08_color'
+    path: 'UnitParts/Helmet/ModernPackVer1/Helmet_m08_color'
+    category: 'Helmet'
+    pack: 'ModernPackVer1'
+  - id: 7087
+    name: 'Helmet_m09'
+    path: 'UnitParts/Helmet/ModernPackVer1/Helmet_m09'
+    category: 'Helmet'
+    pack: 'ModernPackVer1'
+  - id: 7088
+    name: 'Helmet_m09_black'
+    path: 'UnitParts/Helmet/ModernPackVer1/Helmet_m09_black'
+    category: 'Helmet'
+    pack: 'ModernPackVer1'
+  - id: 7089
+    name: 'Helmet_m09_blonde'
+    path: 'UnitParts/Helmet/ModernPackVer1/Helmet_m09_blonde'
+    category: 'Helmet'
+    pack: 'ModernPackVer1'
+  - id: 7090
+    name: 'Helmet_m09_brown'
+    path: 'UnitParts/Helmet/ModernPackVer1/Helmet_m09_brown'
+    category: 'Helmet'
+    pack: 'ModernPackVer1'
+  - id: 7091
+    name: 'Helmet_m09_color'
+    path: 'UnitParts/Helmet/ModernPackVer1/Helmet_m09_color'
+    category: 'Helmet'
+    pack: 'ModernPackVer1'
+  - id: 7092
+    name: 'Helmet_m10'
+    path: 'UnitParts/Helmet/ModernPackVer1/Helmet_m10'
+    category: 'Helmet'
+    pack: 'ModernPackVer1'
+  - id: 7093
+    name: 'Helmet_m10_black'
+    path: 'UnitParts/Helmet/ModernPackVer1/Helmet_m10_black'
+    category: 'Helmet'
+    pack: 'ModernPackVer1'
+  - id: 7094
+    name: 'Helmet_m10_blonde'
+    path: 'UnitParts/Helmet/ModernPackVer1/Helmet_m10_blonde'
+    category: 'Helmet'
+    pack: 'ModernPackVer1'
+  - id: 7095
+    name: 'Helmet_m10_brown'
+    path: 'UnitParts/Helmet/ModernPackVer1/Helmet_m10_brown'
+    category: 'Helmet'
+    pack: 'ModernPackVer1'
+  - id: 7096
+    name: 'Helmet_m10_color'
+    path: 'UnitParts/Helmet/ModernPackVer1/Helmet_m10_color'
+    category: 'Helmet'
+    pack: 'ModernPackVer1'
+  - id: 7097
+    name: 'Helmet_m11'
+    path: 'UnitParts/Helmet/ModernPackVer1/Helmet_m11'
+    category: 'Helmet'
+    pack: 'ModernPackVer1'
+  - id: 7098
+    name: 'Helmet_m11_black'
+    path: 'UnitParts/Helmet/ModernPackVer1/Helmet_m11_black'
+    category: 'Helmet'
+    pack: 'ModernPackVer1'
+  - id: 7099
+    name: 'Helmet_m11_blonde'
+    path: 'UnitParts/Helmet/ModernPackVer1/Helmet_m11_blonde'
+    category: 'Helmet'
+    pack: 'ModernPackVer1'
+  - id: 7100
+    name: 'Helmet_m11_brown'
+    path: 'UnitParts/Helmet/ModernPackVer1/Helmet_m11_brown'
+    category: 'Helmet'
+    pack: 'ModernPackVer1'
+  - id: 7101
+    name: 'Helmet_m11_color'
+    path: 'UnitParts/Helmet/ModernPackVer1/Helmet_m11_color'
+    category: 'Helmet'
+    pack: 'ModernPackVer1'
+  - id: 7102
+    name: 'Helmet_01'
+    path: 'UnitParts/Helmet/PaladinSet/Helmet_01'
+    category: 'Helmet'
+    pack: 'PaladinSet'
+  - id: 7103
+    name: 'Helmet_02'
+    path: 'UnitParts/Helmet/PaladinSet/Helmet_02'
+    category: 'Helmet'
+    pack: 'PaladinSet'
+  - id: 7104
+    name: 'Helmet_03'
+    path: 'UnitParts/Helmet/PaladinSet/Helmet_03'
+    category: 'Helmet'
+    pack: 'PaladinSet'
+  - id: 7105
+    name: 'Helmet_04'
+    path: 'UnitParts/Helmet/PaladinSet/Helmet_04'
+    category: 'Helmet'
+    pack: 'PaladinSet'
+  - id: 7106
+    name: 'Helmet_Archer_1'
+    path: 'UnitParts/Helmet/RetroHeroes/Helmet_Archer_1'
+    category: 'Helmet'
+    pack: 'RetroHeroes'
+  - id: 7107
+    name: 'Helmet_Archer_2'
+    path: 'UnitParts/Helmet/RetroHeroes/Helmet_Archer_2'
+    category: 'Helmet'
+    pack: 'RetroHeroes'
+  - id: 7108
+    name: 'Helmet_Healer_1'
+    path: 'UnitParts/Helmet/RetroHeroes/Helmet_Healer_1'
+    category: 'Helmet'
+    pack: 'RetroHeroes'
+  - id: 7109
+    name: 'Helmet_Healer_2'
+    path: 'UnitParts/Helmet/RetroHeroes/Helmet_Healer_2'
+    category: 'Helmet'
+    pack: 'RetroHeroes'
+  - id: 7110
+    name: 'Helmet_Knight_1'
+    path: 'UnitParts/Helmet/RetroHeroes/Helmet_Knight_1'
+    category: 'Helmet'
+    pack: 'RetroHeroes'
+  - id: 7111
+    name: 'Helmet_Knight_2'
+    path: 'UnitParts/Helmet/RetroHeroes/Helmet_Knight_2'
+    category: 'Helmet'
+    pack: 'RetroHeroes'
+  - id: 7112
+    name: 'Helmet_Rogue_1'
+    path: 'UnitParts/Helmet/RetroHeroes/Helmet_Rogue_1'
+    category: 'Helmet'
+    pack: 'RetroHeroes'
+  - id: 7113
+    name: 'Helmet_Rogue_2'
+    path: 'UnitParts/Helmet/RetroHeroes/Helmet_Rogue_2'
+    category: 'Helmet'
+    pack: 'RetroHeroes'
+  - id: 7114
+    name: 'Helmet_Sorcerer'
+    path: 'UnitParts/Helmet/RetroHeroes/Helmet_Sorcerer'
+    category: 'Helmet'
+    pack: 'RetroHeroes'
+  - id: 7115
+    name: 'Helmet_Sorceress'
+    path: 'UnitParts/Helmet/RetroHeroes/Helmet_Sorceress'
+    category: 'Helmet'
+    pack: 'RetroHeroes'
+  - id: 7116
+    name: 'Undead_Helmet_01'
+    path: 'UnitParts/Helmet/Undead/Undead_Helmet_01'
+    category: 'Helmet'
+    pack: 'Undead'
+  - id: 7117
+    name: 'Undead_Helmet_02'
+    path: 'UnitParts/Helmet/Undead/Undead_Helmet_02'
+    category: 'Helmet'
+    pack: 'Undead'
+  - id: 7118
+    name: 'Undead_Helmet_03'
+    path: 'UnitParts/Helmet/Undead/Undead_Helmet_03'
+    category: 'Helmet'
+    pack: 'Undead'
+  - id: 7119
+    name: 'Undead_Helmet_04'
+    path: 'UnitParts/Helmet/Undead/Undead_Helmet_04'
+    category: 'Helmet'
+    pack: 'Undead'
+  - id: 7120
+    name: 'Undead_Helmet_05'
+    path: 'UnitParts/Helmet/Undead/Undead_Helmet_05'
+    category: 'Helmet'
+    pack: 'Undead'
+  - id: 7121
+    name: 'Undead_Helmet_06'
+    path: 'UnitParts/Helmet/Undead/Undead_Helmet_06'
+    category: 'Helmet'
+    pack: 'Undead'
+  - id: 7122
+    name: 'Undead_Helmet_07'
+    path: 'UnitParts/Helmet/Undead/Undead_Helmet_07'
+    category: 'Helmet'
+    pack: 'Undead'
+  - id: 7123
+    name: 'Normal_Helmet1'
+    path: 'UnitParts/Helmet/Ver121/Normal_Helmet1'
+    category: 'Helmet'
+    pack: 'Ver121'
+  - id: 7124
+    name: 'Normal_Helmet2'
+    path: 'UnitParts/Helmet/Ver121/Normal_Helmet2'
+    category: 'Helmet'
+    pack: 'Ver121'
+  - id: 7125
+    name: 'Normal_Helmet3'
+    path: 'UnitParts/Helmet/Ver121/Normal_Helmet3'
+    category: 'Helmet'
+    pack: 'Ver121'
+  - id: 7126
+    name: 'New_Helmet_01'
+    path: 'UnitParts/Helmet/Ver300/New_Helmet_01'
+    category: 'Helmet'
+    pack: 'Ver300'
+  - id: 7127
+    name: 'New_Helmet_02'
+    path: 'UnitParts/Helmet/Ver300/New_Helmet_02'
+    category: 'Helmet'
+    pack: 'Ver300'
+  - id: 7128
+    name: 'New_Helmet_03'
+    path: 'UnitParts/Helmet/Ver300/New_Helmet_03'
+    category: 'Helmet'
+    pack: 'Ver300'
+  - id: 7129
+    name: 'New_Helmet_04'
+    path: 'UnitParts/Helmet/Ver300/New_Helmet_04'
+    category: 'Helmet'
+    pack: 'Ver300'
+  - id: 7130
+    name: 'New_Helmet_05'
+    path: 'UnitParts/Helmet/Ver300/New_Helmet_05'
+    category: 'Helmet'
+    pack: 'Ver300'
+  - id: 7131
+    name: 'New_Helmet_06'
+    path: 'UnitParts/Helmet/Ver300/New_Helmet_06'
+    category: 'Helmet'
+    pack: 'Ver300'
+  - id: 7132
+    name: 'New_Helmet_07'
+    path: 'UnitParts/Helmet/Ver300/New_Helmet_07'
+    category: 'Helmet'
+    pack: 'Ver300'
+  - id: 7133
+    name: 'New_Helmet_08'
+    path: 'UnitParts/Helmet/Ver300/New_Helmet_08'
+    category: 'Helmet'
+    pack: 'Ver300'
+  - id: 7134
+    name: 'New_Helmet_09'
+    path: 'UnitParts/Helmet/Ver300/New_Helmet_09'
+    category: 'Helmet'
+    pack: 'Ver300'
+  - id: 7135
+    name: 'New_Helmet_10'
+    path: 'UnitParts/Helmet/Ver300/New_Helmet_10'
+    category: 'Helmet'
+    pack: 'Ver300'
+  - id: 8000
+    name: 'Armor_Body_001'
+    path: 'UnitParts/Armor/ChosunSet/Armor_Body_001'
+    category: 'Armor'
+    pack: 'ChosunSet'
+  - id: 8001
+    name: 'Armor_Body_002'
+    path: 'UnitParts/Armor/ChosunSet/Armor_Body_002'
+    category: 'Armor'
+    pack: 'ChosunSet'
+  - id: 8002
+    name: 'Armor_Body_003'
+    path: 'UnitParts/Armor/ChosunSet/Armor_Body_003'
+    category: 'Armor'
+    pack: 'ChosunSet'
+  - id: 8003
+    name: 'Armor_Body_004'
+    path: 'UnitParts/Armor/ChosunSet/Armor_Body_004'
+    category: 'Armor'
+    pack: 'ChosunSet'
+  - id: 8004
+    name: 'Armor_Body_005'
+    path: 'UnitParts/Armor/ChosunSet/Armor_Body_005'
+    category: 'Armor'
+    pack: 'ChosunSet'
+  - id: 8005
+    name: 'Armor_Left_002'
+    path: 'UnitParts/Armor/ChosunSet/Armor_Left_002'
+    category: 'Armor'
+    pack: 'ChosunSet'
+  - id: 8006
+    name: 'Armor_Left_003'
+    path: 'UnitParts/Armor/ChosunSet/Armor_Left_003'
+    category: 'Armor'
+    pack: 'ChosunSet'
+  - id: 8007
+    name: 'Armor_Left_004'
+    path: 'UnitParts/Armor/ChosunSet/Armor_Left_004'
+    category: 'Armor'
+    pack: 'ChosunSet'
+  - id: 8008
+    name: 'Armor_Left_005'
+    path: 'UnitParts/Armor/ChosunSet/Armor_Left_005'
+    category: 'Armor'
+    pack: 'ChosunSet'
+  - id: 8009
+    name: 'Armor_Right_002'
+    path: 'UnitParts/Armor/ChosunSet/Armor_Right_002'
+    category: 'Armor'
+    pack: 'ChosunSet'
+  - id: 8010
+    name: 'Armor_Right_003'
+    path: 'UnitParts/Armor/ChosunSet/Armor_Right_003'
+    category: 'Armor'
+    pack: 'ChosunSet'
+  - id: 8011
+    name: 'Armor_Right_004'
+    path: 'UnitParts/Armor/ChosunSet/Armor_Right_004'
+    category: 'Armor'
+    pack: 'ChosunSet'
+  - id: 8012
+    name: 'Armor_Right_005'
+    path: 'UnitParts/Armor/ChosunSet/Armor_Right_005'
+    category: 'Armor'
+    pack: 'ChosunSet'
+  - id: 8013
+    name: 'Elf_Armor_01'
+    path: 'UnitParts/Armor/Elf/Elf_Armor_01'
+    category: 'Armor'
+    pack: 'Elf'
+  - id: 8014
+    name: 'Elf_Armor_02'
+    path: 'UnitParts/Armor/Elf/Elf_Armor_02'
+    category: 'Armor'
+    pack: 'Elf'
+  - id: 8015
+    name: 'Elf_Armor_03'
+    path: 'UnitParts/Armor/Elf/Elf_Armor_03'
+    category: 'Armor'
+    pack: 'Elf'
+  - id: 8016
+    name: 'Elf_Armor_04'
+    path: 'UnitParts/Armor/Elf/Elf_Armor_04'
+    category: 'Armor'
+    pack: 'Elf'
+  - id: 8017
+    name: 'Elf_Armor_05'
+    path: 'UnitParts/Armor/Elf/Elf_Armor_05'
+    category: 'Armor'
+    pack: 'Elf'
+  - id: 8018
+    name: 'Elf_Armor_06'
+    path: 'UnitParts/Armor/Elf/Elf_Armor_06'
+    category: 'Armor'
+    pack: 'Elf'
+  - id: 8019
+    name: 'Elf_Armor_07'
+    path: 'UnitParts/Armor/Elf/Elf_Armor_07'
+    category: 'Armor'
+    pack: 'Elf'
+  - id: 8020
+    name: 'Elf_Armor_08'
+    path: 'UnitParts/Armor/Elf/Elf_Armor_08'
+    category: 'Armor'
+    pack: 'Elf'
+  - id: 8021
+    name: 'Elf_Armor_09'
+    path: 'UnitParts/Armor/Elf/Elf_Armor_09'
+    category: 'Armor'
+    pack: 'Elf'
+  - id: 8022
+    name: 'Elf_Armor_10'
+    path: 'UnitParts/Armor/Elf/Elf_Armor_10'
+    category: 'Armor'
+    pack: 'Elf'
+  - id: 8023
+    name: 'Elf_Armor_11'
+    path: 'UnitParts/Armor/Elf/Elf_Armor_11'
+    category: 'Armor'
+    pack: 'Elf'
+  - id: 8024
+    name: 'Elf_Armor_12'
+    path: 'UnitParts/Armor/Elf/Elf_Armor_12'
+    category: 'Armor'
+    pack: 'Elf'
+  - id: 8025
+    name: 'Elf_Armor_13'
+    path: 'UnitParts/Armor/Elf/Elf_Armor_13'
+    category: 'Armor'
+    pack: 'Elf'
+  - id: 8026
+    name: 'Elf_Armor_14'
+    path: 'UnitParts/Armor/Elf/Elf_Armor_14'
+    category: 'Armor'
+    pack: 'Elf'
+  - id: 8027
+    name: 'Elf_Armor_15'
+    path: 'UnitParts/Armor/Elf/Elf_Armor_15'
+    category: 'Armor'
+    pack: 'Elf'
+  - id: 8028
+    name: 'Elf_Armor_16'
+    path: 'UnitParts/Armor/Elf/Elf_Armor_16'
+    category: 'Armor'
+    pack: 'Elf'
+  - id: 8029
+    name: 'Elf_Armor_17'
+    path: 'UnitParts/Armor/Elf/Elf_Armor_17'
+    category: 'Armor'
+    pack: 'Elf'
+  - id: 8030
+    name: 'Elf_Armor_18'
+    path: 'UnitParts/Armor/Elf/Elf_Armor_18'
+    category: 'Armor'
+    pack: 'Elf'
+  - id: 8031
+    name: 'Elf_Armor_19'
+    path: 'UnitParts/Armor/Elf/Elf_Armor_19'
+    category: 'Armor'
+    pack: 'Elf'
+  - id: 8032
+    name: 'Armor_1'
+    path: 'UnitParts/Armor/Legacy/Armor_1'
+    category: 'Armor'
+    pack: 'Legacy'
+  - id: 8033
+    name: 'Armor_2'
+    path: 'UnitParts/Armor/Legacy/Armor_2'
+    category: 'Armor'
+    pack: 'Legacy'
+  - id: 8034
+    name: 'Armor_3'
+    path: 'UnitParts/Armor/Legacy/Armor_3'
+    category: 'Armor'
+    pack: 'Legacy'
+  - id: 8035
+    name: 'Armor_4'
+    path: 'UnitParts/Armor/Legacy/Armor_4'
+    category: 'Armor'
+    pack: 'Legacy'
+  - id: 8036
+    name: 'Armor_5'
+    path: 'UnitParts/Armor/Legacy/Armor_5'
+    category: 'Armor'
+    pack: 'Legacy'
+  - id: 8037
+    name: 'Armor_6'
+    path: 'UnitParts/Armor/Legacy/Armor_6'
+    category: 'Armor'
+    pack: 'Legacy'
+  - id: 8038
+    name: 'Armor_7'
+    path: 'UnitParts/Armor/Legacy/Armor_7'
+    category: 'Armor'
+    pack: 'Legacy'
+  - id: 8039
+    name: 'Armor_8'
+    path: 'UnitParts/Armor/Legacy/Armor_8'
+    category: 'Armor'
+    pack: 'Legacy'
+  - id: 8040
+    name: 'Orc_Armor_01'
+    path: 'UnitParts/Armor/MS_Orc/Orc_Armor_01'
+    category: 'Armor'
+    pack: 'MS_Orc'
+  - id: 8041
+    name: 'Orc_Armor_02'
+    path: 'UnitParts/Armor/MS_Orc/Orc_Armor_02'
+    category: 'Armor'
+    pack: 'MS_Orc'
+  - id: 8042
+    name: 'Orc_Armor_03'
+    path: 'UnitParts/Armor/MS_Orc/Orc_Armor_03'
+    category: 'Armor'
+    pack: 'MS_Orc'
+  - id: 8043
+    name: 'Orc_Armor_04'
+    path: 'UnitParts/Armor/MS_Orc/Orc_Armor_04'
+    category: 'Armor'
+    pack: 'MS_Orc'
+  - id: 8044
+    name: 'Armor_Body_01'
+    path: 'UnitParts/Armor/PaladinSet/Armor_Body_01'
+    category: 'Armor'
+    pack: 'PaladinSet'
+  - id: 8045
+    name: 'Armor_Body_02'
+    path: 'UnitParts/Armor/PaladinSet/Armor_Body_02'
+    category: 'Armor'
+    pack: 'PaladinSet'
+  - id: 8046
+    name: 'Armor_Body_03'
+    path: 'UnitParts/Armor/PaladinSet/Armor_Body_03'
+    category: 'Armor'
+    pack: 'PaladinSet'
+  - id: 8047
+    name: 'Armor_Body_04'
+    path: 'UnitParts/Armor/PaladinSet/Armor_Body_04'
+    category: 'Armor'
+    pack: 'PaladinSet'
+  - id: 8048
+    name: 'Armor_Body_05'
+    path: 'UnitParts/Armor/PaladinSet/Armor_Body_05'
+    category: 'Armor'
+    pack: 'PaladinSet'
+  - id: 8049
+    name: 'Armor_Body_06'
+    path: 'UnitParts/Armor/PaladinSet/Armor_Body_06'
+    category: 'Armor'
+    pack: 'PaladinSet'
+  - id: 8050
+    name: 'Armor_Body_07'
+    path: 'UnitParts/Armor/PaladinSet/Armor_Body_07'
+    category: 'Armor'
+    pack: 'PaladinSet'
+  - id: 8051
+    name: 'Armor_Left_07'
+    path: 'UnitParts/Armor/PaladinSet/Armor_Left_07'
+    category: 'Armor'
+    pack: 'PaladinSet'
+  - id: 8052
+    name: 'Armor_Right_07'
+    path: 'UnitParts/Armor/PaladinSet/Armor_Right_07'
+    category: 'Armor'
+    pack: 'PaladinSet'
+  - id: 8053
+    name: 'Armor_Archer_1'
+    path: 'UnitParts/Armor/RetroHeroes/Armor_Archer_1'
+    category: 'Armor'
+    pack: 'RetroHeroes'
+  - id: 8054
+    name: 'Armor_Archer_2'
+    path: 'UnitParts/Armor/RetroHeroes/Armor_Archer_2'
+    category: 'Armor'
+    pack: 'RetroHeroes'
+  - id: 8055
+    name: 'Armor_Healer_1'
+    path: 'UnitParts/Armor/RetroHeroes/Armor_Healer_1'
+    category: 'Armor'
+    pack: 'RetroHeroes'
+  - id: 8056
+    name: 'Armor_Healer_2'
+    path: 'UnitParts/Armor/RetroHeroes/Armor_Healer_2'
+    category: 'Armor'
+    pack: 'RetroHeroes'
+  - id: 8057
+    name: 'Armor_Knight_1'
+    path: 'UnitParts/Armor/RetroHeroes/Armor_Knight_1'
+    category: 'Armor'
+    pack: 'RetroHeroes'
+  - id: 8058
+    name: 'Armor_Knight_2'
+    path: 'UnitParts/Armor/RetroHeroes/Armor_Knight_2'
+    category: 'Armor'
+    pack: 'RetroHeroes'
+  - id: 8059
+    name: 'Armor_Rogue_1'
+    path: 'UnitParts/Armor/RetroHeroes/Armor_Rogue_1'
+    category: 'Armor'
+    pack: 'RetroHeroes'
+  - id: 8060
+    name: 'Armor_Rogue_2'
+    path: 'UnitParts/Armor/RetroHeroes/Armor_Rogue_2'
+    category: 'Armor'
+    pack: 'RetroHeroes'
+  - id: 8061
+    name: 'Armor_Sorcerer'
+    path: 'UnitParts/Armor/RetroHeroes/Armor_Sorcerer'
+    category: 'Armor'
+    pack: 'RetroHeroes'
+  - id: 8062
+    name: 'Undead_Armor_01'
+    path: 'UnitParts/Armor/Undead/Undead_Armor_01'
+    category: 'Armor'
+    pack: 'Undead'
+  - id: 8063
+    name: 'Undead_Armor_02'
+    path: 'UnitParts/Armor/Undead/Undead_Armor_02'
+    category: 'Armor'
+    pack: 'Undead'
+  - id: 8064
+    name: 'Undead_Armor_03'
+    path: 'UnitParts/Armor/Undead/Undead_Armor_03'
+    category: 'Armor'
+    pack: 'Undead'
+  - id: 8065
+    name: 'Undead_Armor_04'
+    path: 'UnitParts/Armor/Undead/Undead_Armor_04'
+    category: 'Armor'
+    pack: 'Undead'
+  - id: 8066
+    name: 'Undead_Armor_05'
+    path: 'UnitParts/Armor/Undead/Undead_Armor_05'
+    category: 'Armor'
+    pack: 'Undead'
+  - id: 8067
+    name: 'Undead_Armor_06'
+    path: 'UnitParts/Armor/Undead/Undead_Armor_06'
+    category: 'Armor'
+    pack: 'Undead'
+  - id: 8068
+    name: 'Undead_Armor_07'
+    path: 'UnitParts/Armor/Undead/Undead_Armor_07'
+    category: 'Armor'
+    pack: 'Undead'
+  - id: 8069
+    name: 'Normal_Armor1'
+    path: 'UnitParts/Armor/Ver121/Normal_Armor1'
+    category: 'Armor'
+    pack: 'Ver121'
+  - id: 8070
+    name: 'New_Armor_01'
+    path: 'UnitParts/Armor/Ver300/New_Armor_01'
+    category: 'Armor'
+    pack: 'Ver300'
+  - id: 8071
+    name: 'New_Armor_02'
+    path: 'UnitParts/Armor/Ver300/New_Armor_02'
+    category: 'Armor'
+    pack: 'Ver300'
+  - id: 8072
+    name: 'New_Armor_03'
+    path: 'UnitParts/Armor/Ver300/New_Armor_03'
+    category: 'Armor'
+    pack: 'Ver300'
+  - id: 8073
+    name: 'New_Armor_04'
+    path: 'UnitParts/Armor/Ver300/New_Armor_04'
+    category: 'Armor'
+    pack: 'Ver300'
+  - id: 8074
+    name: 'New_Armor_05'
+    path: 'UnitParts/Armor/Ver300/New_Armor_05'
+    category: 'Armor'
+    pack: 'Ver300'
+  - id: 8075
+    name: 'New_Armor_06'
+    path: 'UnitParts/Armor/Ver300/New_Armor_06'
+    category: 'Armor'
+    pack: 'Ver300'
+  - id: 8076
+    name: 'New_Armor_07'
+    path: 'UnitParts/Armor/Ver300/New_Armor_07'
+    category: 'Armor'
+    pack: 'Ver300'
+  - id: 8077
+    name: 'New_Armor_08'
+    path: 'UnitParts/Armor/Ver300/New_Armor_08'
+    category: 'Armor'
+    pack: 'Ver300'
+  - id: 8078
+    name: 'New_Armor_09'
+    path: 'UnitParts/Armor/Ver300/New_Armor_09'
+    category: 'Armor'
+    pack: 'Ver300'
+  - id: 8079
+    name: 'New_Armor_10'
+    path: 'UnitParts/Armor/Ver300/New_Armor_10'
+    category: 'Armor'
+    pack: 'Ver300'
+  - id: 8080
+    name: 'New_Armor_12'
+    path: 'UnitParts/Armor/Ver300/New_Armor_12'
+    category: 'Armor'
+    pack: 'Ver300'
+  - id: 9000
+    name: 'Elf_Back_01'
+    path: 'UnitParts/Back/Elf/Elf_Back_01'
+    category: 'Back'
+    pack: 'Elf'
+  - id: 9001
+    name: 'Elf_Back_02'
+    path: 'UnitParts/Back/Elf/Elf_Back_02'
+    category: 'Back'
+    pack: 'Elf'
+  - id: 9002
+    name: 'Elf_Back_03'
+    path: 'UnitParts/Back/Elf/Elf_Back_03'
+    category: 'Back'
+    pack: 'Elf'
+  - id: 9003
+    name: 'Elf_Back_04'
+    path: 'UnitParts/Back/Elf/Elf_Back_04'
+    category: 'Back'
+    pack: 'Elf'
+  - id: 9004
+    name: 'Elf_Back_05'
+    path: 'UnitParts/Back/Elf/Elf_Back_05'
+    category: 'Back'
+    pack: 'Elf'
+  - id: 9005
+    name: 'Elf_Back_06'
+    path: 'UnitParts/Back/Elf/Elf_Back_06'
+    category: 'Back'
+    pack: 'Elf'
+  - id: 9006
+    name: 'Elf_Back_07'
+    path: 'UnitParts/Back/Elf/Elf_Back_07'
+    category: 'Back'
+    pack: 'Elf'
+  - id: 9007
+    name: 'Elf_Back_08'
+    path: 'UnitParts/Back/Elf/Elf_Back_08'
+    category: 'Back'
+    pack: 'Elf'
+  - id: 9008
+    name: 'Elf_Back_09'
+    path: 'UnitParts/Back/Elf/Elf_Back_09'
+    category: 'Back'
+    pack: 'Elf'
+  - id: 9009
+    name: 'Elf_Back_10'
+    path: 'UnitParts/Back/Elf/Elf_Back_10'
+    category: 'Back'
+    pack: 'Elf'
+  - id: 9010
+    name: 'Elf_Back_11'
+    path: 'UnitParts/Back/Elf/Elf_Back_11'
+    category: 'Back'
+    pack: 'Elf'
+  - id: 9011
+    name: 'Elf_Back_12'
+    path: 'UnitParts/Back/Elf/Elf_Back_12'
+    category: 'Back'
+    pack: 'Elf'
+  - id: 9012
+    name: 'Back_1'
+    path: 'UnitParts/Back/Legacy/Back_1'
+    category: 'Back'
+    pack: 'Legacy'
+  - id: 9013
+    name: 'Back_2'
+    path: 'UnitParts/Back/Legacy/Back_2'
+    category: 'Back'
+    pack: 'Legacy'
+  - id: 9014
+    name: 'Back_3'
+    path: 'UnitParts/Back/Legacy/Back_3'
+    category: 'Back'
+    pack: 'Legacy'
+  - id: 9015
+    name: 'BowBack_1'
+    path: 'UnitParts/Back/Legacy/BowBack_1'
+    category: 'Back'
+    pack: 'Legacy'
+  - id: 9016
+    name: 'Soon_Back1'
+    path: 'UnitParts/Back/Legacy/Soon_Back1'
+    category: 'Back'
+    pack: 'Legacy'
+  - id: 9017
+    name: 'Orc_Back_01'
+    path: 'UnitParts/Back/MS_Orc/Orc_Back_01'
+    category: 'Back'
+    pack: 'MS_Orc'
+  - id: 9018
+    name: 'Orc_Back_02'
+    path: 'UnitParts/Back/MS_Orc/Orc_Back_02'
+    category: 'Back'
+    pack: 'MS_Orc'
+  - id: 9019
+    name: 'Orc_Back_03'
+    path: 'UnitParts/Back/MS_Orc/Orc_Back_03'
+    category: 'Back'
+    pack: 'MS_Orc'
+  - id: 9020
+    name: 'Back_Archer_1'
+    path: 'UnitParts/Back/RetroHeroes/Back_Archer_1'
+    category: 'Back'
+    pack: 'RetroHeroes'
+  - id: 9021
+    name: 'Back_Archer_2'
+    path: 'UnitParts/Back/RetroHeroes/Back_Archer_2'
+    category: 'Back'
+    pack: 'RetroHeroes'
+  - id: 9022
+    name: 'Back_Healer_1'
+    path: 'UnitParts/Back/RetroHeroes/Back_Healer_1'
+    category: 'Back'
+    pack: 'RetroHeroes'
+  - id: 9023
+    name: 'Back_Healer_2'
+    path: 'UnitParts/Back/RetroHeroes/Back_Healer_2'
+    category: 'Back'
+    pack: 'RetroHeroes'
+  - id: 9024
+    name: 'Back_Knight_1'
+    path: 'UnitParts/Back/RetroHeroes/Back_Knight_1'
+    category: 'Back'
+    pack: 'RetroHeroes'
+  - id: 9025
+    name: 'Back_Knight_2'
+    path: 'UnitParts/Back/RetroHeroes/Back_Knight_2'
+    category: 'Back'
+    pack: 'RetroHeroes'
+  - id: 9026
+    name: 'Back_Rogue_1'
+    path: 'UnitParts/Back/RetroHeroes/Back_Rogue_1'
+    category: 'Back'
+    pack: 'RetroHeroes'
+  - id: 9027
+    name: 'Back_Rogue_2'
+    path: 'UnitParts/Back/RetroHeroes/Back_Rogue_2'
+    category: 'Back'
+    pack: 'RetroHeroes'
+  - id: 9028
+    name: 'Back_Sorcerer'
+    path: 'UnitParts/Back/RetroHeroes/Back_Sorcerer'
+    category: 'Back'
+    pack: 'RetroHeroes'
+  - id: 9029
+    name: 'Back_Sorceress'
+    path: 'UnitParts/Back/RetroHeroes/Back_Sorceress'
+    category: 'Back'
+    pack: 'RetroHeroes'
+  - id: 9030
+    name: 'Undead_Back_01'
+    path: 'UnitParts/Back/Undead/Undead_Back_01'
+    category: 'Back'
+    pack: 'Undead'
+  - id: 9031
+    name: 'Undead_Back_02'
+    path: 'UnitParts/Back/Undead/Undead_Back_02'
+    category: 'Back'
+    pack: 'Undead'
+  - id: 9032
+    name: 'New_Back_01'
+    path: 'UnitParts/Back/Ver300/New_Back_01'
+    category: 'Back'
+    pack: 'Ver300'
+  - id: 9033
+    name: 'New_Back_02'
+    path: 'UnitParts/Back/Ver300/New_Back_02'
+    category: 'Back'
+    pack: 'Ver300'
+  - id: 10000
+    name: 'Weapons_Sword_001'
+    path: 'UnitParts/Weapons/Sword/ChosunSet/Weapons_Sword_001'
+    category: 'Weapons/Sword'
+    pack: 'ChosunSet'
+  - id: 10001
+    name: 'Weapons_Sword_002'
+    path: 'UnitParts/Weapons/Sword/ChosunSet/Weapons_Sword_002'
+    category: 'Weapons/Sword'
+    pack: 'ChosunSet'
+  - id: 10002
+    name: 'Weapons_Sword_003'
+    path: 'UnitParts/Weapons/Sword/ChosunSet/Weapons_Sword_003'
+    category: 'Weapons/Sword'
+    pack: 'ChosunSet'
+  - id: 10003
+    name: 'Weapons_Sword_004'
+    path: 'UnitParts/Weapons/Sword/ChosunSet/Weapons_Sword_004'
+    category: 'Weapons/Sword'
+    pack: 'ChosunSet'
+  - id: 10004
+    name: 'Weapons_Sword_005'
+    path: 'UnitParts/Weapons/Sword/ChosunSet/Weapons_Sword_005'
+    category: 'Weapons/Sword'
+    pack: 'ChosunSet'
+  - id: 10005
+    name: 'Elf_Weapon_03'
+    path: 'UnitParts/Weapons/Sword/Elf/Elf_Weapon_03'
+    category: 'Weapons/Sword'
+    pack: 'Elf'
+  - id: 10006
+    name: 'Elf_Weapon_05'
+    path: 'UnitParts/Weapons/Sword/Elf/Elf_Weapon_05'
+    category: 'Weapons/Sword'
+    pack: 'Elf'
+  - id: 10007
+    name: 'Elf_Weapon_07'
+    path: 'UnitParts/Weapons/Sword/Elf/Elf_Weapon_07'
+    category: 'Weapons/Sword'
+    pack: 'Elf'
+  - id: 10008
+    name: 'Elf_Weapon_08'
+    path: 'UnitParts/Weapons/Sword/Elf/Elf_Weapon_08'
+    category: 'Weapons/Sword'
+    pack: 'Elf'
+  - id: 10009
+    name: 'Elf_Weapon_11'
+    path: 'UnitParts/Weapons/Sword/Elf/Elf_Weapon_11'
+    category: 'Weapons/Sword'
+    pack: 'Elf'
+  - id: 10010
+    name: 'Elf_Weapon_13'
+    path: 'UnitParts/Weapons/Sword/Elf/Elf_Weapon_13'
+    category: 'Weapons/Sword'
+    pack: 'Elf'
+  - id: 10011
+    name: 'Elf_Weapon_17'
+    path: 'UnitParts/Weapons/Sword/Elf/Elf_Weapon_17'
+    category: 'Weapons/Sword'
+    pack: 'Elf'
+  - id: 10012
+    name: 'Elf_Weapon_19'
+    path: 'UnitParts/Weapons/Sword/Elf/Elf_Weapon_19'
+    category: 'Weapons/Sword'
+    pack: 'Elf'
+  - id: 10013
+    name: 'Sword_1'
+    path: 'UnitParts/Weapons/Sword/Legacy/Sword_1'
+    category: 'Weapons/Sword'
+    pack: 'Legacy'
+  - id: 10014
+    name: 'Sword_2'
+    path: 'UnitParts/Weapons/Sword/Legacy/Sword_2'
+    category: 'Weapons/Sword'
+    pack: 'Legacy'
+  - id: 10015
+    name: 'Sword_3'
+    path: 'UnitParts/Weapons/Sword/Legacy/Sword_3'
+    category: 'Weapons/Sword'
+    pack: 'Legacy'
+  - id: 10016
+    name: 'Sword_4'
+    path: 'UnitParts/Weapons/Sword/Legacy/Sword_4'
+    category: 'Weapons/Sword'
+    pack: 'Legacy'
+  - id: 10017
+    name: 'Sword_5'
+    path: 'UnitParts/Weapons/Sword/Legacy/Sword_5'
+    category: 'Weapons/Sword'
+    pack: 'Legacy'
+  - id: 10018
+    name: 'Sword_6'
+    path: 'UnitParts/Weapons/Sword/Legacy/Sword_6'
+    category: 'Weapons/Sword'
+    pack: 'Legacy'
+  - id: 10019
+    name: 'Orc_Weapon_05'
+    path: 'UnitParts/Weapons/Sword/MS_Orc/Orc_Weapon_05'
+    category: 'Weapons/Sword'
+    pack: 'MS_Orc'
+  - id: 10020
+    name: 'Weapons_Sword_01'
+    path: 'UnitParts/Weapons/Sword/PaladinSet/Weapons_Sword_01'
+    category: 'Weapons/Sword'
+    pack: 'PaladinSet'
+  - id: 10021
+    name: 'Weapons_Sword_02'
+    path: 'UnitParts/Weapons/Sword/PaladinSet/Weapons_Sword_02'
+    category: 'Weapons/Sword'
+    pack: 'PaladinSet'
+  - id: 10022
+    name: 'Weapons_Sword_03'
+    path: 'UnitParts/Weapons/Sword/PaladinSet/Weapons_Sword_03'
+    category: 'Weapons/Sword'
+    pack: 'PaladinSet'
+  - id: 10023
+    name: 'Weapons_Sword_04'
+    path: 'UnitParts/Weapons/Sword/PaladinSet/Weapons_Sword_04'
+    category: 'Weapons/Sword'
+    pack: 'PaladinSet'
+  - id: 10024
+    name: 'Weapons_Sword_24'
+    path: 'UnitParts/Weapons/Sword/PaladinSet/Weapons_Sword_24'
+    category: 'Weapons/Sword'
+    pack: 'PaladinSet'
+  - id: 10025
+    name: 'Weapon_Knight_1'
+    path: 'UnitParts/Weapons/Sword/RetroHeroes/Weapon_Knight_1'
+    category: 'Weapons/Sword'
+    pack: 'RetroHeroes'
+  - id: 10026
+    name: 'Weapon_Knight_2'
+    path: 'UnitParts/Weapons/Sword/RetroHeroes/Weapon_Knight_2'
+    category: 'Weapons/Sword'
+    pack: 'RetroHeroes'
+  - id: 10027
+    name: 'Undead_Weapon_03'
+    path: 'UnitParts/Weapons/Sword/Undead/Undead_Weapon_03'
+    category: 'Weapons/Sword'
+    pack: 'Undead'
+  - id: 10028
+    name: 'Undead_Weapon_08'
+    path: 'UnitParts/Weapons/Sword/Undead/Undead_Weapon_08'
+    category: 'Weapons/Sword'
+    pack: 'Undead'
+  - id: 10029
+    name: 'Undead_Weapon_10'
+    path: 'UnitParts/Weapons/Sword/Undead/Undead_Weapon_10'
+    category: 'Weapons/Sword'
+    pack: 'Undead'
+  - id: 10030
+    name: 'New_Weapon_01'
+    path: 'UnitParts/Weapons/Sword/Ver300/New_Weapon_01'
+    category: 'Weapons/Sword'
+    pack: 'Ver300'
+  - id: 10031
+    name: 'New_Weapon_06'
+    path: 'UnitParts/Weapons/Sword/Ver300/New_Weapon_06'
+    category: 'Weapons/Sword'
+    pack: 'Ver300'
+  - id: 10032
+    name: 'New_Weapon_17'
+    path: 'UnitParts/Weapons/Sword/Ver300/New_Weapon_17'
+    category: 'Weapons/Sword'
+    pack: 'Ver300'
+  - id: 10033
+    name: 'New_Weapon_18'
+    path: 'UnitParts/Weapons/Sword/Ver300/New_Weapon_18'
+    category: 'Weapons/Sword'
+    pack: 'Ver300'
+  - id: 10034
+    name: 'New_Weapon_19'
+    path: 'UnitParts/Weapons/Sword/Ver300/New_Weapon_19'
+    category: 'Weapons/Sword'
+    pack: 'Ver300'
+  - id: 10035
+    name: 'New_Weapon_20'
+    path: 'UnitParts/Weapons/Sword/Ver300/New_Weapon_20'
+    category: 'Weapons/Sword'
+    pack: 'Ver300'
+  - id: 10500
+    name: 'Axe_1'
+    path: 'UnitParts/Weapons/Axe/Legacy/Axe_1'
+    category: 'Weapons/Axe'
+    pack: 'Legacy'
+  - id: 10501
+    name: 'Orc_Weapon_02'
+    path: 'UnitParts/Weapons/Axe/MS_Orc/Orc_Weapon_02'
+    category: 'Weapons/Axe'
+    pack: 'MS_Orc'
+  - id: 10502
+    name: 'Orc_Weapon_06'
+    path: 'UnitParts/Weapons/Axe/MS_Orc/Orc_Weapon_06'
+    category: 'Weapons/Axe'
+    pack: 'MS_Orc'
+  - id: 10503
+    name: 'Orc_Weapon_07'
+    path: 'UnitParts/Weapons/Axe/MS_Orc/Orc_Weapon_07'
+    category: 'Weapons/Axe'
+    pack: 'MS_Orc'
+  - id: 10504
+    name: 'Undead_Weapon_06'
+    path: 'UnitParts/Weapons/Axe/Undead/Undead_Weapon_06'
+    category: 'Weapons/Axe'
+    pack: 'Undead'
+  - id: 10505
+    name: 'AxeLong1'
+    path: 'UnitParts/Weapons/Axe/Ver121/AxeLong1'
+    category: 'Weapons/Axe'
+    pack: 'Ver121'
+  - id: 10506
+    name: 'AxeNormal1'
+    path: 'UnitParts/Weapons/Axe/Ver121/AxeNormal1'
+    category: 'Weapons/Axe'
+    pack: 'Ver121'
+  - id: 10507
+    name: 'AxeSmall1'
+    path: 'UnitParts/Weapons/Axe/Ver121/AxeSmall1'
+    category: 'Weapons/Axe'
+    pack: 'Ver121'
+  - id: 10508
+    name: 'New_Weapon_04'
+    path: 'UnitParts/Weapons/Axe/Ver300/New_Weapon_04'
+    category: 'Weapons/Axe'
+    pack: 'Ver300'
+  - id: 10509
+    name: 'New_Weapon_08'
+    path: 'UnitParts/Weapons/Axe/Ver300/New_Weapon_08'
+    category: 'Weapons/Axe'
+    pack: 'Ver300'
+  - id: 10510
+    name: 'New_weapon_02'
+    path: 'UnitParts/Weapons/Axe/Ver300/New_weapon_02'
+    category: 'Weapons/Axe'
+    pack: 'Ver300'
+  - id: 11000
+    name: 'Chosun_Gun'
+    path: 'UnitParts/Weapons/Bow/ChosunSet/Chosun_Gun'
+    category: 'Weapons/Bow'
+    pack: 'ChosunSet'
+  - id: 11001
+    name: 'Elf_Weapon_02'
+    path: 'UnitParts/Weapons/Bow/Elf/Elf_Weapon_02'
+    category: 'Weapons/Bow'
+    pack: 'Elf'
+  - id: 11002
+    name: 'Elf_Weapon_06'
+    path: 'UnitParts/Weapons/Bow/Elf/Elf_Weapon_06'
+    category: 'Weapons/Bow'
+    pack: 'Elf'
+  - id: 11003
+    name: 'Elf_Weapon_14'
+    path: 'UnitParts/Weapons/Bow/Elf/Elf_Weapon_14'
+    category: 'Weapons/Bow'
+    pack: 'Elf'
+  - id: 11004
+    name: 'Elf_Weapon_18'
+    path: 'UnitParts/Weapons/Bow/Elf/Elf_Weapon_18'
+    category: 'Weapons/Bow'
+    pack: 'Elf'
+  - id: 11005
+    name: 'Bow_1'
+    path: 'UnitParts/Weapons/Bow/Legacy/Bow_1'
+    category: 'Weapons/Bow'
+    pack: 'Legacy'
+  - id: 11006
+    name: 'Orc_Weapon_03'
+    path: 'UnitParts/Weapons/Bow/MS_Orc/Orc_Weapon_03'
+    category: 'Weapons/Bow'
+    pack: 'MS_Orc'
+  - id: 11007
+    name: 'Weapon_Archer_1'
+    path: 'UnitParts/Weapons/Bow/RetroHeroes/Weapon_Archer_1'
+    category: 'Weapons/Bow'
+    pack: 'RetroHeroes'
+  - id: 11008
+    name: 'Weapon_Archer_2'
+    path: 'UnitParts/Weapons/Bow/RetroHeroes/Weapon_Archer_2'
+    category: 'Weapons/Bow'
+    pack: 'RetroHeroes'
+  - id: 11009
+    name: 'Undead_Weapon_04'
+    path: 'UnitParts/Weapons/Bow/Undead/Undead_Weapon_04'
+    category: 'Weapons/Bow'
+    pack: 'Undead'
+  - id: 11010
+    name: 'Undead_Weapon_05'
+    path: 'UnitParts/Weapons/Bow/Undead/Undead_Weapon_05'
+    category: 'Weapons/Bow'
+    pack: 'Undead'
+  - id: 11011
+    name: 'New_Weapon_10'
+    path: 'UnitParts/Weapons/Bow/Ver300/New_Weapon_10'
+    category: 'Weapons/Bow'
+    pack: 'Ver300'
+  - id: 11012
+    name: 'New_Weapon_12'
+    path: 'UnitParts/Weapons/Bow/Ver300/New_Weapon_12'
+    category: 'Weapons/Bow'
+    pack: 'Ver300'
+  - id: 11013
+    name: 'New_Weapon_15'
+    path: 'UnitParts/Weapons/Bow/Ver300/New_Weapon_15'
+    category: 'Weapons/Bow'
+    pack: 'Ver300'
+  - id: 11500
+    name: 'Shield_001'
+    path: 'UnitParts/Weapons/Shield/ChosunSet/Shield_001'
+    category: 'Weapons/Shield'
+    pack: 'ChosunSet'
+  - id: 11501
+    name: 'Shield_002'
+    path: 'UnitParts/Weapons/Shield/ChosunSet/Shield_002'
+    category: 'Weapons/Shield'
+    pack: 'ChosunSet'
+  - id: 11502
+    name: 'Shield_003'
+    path: 'UnitParts/Weapons/Shield/ChosunSet/Shield_003'
+    category: 'Weapons/Shield'
+    pack: 'ChosunSet'
+  - id: 11503
+    name: 'Elf_Shield_01'
+    path: 'UnitParts/Weapons/Shield/Elf/Elf_Shield_01'
+    category: 'Weapons/Shield'
+    pack: 'Elf'
+  - id: 11504
+    name: 'Elf_Shield_02'
+    path: 'UnitParts/Weapons/Shield/Elf/Elf_Shield_02'
+    category: 'Weapons/Shield'
+    pack: 'Elf'
+  - id: 11505
+    name: 'Elf_Shield_03'
+    path: 'UnitParts/Weapons/Shield/Elf/Elf_Shield_03'
+    category: 'Weapons/Shield'
+    pack: 'Elf'
+  - id: 11506
+    name: 'Elf_Shield_04'
+    path: 'UnitParts/Weapons/Shield/Elf/Elf_Shield_04'
+    category: 'Weapons/Shield'
+    pack: 'Elf'
+  - id: 11507
+    name: 'Elf_Weapon_16'
+    path: 'UnitParts/Weapons/Shield/Elf/Elf_Weapon_16'
+    category: 'Weapons/Shield'
+    pack: 'Elf'
+  - id: 11508
+    name: 'Shield_1'
+    path: 'UnitParts/Weapons/Shield/Legacy/Shield_1'
+    category: 'Weapons/Shield'
+    pack: 'Legacy'
+  - id: 11509
+    name: 'Orc_Shield_01'
+    path: 'UnitParts/Weapons/Shield/MS_Orc/Orc_Shield_01'
+    category: 'Weapons/Shield'
+    pack: 'MS_Orc'
+  - id: 11510
+    name: 'Shield_01'
+    path: 'UnitParts/Weapons/Shield/PaladinSet/Shield_01'
+    category: 'Weapons/Shield'
+    pack: 'PaladinSet'
+  - id: 11511
+    name: 'Shield_02'
+    path: 'UnitParts/Weapons/Shield/PaladinSet/Shield_02'
+    category: 'Weapons/Shield'
+    pack: 'PaladinSet'
+  - id: 11512
+    name: 'Shield_03'
+    path: 'UnitParts/Weapons/Shield/PaladinSet/Shield_03'
+    category: 'Weapons/Shield'
+    pack: 'PaladinSet'
+  - id: 11513
+    name: 'Shield_04'
+    path: 'UnitParts/Weapons/Shield/PaladinSet/Shield_04'
+    category: 'Weapons/Shield'
+    pack: 'PaladinSet'
+  - id: 11514
+    name: 'Shield_05'
+    path: 'UnitParts/Weapons/Shield/PaladinSet/Shield_05'
+    category: 'Weapons/Shield'
+    pack: 'PaladinSet'
+  - id: 11515
+    name: 'Shield_06'
+    path: 'UnitParts/Weapons/Shield/PaladinSet/Shield_06'
+    category: 'Weapons/Shield'
+    pack: 'PaladinSet'
+  - id: 11516
+    name: 'Shield_Knight_1'
+    path: 'UnitParts/Weapons/Shield/RetroHeroes/Shield_Knight_1'
+    category: 'Weapons/Shield'
+    pack: 'RetroHeroes'
+  - id: 11517
+    name: 'Shield_Knight_2'
+    path: 'UnitParts/Weapons/Shield/RetroHeroes/Shield_Knight_2'
+    category: 'Weapons/Shield'
+    pack: 'RetroHeroes'
+  - id: 11518
+    name: 'Shield_Sorcerer'
+    path: 'UnitParts/Weapons/Shield/RetroHeroes/Shield_Sorcerer'
+    category: 'Weapons/Shield'
+    pack: 'RetroHeroes'
+  - id: 11519
+    name: 'Shield_Sorceress'
+    path: 'UnitParts/Weapons/Shield/RetroHeroes/Shield_Sorceress'
+    category: 'Weapons/Shield'
+    pack: 'RetroHeroes'
+  - id: 11520
+    name: 'Undead_Shield_01'
+    path: 'UnitParts/Weapons/Shield/Undead/Undead_Shield_01'
+    category: 'Weapons/Shield'
+    pack: 'Undead'
+  - id: 11521
+    name: 'Undead_Shield_02'
+    path: 'UnitParts/Weapons/Shield/Undead/Undead_Shield_02'
+    category: 'Weapons/Shield'
+    pack: 'Undead'
+  - id: 11522
+    name: 'Undead_Shield_03'
+    path: 'UnitParts/Weapons/Shield/Undead/Undead_Shield_03'
+    category: 'Weapons/Shield'
+    pack: 'Undead'
+  - id: 11523
+    name: 'SteelShield1'
+    path: 'UnitParts/Weapons/Shield/Ver121/SteelShield1'
+    category: 'Weapons/Shield'
+    pack: 'Ver121'
+  - id: 11524
+    name: 'WoodShield1'
+    path: 'UnitParts/Weapons/Shield/Ver121/WoodShield1'
+    category: 'Weapons/Shield'
+    pack: 'Ver121'
+  - id: 11525
+    name: 'WoodShield2'
+    path: 'UnitParts/Weapons/Shield/Ver121/WoodShield2'
+    category: 'Weapons/Shield'
+    pack: 'Ver121'
+  - id: 11526
+    name: 'WoodShield3'
+    path: 'UnitParts/Weapons/Shield/Ver121/WoodShield3'
+    category: 'Weapons/Shield'
+    pack: 'Ver121'
+  - id: 11527
+    name: 'WoodShield4'
+    path: 'UnitParts/Weapons/Shield/Ver121/WoodShield4'
+    category: 'Weapons/Shield'
+    pack: 'Ver121'
+  - id: 11528
+    name: 'New_Shield_01'
+    path: 'UnitParts/Weapons/Shield/Ver300/New_Shield_01'
+    category: 'Weapons/Shield'
+    pack: 'Ver300'
+  - id: 11529
+    name: 'New_Shield_02'
+    path: 'UnitParts/Weapons/Shield/Ver300/New_Shield_02'
+    category: 'Weapons/Shield'
+    pack: 'Ver300'
+  - id: 11530
+    name: 'New_Shield_03'
+    path: 'UnitParts/Weapons/Shield/Ver300/New_Shield_03'
+    category: 'Weapons/Shield'
+    pack: 'Ver300'
+  - id: 11531
+    name: 'New_Shield_04'
+    path: 'UnitParts/Weapons/Shield/Ver300/New_Shield_04'
+    category: 'Weapons/Shield'
+    pack: 'Ver300'
+  - id: 12000
+    name: 'Soon_Spear'
+    path: 'UnitParts/Weapons/Spear/Legacy/Soon_Spear'
+    category: 'Weapons/Spear'
+    pack: 'Legacy'
+  - id: 12001
+    name: 'Spear_1'
+    path: 'UnitParts/Weapons/Spear/Legacy/Spear_1'
+    category: 'Weapons/Spear'
+    pack: 'Legacy'
+  - id: 12002
+    name: 'New_Weapon_09'
+    path: 'UnitParts/Weapons/Spear/Ver300/New_Weapon_09'
+    category: 'Weapons/Spear'
+    pack: 'Ver300'
+  - id: 12003
+    name: 'New_Weapon_13'
+    path: 'UnitParts/Weapons/Spear/Ver300/New_Weapon_13'
+    category: 'Weapons/Spear'
+    pack: 'Ver300'
+  - id: 12004
+    name: 'New_Weapon_14'
+    path: 'UnitParts/Weapons/Spear/Ver300/New_Weapon_14'
+    category: 'Weapons/Spear'
+    pack: 'Ver300'
+  - id: 12005
+    name: 'New_Weapon_16'
+    path: 'UnitParts/Weapons/Spear/Ver300/New_Weapon_16'
+    category: 'Weapons/Spear'
+    pack: 'Ver300'
+  - id: 12500
+    name: 'Elf_Weapon_01'
+    path: 'UnitParts/Weapons/Wand/Elf/Elf_Weapon_01'
+    category: 'Weapons/Wand'
+    pack: 'Elf'
+  - id: 12501
+    name: 'Elf_Weapon_04'
+    path: 'UnitParts/Weapons/Wand/Elf/Elf_Weapon_04'
+    category: 'Weapons/Wand'
+    pack: 'Elf'
+  - id: 12502
+    name: 'Elf_Weapon_09'
+    path: 'UnitParts/Weapons/Wand/Elf/Elf_Weapon_09'
+    category: 'Weapons/Wand'
+    pack: 'Elf'
+  - id: 12503
+    name: 'Elf_Weapon_10'
+    path: 'UnitParts/Weapons/Wand/Elf/Elf_Weapon_10'
+    category: 'Weapons/Wand'
+    pack: 'Elf'
+  - id: 12504
+    name: 'Elf_Weapon_12'
+    path: 'UnitParts/Weapons/Wand/Elf/Elf_Weapon_12'
+    category: 'Weapons/Wand'
+    pack: 'Elf'
+  - id: 12505
+    name: 'Elf_Weapon_15'
+    path: 'UnitParts/Weapons/Wand/Elf/Elf_Weapon_15'
+    category: 'Weapons/Wand'
+    pack: 'Elf'
+  - id: 12506
+    name: 'Elf_Weapon_20'
+    path: 'UnitParts/Weapons/Wand/Elf/Elf_Weapon_20'
+    category: 'Weapons/Wand'
+    pack: 'Elf'
+  - id: 12507
+    name: 'Ward_1'
+    path: 'UnitParts/Weapons/Wand/Legacy/Ward_1'
+    category: 'Weapons/Wand'
+    pack: 'Legacy'
+  - id: 12508
+    name: 'Orc_Weapon_04'
+    path: 'UnitParts/Weapons/Wand/MS_Orc/Orc_Weapon_04'
+    category: 'Weapons/Wand'
+    pack: 'MS_Orc'
+  - id: 12509
+    name: 'Orc_Weapon_08'
+    path: 'UnitParts/Weapons/Wand/MS_Orc/Orc_Weapon_08'
+    category: 'Weapons/Wand'
+    pack: 'MS_Orc'
+  - id: 12510
+    name: 'Orc_Weapon_09'
+    path: 'UnitParts/Weapons/Wand/MS_Orc/Orc_Weapon_09'
+    category: 'Weapons/Wand'
+    pack: 'MS_Orc'
+  - id: 12511
+    name: 'Weapon_Healer_1'
+    path: 'UnitParts/Weapons/Wand/RetroHeroes/Weapon_Healer_1'
+    category: 'Weapons/Wand'
+    pack: 'RetroHeroes'
+  - id: 12512
+    name: 'Weapon_Healer_2'
+    path: 'UnitParts/Weapons/Wand/RetroHeroes/Weapon_Healer_2'
+    category: 'Weapons/Wand'
+    pack: 'RetroHeroes'
+  - id: 12513
+    name: 'Weapon_Sorcerer'
+    path: 'UnitParts/Weapons/Wand/RetroHeroes/Weapon_Sorcerer'
+    category: 'Weapons/Wand'
+    pack: 'RetroHeroes'
+  - id: 12514
+    name: 'Weapon_Sorceress'
+    path: 'UnitParts/Weapons/Wand/RetroHeroes/Weapon_Sorceress'
+    category: 'Weapons/Wand'
+    pack: 'RetroHeroes'
+  - id: 12515
+    name: 'Undead_Weapon_01'
+    path: 'UnitParts/Weapons/Wand/Undead/Undead_Weapon_01'
+    category: 'Weapons/Wand'
+    pack: 'Undead'
+  - id: 12516
+    name: 'Undead_Weapon_02'
+    path: 'UnitParts/Weapons/Wand/Undead/Undead_Weapon_02'
+    category: 'Weapons/Wand'
+    pack: 'Undead'
+  - id: 12517
+    name: 'Undead_Weapon_07'
+    path: 'UnitParts/Weapons/Wand/Undead/Undead_Weapon_07'
+    category: 'Weapons/Wand'
+    pack: 'Undead'
+  - id: 12518
+    name: 'Undead_Weapon_09'
+    path: 'UnitParts/Weapons/Wand/Undead/Undead_Weapon_09'
+    category: 'Weapons/Wand'
+    pack: 'Undead'
+  - id: 12519
+    name: 'New_Weapon_03'
+    path: 'UnitParts/Weapons/Wand/Ver300/New_Weapon_03'
+    category: 'Weapons/Wand'
+    pack: 'Ver300'
+  - id: 13000
+    name: 'F_SR_Hammer'
+    path: 'UnitParts/Weapons/Hammer/Legacy/F_SR_Hammer'
+    category: 'Weapons/Hammer'
+    pack: 'Legacy'
+  - id: 13500
+    name: 'Weapon_Rogue_1'
+    path: 'UnitParts/Weapons/Dagger/RetroHeroes/Weapon_Rogue_1'
+    category: 'Weapons/Dagger'
+    pack: 'RetroHeroes'
+  - id: 13501
+    name: 'Weapon_Rogue_2'
+    path: 'UnitParts/Weapons/Dagger/RetroHeroes/Weapon_Rogue_2'
+    category: 'Weapons/Dagger'
+    pack: 'RetroHeroes'
+  - id: 13502
+    name: 'New_Weapon_05'
+    path: 'UnitParts/Weapons/Dagger/Ver300/New_Weapon_05'
+    category: 'Weapons/Dagger'
+    pack: 'Ver300'
+  - id: 13503
+    name: 'New_Weapon_11'
+    path: 'UnitParts/Weapons/Dagger/Ver300/New_Weapon_11'
+    category: 'Weapons/Dagger'
+    pack: 'Ver300'
+  - id: 14000
+    name: 'Orc_Weapon_01'
+    path: 'UnitParts/Weapons/Mace/MS_Orc/Orc_Weapon_01'
+    category: 'Weapons/Mace'
+    pack: 'MS_Orc'
+  - id: 14001
+    name: 'New_Weapon_07'
+    path: 'UnitParts/Weapons/Mace/Ver300/New_Weapon_07'
+    category: 'Weapons/Mace'
+    pack: 'Ver300'
+  - id: 14500
+    name: 'Weapon_m_beer'
+    path: 'UnitParts/Weapons/Others/ModernPackVer1/Weapon_m_beer'
+    category: 'Weapons/Others'
+    pack: 'ModernPackVer1'
+  - id: 14501
+    name: 'Weapon_m_board'
+    path: 'UnitParts/Weapons/Others/ModernPackVer1/Weapon_m_board'
+    category: 'Weapons/Others'
+    pack: 'ModernPackVer1'
+  - id: 14502
+    name: 'Weapon_m_coffee'
+    path: 'UnitParts/Weapons/Others/ModernPackVer1/Weapon_m_coffee'
+    category: 'Weapons/Others'
+    pack: 'ModernPackVer1'
+  - id: 14503
+    name: 'Weapon_m_laptop'
+    path: 'UnitParts/Weapons/Others/ModernPackVer1/Weapon_m_laptop'
+    category: 'Weapons/Others'
+    pack: 'ModernPackVer1'
+  - id: 14504
+    name: 'Weapon_m_map'
+    path: 'UnitParts/Weapons/Others/ModernPackVer1/Weapon_m_map'
+    category: 'Weapons/Others'
+    pack: 'ModernPackVer1'
+  - id: 14505
+    name: 'Weapon_m_mic'
+    path: 'UnitParts/Weapons/Others/ModernPackVer1/Weapon_m_mic'
+    category: 'Weapons/Others'
+    pack: 'ModernPackVer1'
+  - id: 14506
+    name: 'Weapon_m_pan'
+    path: 'UnitParts/Weapons/Others/ModernPackVer1/Weapon_m_pan'
+    category: 'Weapons/Others'
+    pack: 'ModernPackVer1'
+  - id: 14507
+    name: 'Weapon_m_phone'
+    path: 'UnitParts/Weapons/Others/ModernPackVer1/Weapon_m_phone'
+    category: 'Weapons/Others'
+    pack: 'ModernPackVer1'
+  - id: 14508
+    name: 'Weapon_m_pouch'
+    path: 'UnitParts/Weapons/Others/ModernPackVer1/Weapon_m_pouch'
+    category: 'Weapons/Others'
+    pack: 'ModernPackVer1'
+  - id: 14509
+    name: 'Weapon_m_shovel'
+    path: 'UnitParts/Weapons/Others/ModernPackVer1/Weapon_m_shovel'
+    category: 'Weapons/Others'
+    pack: 'ModernPackVer1'
+  - id: 14510
+    name: 'Weapon_m_surf'
+    path: 'UnitParts/Weapons/Others/ModernPackVer1/Weapon_m_surf'
+    category: 'Weapons/Others'
+    pack: 'ModernPackVer1'
+  - id: 20000
+    name: 'BlackHorse'
+    path: 'UnitParts/Mount/Body/Legacy/BlackHorse'
+    category: 'Mount/Body'
+    pack: 'Legacy'
+  - id: 20001
+    name: 'Horse1'
+    path: 'UnitParts/Mount/Body/Legacy/Horse1'
+    category: 'Mount/Body'
+    pack: 'Legacy'
+  - id: 20002
+    name: 'Horse2'
+    path: 'UnitParts/Mount/Body/Legacy/Horse2'
+    category: 'Mount/Body'
+    pack: 'Legacy'
+  - id: 20003
+    name: 'RedHorse'
+    path: 'UnitParts/Mount/Body/Legacy/RedHorse'
+    category: 'Mount/Body'
+    pack: 'Legacy'

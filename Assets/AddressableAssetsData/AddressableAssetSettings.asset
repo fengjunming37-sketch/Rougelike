@@ -1,0 +1,110 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 468a46d0ae32c3544b7d98094e6448a9, type: 3}
+  m_Name: AddressableAssetSettings
+  m_EditorClassIdentifier: 
+  m_DefaultGroup: f75ea2c0e51d9284e960c6ab65680cf3
+  m_currentHash:
+    serializedVersion: 2
+    Hash: 227649176e965f6e9fe5bdcb459bfafc
+  m_OptimizeCatalogSize: 0
+  m_BuildRemoteCatalog: 0
+  m_BundleLocalCatalog: 0
+  m_CatalogRequestsTimeout: 0
+  m_DisableCatalogUpdateOnStart: 0
+  m_IgnoreUnsupportedFilesInBuild: 0
+  m_UniqueBundleIds: 0
+  m_NonRecursiveBuilding: 1
+  m_CCDEnabled: 0
+  m_maxConcurrentWebRequests: 3
+  m_ContiguousBundles: 1
+  m_StripUnityVersionFromBundleBuild: 0
+  m_DisableVisibleSubAssetRepresentations: 0
+  m_ShaderBundleNaming: 0
+  m_ShaderBundleCustomNaming: 
+  m_MonoScriptBundleNaming: 0
+  m_CheckForContentUpdateRestrictionsOption: 0
+  m_MonoScriptBundleCustomNaming: 
+  m_RemoteCatalogBuildPath:
+    m_Id: 
+  m_RemoteCatalogLoadPath:
+    m_Id: 
+  m_ContentStateBuildPathProfileVariableName: 
+  m_CustomContentStateBuildPath: 
+  m_ContentStateBuildPath: 
+  m_BuildAddressablesWithPlayerBuild: 0
+  m_overridePlayerVersion: '[UnityEditor.PlayerSettings.bundleVersion]'
+  m_GroupAssets:
+  - {fileID: 11400000, guid: 56f4089423ddebe45b14fa6c04262547, type: 2}
+  - {fileID: 11400000, guid: 0fd0c9ce8586bde43bb82460bcb82a99, type: 2}
+  - {fileID: 11400000, guid: 65fb9cb85f9179b438f9afe245c1bc96, type: 2}
+  m_BuildSettings:
+    m_CompileScriptsInVirtualMode: 0
+    m_CleanupStreamingAssetsAfterBuilds: 1
+    m_LogResourceManagerExceptions: 1
+    m_BundleBuildPath: Temp/com.unity.addressables/AssetBundles
+  m_ProfileSettings:
+    m_Profiles:
+    - m_InheritedParent: 
+      m_Id: 1615c53bc1ae7254eadd408ce08ef27a
+      m_ProfileName: Default
+      m_Values:
+      - m_Id: 33e054b0c3880244e8d3fb48900659a7
+        m_Value: '[UnityEditor.EditorUserBuildSettings.activeBuildTarget]'
+      - m_Id: 58aa6aef316fabe4aa742bdec1a157a9
+        m_Value: '{UnityEngine.AddressableAssets.Addressables.RuntimePath}/[BuildTarget]'
+      - m_Id: 615950ecff566a04d951facc06f3e814
+        m_Value: http://[PrivateIpAddress]:[HostingServicePort]
+      - m_Id: bff56981dcf992a48b3202c938973bbf
+        m_Value: '[UnityEngine.AddressableAssets.Addressables.BuildPath]/[BuildTarget]'
+      - m_Id: ec62c8d20247e114385ac72398b0e4e1
+        m_Value: ServerData/[BuildTarget]
+    m_ProfileEntryNames:
+    - m_Id: 33e054b0c3880244e8d3fb48900659a7
+      m_Name: BuildTarget
+      m_InlineUsage: 0
+    - m_Id: 58aa6aef316fabe4aa742bdec1a157a9
+      m_Name: Local.LoadPath
+      m_InlineUsage: 0
+    - m_Id: 615950ecff566a04d951facc06f3e814
+      m_Name: Remote.LoadPath
+      m_InlineUsage: 0
+    - m_Id: bff56981dcf992a48b3202c938973bbf
+      m_Name: Local.BuildPath
+      m_InlineUsage: 0
+    - m_Id: ec62c8d20247e114385ac72398b0e4e1
+      m_Name: Remote.BuildPath
+      m_InlineUsage: 0
+    m_ProfileVersion: 1
+  m_LabelTable:
+    m_LabelNames:
+    - default
+  m_SchemaTemplates: []
+  m_GroupTemplateObjects:
+  - {fileID: 11400000, guid: 897401eb4ded0a74585ea7c9a2202307, type: 2}
+  m_InitializationObjects: []
+  m_CertificateHandlerType:
+    m_AssemblyName: 
+    m_ClassName: 
+  m_ActivePlayerDataBuilderIndex: 3
+  m_DataBuilders:
+  - {fileID: 11400000, guid: b3f1e3327b18310439af58d5e820026d, type: 2}
+  - {fileID: 11400000, guid: b29c40ad4dd4b104d82eba42a580bd89, type: 2}
+  - {fileID: 11400000, guid: 38a8d42ea42710d4c918734fbb8185be, type: 2}
+  - {fileID: 11400000, guid: d0dcb3d0829e92b4286611fed639de1d, type: 2}
+  m_ActiveProfileId: 1615c53bc1ae7254eadd408ce08ef27a
+  m_HostingServicesManager:
+    m_HostingServiceInfos: []
+    m_Settings: {fileID: 11400000}
+    m_NextInstanceId: 0
+    m_RegisteredServiceTypeRefs: []
+    m_PingTimeoutInMilliseconds: 5000

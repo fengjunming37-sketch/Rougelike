@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4c01a05f9a7f0b84bb508c338df35a03, type: 3}
+  m_Name: "Card_21_\u94F8\u5251"
+  m_EditorClassIdentifier: 
+  cardSheetAsset: {fileID: 11400000, guid: 8fb2f99c47788254da053d186c7da16e, type: 2}
+  id: 21
+  Cradname: "\u94F8\u5251"
+  effect: "\u6DFB\u52A0\u51DD\u5251\u94C1\u548C\u5251\u901A\u7384\u5230\u624B\u724C\u4E2D"
+  cost: 5
+  cardType: 0
+  price: 0

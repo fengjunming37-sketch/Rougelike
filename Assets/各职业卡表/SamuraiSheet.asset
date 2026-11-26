@@ -1,0 +1,117 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0d00468f14a66fd43808b22ba557dbdd, type: 3}
+  m_Name: SamuraiSheet
+  m_EditorClassIdentifier: 
+  CardSheet:
+  - id: 1
+    name: "\u62D4\u5200"
+    effect: "\u9020\u6210\u5C0F\u8303\u56F4\u4F24\u5BB3"
+    cost: 1
+    type: 4
+    price: 0
+  - id: 2
+    name: "\u7EB3\u5200"
+    effect: "\u7ACB\u523B\u6062\u590D\u6240\u6709\u7EB3\u5200\u503C"
+    cost: 1
+    type: 4
+    price: 0
+  - id: 3
+    name: "\u5C45\u5408\u4E00"
+    effect: "\u8FDB\u5165\u4E00\u6BB5\u5C45\u5408\u5F62\u6001\uFF0C\u53EF\u4EE5\u62B5\u6D88\u666E\u901A\u653B\u51FB"
+    cost: 2
+    type: 4
+    price: 0
+  - id: 4
+    name: "\u78E8\u5200\u77F3"
+    effect: "\u6062\u590D\u6240\u6709\u7EB3\u5200\u503C\uFF0C\u62BD\u53D61\u5F20\u5361\u724C"
+    cost: 2
+    type: 4
+    price: 0
+  - id: 5
+    name: "\u6062\u590D\u7EB3\u5200"
+    effect: "\u6062\u590D\u6240\u6709\u7EB3\u5200\u503C\uFF0C\u6062\u590D50\u70B9\u751F\u547D\u503C"
+    cost: 2
+    type: 4
+    price: 0
+  - id: 6
+    name: "\u71D5\u8FD4"
+    effect: "\u5411\u524D\u65A9\u51FB\u9020\u6210\u8303\u56F4\u4F24\u5BB3\uFF0C\u4E4B\u540E\u5411\u53CD\u65B9\u5411\u4F4D\u79FB\u4E00\u6BB5\u8DDD\u79BB"
+    cost: 3
+    type: 4
+    price: 0
+  - id: 7
+    name: "\u521D\u6B65\u5200\u610F"
+    effect: "\u63D0\u5347\u767E\u5206\u4E4B\u5341\u7684\u7EB3\u5200\u503C\u79EF\u7D2F\u901F\u7387"
+    cost: 3
+    type: 4
+    price: 0
+  - id: 8
+    name: "\u5706\u73AF\u65A9"
+    effect: "\u5411\u5468\u56F4\u8FDB\u884C\u6325\u780D"
+    cost: 4
+    type: 4
+    price: 0
+  - id: 9
+    name: "\u5C45\u5408\u4E8C"
+    effect: "\u8FDB\u5165\u4E8C\u6BB5\u5C45\u5408\u5F62\u6001\u5E76\u83B7\u5F9730s\u7684\u653B\u51FB\u529B\u63D0\u5347\uFF0C\u53EF\u4EE5\u62B5\u6D88\u6240\u6709\u653B\u51FB"
+    cost: 5
+    type: 4
+    price: 0
+  - id: 10
+    name: "\u5F3A\u5316\u7EB3\u5200"
+    effect: "\u6062\u590D\u6240\u6709\u7EB3\u5200\u503C\uFF0C\u62BD\u53D62\u5F20\u5361\u724C\uFF0C\u63D0\u534710\u70B9\u653B\u51FB\u529B"
+    cost: 5
+    type: 4
+    price: 0
+  - id: 11
+    name: "\u5200\u610F\u5C55\u73B0"
+    effect: "\u63D0\u5347\u767E\u5206\u4E4B\u4E09\u5341\u7684\u7EB3\u5200\u503C\u79EF\u7D2F\u901F\u7387\uFF0C\u83B7\u5F9710\u70B9\u653B\u51FB\u529B"
+    cost: 5
+    type: 4
+    price: 0
+  - id: 12
+    name: "\u5C45\u5408\u4E09"
+    effect: "\u8FDB\u5165\u4E8C\u6BB5\u5C45\u5408\u5F62\u6001\uFF0C\u5E76\u83B7\u5F975\u5F20\u5C45\u5408\u4E00"
+    cost: 6
+    type: 4
+    price: 0
+  - id: 13
+    name: "\u5929\u4ECE\u4E91"
+    effect: "\u5F3A\u5316\u81EA\u8EAB\u6B66\u5668\uFF0C\u653B\u51FB\u9644\u5E26\u8FDC\u7A0B\u6548\u679C\uFF0C\u5E76\u9644\u5E26\u5438\u8840\u6548\u679C"
+    cost: 7
+    type: 4
+    price: 0
+  - id: 14
+    name: "\u4E00\u5B57\u957F\u5200"
+    effect: "\u9020\u6210\u4E00\u4E2A\u6781\u5927\u8303\u56F4\u7684\u6A2A\u65A9"
+    cost: 8
+    type: 4
+    price: 0
+  - id: 15
+    name: "\u5C45\u5408\u6781\u610F"
+    effect: "\u5269\u4F59\u65F6\u95F4\u7684\u5C45\u5408\u6210\u529F\u65F6\u6062\u590D2\u70B9\u80FD\u91CF\uFF0C\u5E76\u83B7\u5F975\u70B9\u653B\u51FB\u529B"
+    cost: 9
+    type: 4
+    price: 0
+  - id: 16
+    name: "\u566C\u9B42\u65A9"
+    effect: "\u5BF9\u5468\u56F4\u9020\u6210\u591A\u6B213\u52305\u6B21\u65A9\u51FB\uFF0C\u5E76\u6839\u636E\u4F24\u5BB3\u91CF\u6062\u590D\u81EA\u8EAB"
+    cost: 9
+    type: 4
+    price: 0
+  - id: 17
+    name: "\u7EDD\u5883\u5203\u5FC3"
+    effect: "\u5C06\u751F\u547D\u503C\u4E0A\u9650\u964D\u5230\u767E\u5206\u4E4B\u4E09\u5341\uFF0C\u5C06\u653B\u51FB\u529B\u7FFB\u500D"
+    cost: 10
+    type: 4
+    price: 0

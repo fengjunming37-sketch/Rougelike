@@ -1,0 +1,7 @@
+﻿.plastic
+Library
+obj
+.vs
+# 超过 GitHub 100MB 单文件限制的素材源包（本地保留，不入库）
+*.unitypackage
+*.unitypackage.meta
