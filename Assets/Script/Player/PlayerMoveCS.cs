@@ -2,14 +2,17 @@ using System.Collections.Generic;
 using UnityEngine;
 
 /// <summary>
-/// 玩家移动（俯视角 2D）：
+/// 玩家移动（俯视角 2D）+ SPUM 动画控制：
 ///   · Rigidbody2D 物理移动，斜向自动归一化，不会比直走快
 ///   · 平滑加 / 减速，手感更稳
 ///   · 左右朝向翻转（整体缩放翻转 / SpriteRenderer.flipX 两种方式）
-///   · 动画参数自动识别：兼容 Speed/Xspeed/Yspeed、IsMoving/Direction、SPUM 1_Move 等多套命名
-///   · 动作接口：TriggerAttack / TriggerDamaged / TriggerDeath / SetDeathState / SetDebuff
+///   · 动画参数自动识别：手动指定的参数名不存在时自动回退到别名匹配，
+///     默认兼容 SPUMController（1_Move / 2_Attack / 3_Damaged / 4_Death /
+///     5_Debuff / 6_Other / isDeath）以及 Speed / IsMoving / Direction 等常见命名
+///   · 动画参数只在数值变化时写入，避免每帧重复 SetXXX
+///   · 动作接口：TriggerAttack / TriggerDamaged / TriggerDeath / SetDeathState / SetDebuff / TriggerOther
 ///   · 冲刺闪避（带冷却）、奔跑加速、受击击退
-///   · 对外接口：SetCanMove / SetMoveSpeed / Knockback / Dash
+///   · 对外接口：SetCanMove / SetMoveSpeed / SetFacing / RebindAnimation / Knockback / Dash
 /// </summary>
 [RequireComponent(typeof(Rigidbody2D))]
 public class PlayerMoveCS : MonoBehaviour
@@ -90,7 +93,7 @@ public class PlayerMoveCS : MonoBehaviour
     [Tooltip("垂直速度 Float。留空自动匹配：Yspeed / YSpeed / Vertical / MoveY")]
     public string ySpeedParam = "";
 
-    [Tooltip("是否在移动 Bool。留空自动匹配：IsMoving / 1_Move / Move / Moving")]
+    [Tooltip("是否在移动 Bool。留空自动匹配：1_Move / IsMoving / Move / Moving")]
     public string isMovingParam = "";
 
     [Tooltip("八方向索引 Int。留空自动匹配：Direction / Dir / Facing")]
@@ -118,7 +121,7 @@ public class PlayerMoveCS : MonoBehaviour
     [Tooltip("减益 Bool。留空自动匹配：5_Debuff / Debuff")]
     public string debuffParam = "";
 
-    [Tooltip("其他动作 Trigger。留空自动匹配：5_Other / 6_Other / Other")]
+    [Tooltip("其他动作 Trigger。留空自动匹配：6_Other / 5_Other / Other")]
     public string otherParam = "";
 
     // ---- 运行时状态 ----
@@ -134,6 +137,9 @@ public class PlayerMoveCS : MonoBehaviour
     private float knockbackTimer;
     private Vector2 knockbackVelocity;
 
+    private bool isDead;             // 死亡状态（锁死移动，只受 SetDeathState 控制）
+    private bool sprintHeld;         // Update 里缓存的奔跑按键，避免在 FixedUpdate 里轮询输入
+
     // ---- 动画参数绑定（运行时按语义自动解析，兼容多套命名）----
     private struct AnimBinding
     {
@@ -146,15 +152,25 @@ public class PlayerMoveCS : MonoBehaviour
     private AnimBinding bSpeed, bXSpeed, bYSpeed, bIsMoving, bDirection, bDash;
     private AnimBinding bAttack, bDamaged, bDeath, bDeathState, bDebuff, bOther;
 
+    private bool animBound;          // 是否完成过一次绑定
+
+    // 上一次写入 Animator 的值：只有变化时才写，避免每帧重复 SetXXX
+    private float lastSpeed = -1f;
+    private float lastXSpeed = float.NaN;
+    private float lastYSpeed = float.NaN;
+    private int lastDirection = int.MinValue;
+    private bool lastIsMoving;
+    private bool lastIsDashing;
+
     // 参数名(小写) -> 参数信息；只在绑定时构建一次，避免每帧重复分配 Animator.parameters
     private readonly Dictionary<string, AnimatorControllerParameter> paramLookup
         = new Dictionary<string, AnimatorControllerParameter>();
 
-    // 候选参数名（大小写不敏感，按优先级排列）
+    // 候选参数名（大小写不敏感，按优先级排列；SPUM 的 1_Move 排最前）
     private static readonly string[] SpeedAliases = { "Speed", "MoveSpeed", "Velocity", "RunSpeed" };
     private static readonly string[] XSpeedAliases = { "Xspeed", "XSpeed", "Horizontal", "MoveX", "X" };
     private static readonly string[] YSpeedAliases = { "Yspeed", "YSpeed", "Vertical", "MoveY", "Y" };
-    private static readonly string[] IsMovingAliases = { "IsMoving", "1_Move", "Move", "Moving", "Walk", "Run" };
+    private static readonly string[] IsMovingAliases = { "1_Move", "IsMoving", "Move", "Moving", "Walk", "Run" };
     private static readonly string[] DirectionAliases = { "Direction", "Dir", "Facing", "DirIndex" };
     private static readonly string[] DashAliases = { "IsDashing", "Dash", "Dodge", "Roll", "IsDodging" };
     private static readonly string[] AttackAliases = { "2_Attack", "Attack", "Atk" };
@@ -162,7 +178,7 @@ public class PlayerMoveCS : MonoBehaviour
     private static readonly string[] DeathAliases = { "4_Death", "Death", "Die" };
     private static readonly string[] DeathStateAliases = { "isDeath", "IsDeath", "Dead", "IsDead" };
     private static readonly string[] DebuffAliases = { "5_Debuff", "Debuff" };
-    private static readonly string[] OtherAliases = { "5_Other", "6_Other", "Other" };
+    private static readonly string[] OtherAliases = { "6_Other", "5_Other", "Other" };
 
     /// <summary>当前速度（只读）</summary>
     public Vector2 Velocity => velocity;
@@ -173,31 +189,36 @@ public class PlayerMoveCS : MonoBehaviour
     /// <summary>是否正在闪避</summary>
     public bool IsDashing => isDashing;
 
+    /// <summary>是否已死亡</summary>
+    public bool IsDead => isDead;
+
     /// <summary>闪避是否可用</summary>
-    public bool CanDash => enableDash && dashCooldownTimer <= 0f && !isDashing && canMove;
+    public bool CanDash => enableDash && dashCooldownTimer <= 0f && !isDashing && !isDead && canMove;
+
+    /// <summary>当前能达到的最大速度（含奔跑），用于动画 Speed 归一化</summary>
+    float CurrentMaxSpeed => moveSpeed * (enableSprint && sprintHeld ? sprintMultiplier : 1f);
 
     void Awake()
     {
         AutoGetComponents();
-
-        if (rb != null)
-        {
-            rb.gravityScale = 0f;      // 俯视角无重力
-            rb.freezeRotation = true;  // 防止碰撞时角色旋转
-        }
-
-       
+        SetupRigidbody();
     }
 
     void Start()
     {
         // 万一 Awake 时组件还没就绪，Start 再兜底一次
         AutoGetComponents();
-       
+        SetupRigidbody();
+
+        BindAnimationParameters();
+        Flip(facingRight);   // 初始朝向与序列化值保持一致（PlayerBorn 之后还会再 SetFacing 一次）
     }
 
     void Update()
     {
+        // 奔跑按键只在 Update 里读一次，FixedUpdate / 动画都用这份缓存
+        sprintHeld = enableSprint && Input.GetKey(sprintKey);
+
         ReadInput();
         UpdateTimers();
         UpdateAnimator();
@@ -217,26 +238,132 @@ public class PlayerMoveCS : MonoBehaviour
         if (spriteRenderer == null) spriteRenderer = GetComponentInChildren<SpriteRenderer>();
     }
 
- 
-
-    bool HasParam(int hash, AnimatorControllerParameterType type)
+    void SetupRigidbody()
     {
-        if (Animator == null) return false;
+        if (rb == null) return;
+        rb.gravityScale = 0f;      // 俯视角无重力
+        rb.freezeRotation = true;  // 防止碰撞时角色旋转
+    }
+
+    /// <summary>
+    /// 把动画参数名解析成 hash：先用手动指定的名字（必须存在且类型一致），
+    /// 无效时回退到别名自动匹配，最后都不存在就跳过（不写入不存在的参数）。
+    /// </summary>
+    void BindAnimationParameters()
+    {
+        paramLookup.Clear();
+        animBound = false;
+
+        if (Animator == null)
+        {
+            if (logAnimationBinding)
+                Debug.LogWarning($"{name} : 没找到 Animator，动画参数未绑定", this);
+            return;
+        }
 
         AnimatorControllerParameter[] parameters = Animator.parameters;
         for (int i = 0; i < parameters.Length; i++)
+            paramLookup[parameters[i].name.ToLowerInvariant()] = parameters[i];
+
+        bSpeed     = ResolveBinding("速度 Float",     speedParam,      SpeedAliases,     AnimatorControllerParameterType.Float);
+        bXSpeed    = ResolveBinding("水平速度 Float", xSpeedParam,     XSpeedAliases,    AnimatorControllerParameterType.Float);
+        bYSpeed    = ResolveBinding("垂直速度 Float", ySpeedParam,     YSpeedAliases,    AnimatorControllerParameterType.Float);
+        bIsMoving  = ResolveBinding("移动 Bool",      isMovingParam,   IsMovingAliases,  AnimatorControllerParameterType.Bool);
+        bDirection = ResolveBinding("方向 Int",       directionParam,  DirectionAliases, AnimatorControllerParameterType.Int);
+        bDash      = ResolveBinding("闪避 Bool",      dashParam,       DashAliases,      AnimatorControllerParameterType.Bool);
+
+        bAttack     = ResolveBinding("攻击 Trigger",  attackParam,     AttackAliases,     AnimatorControllerParameterType.Trigger);
+        bDamaged    = ResolveBinding("受击 Trigger",  damagedParam,    DamagedAliases,    AnimatorControllerParameterType.Trigger);
+        bDeath      = ResolveBinding("死亡 Trigger",  deathParam,      DeathAliases,      AnimatorControllerParameterType.Trigger);
+        bDeathState = ResolveBinding("死亡状态 Bool", deathStateParam, DeathStateAliases, AnimatorControllerParameterType.Bool);
+        bDebuff     = ResolveBinding("减益 Bool",     debuffParam,     DebuffAliases,     AnimatorControllerParameterType.Bool);
+        bOther      = ResolveBinding("其他 Trigger",  otherParam,      OtherAliases,      AnimatorControllerParameterType.Trigger);
+
+        // 让缓存失效，下一帧把当前状态完整写一次
+        lastSpeed = -1f;
+        lastXSpeed = float.NaN;
+        lastYSpeed = float.NaN;
+        lastDirection = int.MinValue;
+        lastIsMoving = !(!isDead && (IsMoving || isDashing));
+        lastIsDashing = !isDashing;
+
+        animBound = true;
+    }
+
+    AnimBinding ResolveBinding(string label, string explicitName, string[] aliases, AnimatorControllerParameterType type)
+    {
+        AnimBinding binding = new AnimBinding
         {
-            if (parameters[i].type == type && parameters[i].nameHash == hash)
-                return true;
+            exists = false,
+            hash = 0,
+            paramName = string.Empty,
+            type = type
+        };
+
+        // 1) 手动指定的参数名：存在且类型一致才采用
+        bool explicitMissing = false;
+        if (!string.IsNullOrEmpty(explicitName))
+        {
+            AnimatorControllerParameter p = FindParameter(explicitName);
+            if (p != null && p.type == type)
+            {
+                binding.exists = true;
+                binding.hash = p.nameHash;
+                binding.paramName = p.name;
+            }
+            else
+            {
+                explicitMissing = true;
+                if (p != null && logAnimationBinding)
+                    Debug.LogWarning($"{name} : 动画参数「{explicitName}」类型是 {p.type}，这里需要 {type}，已改为自动匹配", this);
+            }
         }
-        return false;
+
+        // 2) 手动名无效 / 留空 → 按别名自动匹配（大小写不敏感）
+        if (!binding.exists)
+        {
+            for (int i = 0; i < aliases.Length; i++)
+            {
+                AnimatorControllerParameter p = FindParameter(aliases[i]);
+                if (p != null && p.type == type)
+                {
+                    binding.exists = true;
+                    binding.hash = p.nameHash;
+                    binding.paramName = p.name;
+                    break;
+                }
+            }
+
+            if (explicitMissing && logAnimationBinding)
+            {
+                Debug.LogWarning(binding.exists
+                    ? $"{name} : 手动指定的动画参数「{explicitName}」在控制器里不存在，已自动匹配到「{binding.paramName}」"
+                    : $"{name} : 手动指定的动画参数「{explicitName}」在控制器里不存在，也没有可匹配的别名，该项已跳过", this);
+            }
+        }
+
+        if (logAnimationBinding)
+        {
+            Debug.Log(binding.exists
+                ? $"{name} : 动画参数 {label} → 「{binding.paramName}」"
+                : $"{name} : 动画参数 {label} → 控制器里没有对应参数，已跳过", this);
+        }
+
+        return binding;
+    }
+
+    AnimatorControllerParameter FindParameter(string paramName)
+    {
+        if (string.IsNullOrEmpty(paramName)) return null;
+        paramLookup.TryGetValue(paramName.ToLowerInvariant(), out AnimatorControllerParameter parameter);
+        return parameter;
     }
 
     // ---------------- 输入 ----------------
 
     void ReadInput()
     {
-        if (!canMove || isDashing || knockbackTimer > 0f)
+        if (!canMove || isDead || isDashing || knockbackTimer > 0f)
         {
             input = Vector2.zero;
         }
@@ -264,7 +391,7 @@ public class PlayerMoveCS : MonoBehaviour
 
         // 闪避 / 击退期间保持方向不被输入清空
         if (isDashing || knockbackTimer > 0f) return;
-        if (!canMove)
+        if (!canMove || isDead)
         {
             moveDir = Vector2.zero;
         }
@@ -293,6 +420,14 @@ public class PlayerMoveCS : MonoBehaviour
     {
         if (rb == null) return;
 
+        // 0. 死亡：钉死在原地
+        if (isDead)
+        {
+            velocity = Vector2.zero;
+            rb.velocity = Vector2.zero;
+            return;
+        }
+
         // 1. 闪避：固定速度冲刺
         if (isDashing)
         {
@@ -308,8 +443,7 @@ public class PlayerMoveCS : MonoBehaviour
         // 3. 正常移动：朝目标速度平滑加 / 减速
         else
         {
-            float speed = moveSpeed;
-            if (enableSprint && Input.GetKey(sprintKey)) speed *= sprintMultiplier;
+            float speed = CurrentMaxSpeed;
 
             Vector2 targetVelocity = moveDir * speed;
             float rate = (targetVelocity.sqrMagnitude > 0.0001f) ? acceleration
@@ -325,15 +459,56 @@ public class PlayerMoveCS : MonoBehaviour
 
     void UpdateAnimator()
     {
-        if (Animator == null) return;
+        if (!animBound || Animator == null) return;
 
-        // Speed 用 0~1 的标准化强度，方便动画混合树使用
-        float maxSpeed = moveSpeed * (enableSprint && Input.GetKey(sprintKey) ? sprintMultiplier : 1f);
-        float normalizedSpeed = maxSpeed > 0f ? Mathf.Clamp01(velocity.magnitude / maxSpeed) : 0f;
+        // 速度强度 0~1（混合树用）；没有该参数的控制器直接跳过
+        if (bSpeed.exists)
+        {
+            float maxSpeed = CurrentMaxSpeed;
+            float normalized = maxSpeed > 0f ? Mathf.Clamp01(velocity.magnitude / maxSpeed) : 0f;
+            if (!Mathf.Approximately(normalized, lastSpeed))
+            {
+                Animator.SetFloat(bSpeed.hash, normalized);
+                lastSpeed = normalized;
+            }
+        }
 
-        bool moving = IsMoving || isDashing;
+        if (bXSpeed.exists && !Mathf.Approximately(input.x, lastXSpeed))
+        {
+            Animator.SetFloat(bXSpeed.hash, input.x);
+            lastXSpeed = input.x;
+        }
 
-    
+        if (bYSpeed.exists && !Mathf.Approximately(input.y, lastYSpeed))
+        {
+            Animator.SetFloat(bYSpeed.hash, input.y);
+            lastYSpeed = input.y;
+        }
+
+        // 移动状态：SPUMController 是 Bool 型 1_Move（闪避中也按移动处理）
+        bool moving = !isDead && (IsMoving || isDashing);
+        if (bIsMoving.exists && moving != lastIsMoving)
+        {
+            Animator.SetBool(bIsMoving.hash, moving);
+            lastIsMoving = moving;
+        }
+
+        // 八方向索引；静止时 GetDirectionIndex 返回 -1，保持原朝向
+        if (bDirection.exists)
+        {
+            int dir = GetDirectionIndex();
+            if (dir >= 0 && dir != lastDirection)
+            {
+                Animator.SetInteger(bDirection.hash, dir);
+                lastDirection = dir;
+            }
+        }
+
+        if (bDash.exists && isDashing != lastIsDashing)
+        {
+            Animator.SetBool(bDash.hash, isDashing);
+            lastIsDashing = isDashing;
+        }
     }
 
     /// <summary>
@@ -365,18 +540,104 @@ public class PlayerMoveCS : MonoBehaviour
         }
         else
         {
-            // 多节点角色用整体缩放翻转，所有子节点一起翻转
+            // 多节点角色用整体缩放翻转，所有子节点一起翻转（保留原有缩放大小）
             Vector3 scale = transform.localScale;
             scale.x = Mathf.Abs(scale.x) * (shouldFlip ? -1f : 1f);
             transform.localScale = scale;
         }
     }
 
+    /// <summary>
+    /// 设置朝向并立即翻转。素材原生朝向由 spriteFacesRight 决定，
+    /// 外部（PlayerBorn 等）请用这个接口，不要自己翻缩放。
+    /// </summary>
+    public void SetFacing(bool faceRight)
+    {
+        facingRight = faceRight;
+        Flip(faceRight);
+    }
+
+    // ---------------- 动作动画接口（驱动 SPUMController）----------------
+
+    /// <summary>攻击：触发 2_Attack。死亡时无效。</summary>
+    public bool TriggerAttack()
+    {
+        if (isDead || !bAttack.exists) return false;
+        Animator.SetTrigger(bAttack.hash);
+        return true;
+    }
+
+    /// <summary>受击：触发 3_Damaged，并打断当前闪避</summary>
+    public bool TriggerDamaged()
+    {
+        if (isDead || !bDamaged.exists) return false;
+
+        isDashing = false;
+        dashTimer = 0f;
+
+        Animator.SetTrigger(bDamaged.hash);
+        return true;
+    }
+
+    /// <summary>死亡：触发 4_Death，并把 isDeath 置 true（同时锁死移动）</summary>
+    public bool TriggerDeath()
+    {
+        if (isDead || !bDeath.exists) return false;
+
+        Animator.SetTrigger(bDeath.hash);
+        SetDeathState(true);
+        return true;
+    }
+
+    /// <summary>
+    /// 死亡状态开关（isDeath Bool）。
+    /// 打开：停手、锁死移动；关闭：复位速度，恢复正常控制。
+    /// </summary>
+    public void SetDeathState(bool dead)
+    {
+        if (isDead == dead) return;
+        isDead = dead;
+
+        if (bDeathState.exists) Animator.SetBool(bDeathState.hash, dead);
+
+        input = Vector2.zero;
+        moveDir = Vector2.zero;
+        velocity = Vector2.zero;
+        isDashing = false;
+        dashTimer = 0f;
+        knockbackTimer = 0f;
+        knockbackVelocity = Vector2.zero;
+        if (rb != null) rb.velocity = Vector2.zero;
+    }
+
+    /// <summary>减益状态（5_Debuff Bool）：由 SPUMController 的 DEBUFF 状态进出</summary>
+    public void SetDebuff(bool value)
+    {
+        if (!bDebuff.exists) return;
+        if (Animator.GetBool(bDebuff.hash) != value) Animator.SetBool(bDebuff.hash, value);
+    }
+
+    /// <summary>其他动作：触发 6_Other。死亡时无效。</summary>
+    public bool TriggerOther()
+    {
+        if (isDead || !bOther.exists) return false;
+        Animator.SetTrigger(bOther.hash);
+        return true;
+    }
+
+    /// <summary>运行时换了 AnimatorController（SPUM 换装等）后重新绑定参数</summary>
+    public void RebindAnimation()
+    {
+        BindAnimationParameters();
+    }
+
     // ---------------- 对外接口 ----------------
 
-    /// <summary>外部（受击、剧情、UI 等）控制移动开关</summary>
+    /// <summary>外部（受击、剧情、UI 等）控制移动开关；死亡期间强制为 false</summary>
     public void SetCanMove(bool value)
     {
+        if (isDead) value = false;
+
         canMove = value;
         if (!value)
         {
@@ -415,6 +676,7 @@ public class PlayerMoveCS : MonoBehaviour
     /// </summary>
     public void Knockback(Vector2 direction, float force = 6f, float duration = 0.2f)
     {
+        if (isDead) return;
         if (direction.sqrMagnitude < 0.0001f) return;
 
         knockbackVelocity = direction.normalized * force;
@@ -444,7 +706,7 @@ public class PlayerMoveCS : MonoBehaviour
         dashDuration = Mathf.Max(0.01f, dashDuration);
         dashCooldown = Mathf.Max(0f, dashCooldown);
 
-        // 运行中改参数时刷新动画参数缓存
-     
+        // 运行中改参数名时刷新动画参数缓存
+        if (Application.isPlaying && Animator != null) BindAnimationParameters();
     }
 }

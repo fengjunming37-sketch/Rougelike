@@ -229,9 +229,16 @@ public class PlayerBorn : MonoBehaviour
         PlayerDataCS.playerDataNow.SavePlayDataNow();
     }
 
-    /// <summary>按 faceRight 翻转角色朝向</summary>
+    /// <summary>按 faceRight 设置朝向：优先交给 PlayerMoveCS（它知道素材原生朝向），否则退回缩放翻转</summary>
     void ApplyFacing(Transform target)
     {
+        PlayerMoveCS mover = target.GetComponent<PlayerMoveCS>();
+        if (mover != null)
+        {
+            mover.SetFacing(faceRight);
+            return;
+        }
+
         Vector3 scale = target.localScale;
         scale.x = Mathf.Abs(scale.x) * (faceRight ? 1f : -1f);
         target.localScale = scale;

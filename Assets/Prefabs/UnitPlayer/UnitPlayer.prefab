@@ -888,12 +888,12 @@ MonoBehaviour:
   spriteFacesRight: 0
   facingRight: 1
   logAnimationBinding: 1
-  speedParam: Speed
-  xSpeedParam: Xspeed
-  ySpeedParam: Yspeed
-  isMovingParam: MOVE
-  directionParam: Direction
-  dashParam: IsDashing
+  speedParam: 
+  xSpeedParam: 
+  ySpeedParam: 
+  isMovingParam: 1_Move
+  directionParam: 
+  dashParam: 
   directionOffset: 0
   attackParam: 
   damagedParam: 

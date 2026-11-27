@@ -1,0 +1,9 @@
+{
+  "mcp": {
+    "funplay-rougelike": {
+      "url": "http://127.0.0.1:24550/mcp/project/1a063596c967460b13d1cd5459fe15d3dce2fb5ab26a917685c7755b2a496cf7/",
+      "type": "remote",
+      "enabled": true
+    }
+  }
+}
