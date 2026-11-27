@@ -871,9 +871,9 @@ MonoBehaviour:
   Animator: {fileID: 0}
   rb: {fileID: 0}
   spriteRenderer: {fileID: 0}
-  moveSpeed: 5
-  acceleration: 20
-  deceleration: 0
+  moveSpeed: 9
+  acceleration: 70
+  deceleration: 100
   canMove: 1
   enableSprint: 1
   sprintKey: 304
@@ -895,7 +895,7 @@ MonoBehaviour:
   directionParam: 
   dashParam: 
   directionOffset: 0
-  attackParam: 
+  attackParam: ATTACK
   damagedParam: 
   deathParam: 
   deathStateParam: 

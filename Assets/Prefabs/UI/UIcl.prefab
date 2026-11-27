@@ -1,0 +1,70 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &6603757133489748258
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2073465652303681425}
+  - component: {fileID: 1931152835444948375}
+  m_Layer: 0
+  m_Name: UIcl
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2073465652303681425
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6603757133489748258}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 8.487162, y: 0.62650526, z: -0.07721959}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1931152835444948375
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6603757133489748258}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 40fff7ce439051c42957c5382684492c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  poolSettings:
+  - prefab: {fileID: 7579686166276002864, guid: 2d19078ac2d92f248a279164f67445b0, type: 3}
+    spawnNode: {fileID: 0}
+    prewarmCount: 1
+    useCustomSortingOrder: 1
+    sortingOrder: 1
+  - prefab: {fileID: 8005509911360213881, guid: a2501e9016c0c9a4eacb70a2cbc0a6e5, type: 3}
+    spawnNode: {fileID: 0}
+    prewarmCount: 1
+    useCustomSortingOrder: 1
+    sortingOrder: 301
+  layerSettings:
+  - layer: 0
+    baseSortingOrder: 0
+    orderStep: 10
+  - layer: 1
+    baseSortingOrder: 100
+    orderStep: 10
+  - layer: 2
+    baseSortingOrder: 200
+    orderStep: 10
+  - layer: 3
+    baseSortingOrder: 300
+    orderStep: 10

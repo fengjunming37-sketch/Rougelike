@@ -136,9 +136,11 @@
     <Compile Include="Assets\XLua\Gen\XLuaTest_InvokeLua_ICalcBridge.cs" />
     <Compile Include="Assets\角色素材\SPUM\Sample\Script\PlayerObj.cs" />
     <Compile Include="Assets\Script\Player\UnitNodeType.cs" />
+    <Compile Include="Assets\Script\UIsystem\UIPlayerStateCS.cs" />
     <Compile Include="Assets\XLua\Gen\Tutorial_DerivedClassExtensionsWrap.cs" />
     <Compile Include="Assets\场景素材\Cainos\Pixel Art Top Down - Basic\Script\PropsAltar.cs" />
     <Compile Include="Assets\插件\Xlua\XLua\Src\TemplateEngine\TemplateEngine.cs" />
+    <Compile Include="Assets\Script\AllScene\PlayerManagerCS.cs" />
     <Compile Include="Assets\插件\Xlua\XLua\Src\DelegateBridge.cs" />
     <Compile Include="Assets\XLua\Gen\Tutorial_DerivedClassWrap.cs" />
     <Compile Include="Assets\插件\Xlua\XLua\Src\ObjectTranslatorPool.cs" />

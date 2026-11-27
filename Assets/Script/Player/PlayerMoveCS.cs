@@ -241,8 +241,10 @@ public class PlayerMoveCS : MonoBehaviour
     void SetupRigidbody()
     {
         if (rb == null) return;
-        rb.gravityScale = 0f;      // 俯视角无重力
-        rb.freezeRotation = true;  // 防止碰撞时角色旋转
+        rb.gravityScale = 0f;       // 俯视角无重力
+        rb.freezeRotation = true;   // 防止碰撞时角色旋转
+        // 平滑 50Hz 物理步进：消除角色"一格一格跳"的顿挫感（不用动预制体）
+        rb.interpolation = RigidbodyInterpolation2D.Interpolate;
     }
 
     /// <summary>
