@@ -100,7 +100,9 @@ public class UILinkTocol : MonoBehaviour
         }
 
         // 生成节点、层级排序、对象池复用全部由 UIcol 处理
-        binding.Spawned.Add(col.Spawn(prefab));
+        // 被排序规则拒绝时 Spawn 返回 null，不记进列表（否则之后读 activeInHierarchy 会空引用）
+        GameObject newUI = col.Spawn(prefab);
+        if (newUI != null) binding.Spawned.Add(newUI);
     }
 
     /// <summary>

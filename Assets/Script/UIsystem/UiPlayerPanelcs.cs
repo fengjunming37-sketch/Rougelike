@@ -167,6 +167,8 @@ public class UiPlayerPanelcs : UIPanelBase
             NodePanelcs item = col != null
                 ? col.Spawn(nodePanelPrefab, content)
                 : Instantiate(nodePanelPrefab, content);
+            if (item == null) continue;   // 被 UIcol 打开规则拒绝时跳过
+
             item.Setup(this, node);
             items.Add(item);
         }
@@ -295,6 +297,8 @@ public class UiPlayerPanelcs : UIPanelBase
         GameObject go = col != null
             ? col.Spawn(spriteIconTemplate, spriteViewContent)
             : Instantiate(spriteIconTemplate, spriteViewContent);
+        if (go == null) return;   // 被 UIcol 打开规则拒绝时跳过
+
         go.SetActive(true);
         go.name = partId > 0 ? $"Icon_{partId}_{sprite.name}" : "Icon_" + sprite.name;
 

@@ -81,6 +81,8 @@ public class UILayerSetting
 ///   UIcol.Instance.ApplyLayerSorting(canvas, UILayer.Popup); // 层级排序
 ///   UIcol.Instance.WarmUp(prefab, parent, 10);  // 预热
 /// 池配置里勾选 useCustomSortingOrder 后，生成时直接套用 sortingOrder 具体数字
+/// 打开规则：生成面板级 UI 时会记录为「当前打开的 UI」；已打开 UI 时，
+/// 再生成排序序号更小的面板会被拒绝（Spawn 返回 null），列表条目不受影响
 /// </summary>
 public class UIcol : MonoBehaviour
 {
@@ -118,6 +120,20 @@ public class UIcol : MonoBehaviour
     readonly HashSet<GameObject> pooledInstances = new HashSet<GameObject>();
 
     Transform poolRoot;
+
+    [Header("当前 UI 打开规则")]
+    [Tooltip("已打开 UI 时，sortingOrder 更小的 UI 不允许打开（列表条目等子物体不受影响）")]
+    public bool blockLowerSortingOrder = true;
+
+    /// <summary>当前打开的 UI（面板级 UI 生成时自动记录）</summary>
+    public GameObject CurrentUI { get; private set; }
+
+    /// <summary>当前 UI 的排序序号（开关规则比较用的值，越大越靠前）</summary>
+    public int CurrentUIOrder { get; private set; }
+
+    // 已打开的面板级 UI，按生成顺序记录；当前 UI 关闭后自动回退到上一个还开着的
+    readonly List<GameObject> openUIs = new List<GameObject>();
+    readonly Dictionary<GameObject, int> openUIOrders = new Dictionary<GameObject, int>();
 
     void Awake()
     {
@@ -171,6 +187,138 @@ public class UIcol : MonoBehaviour
             }
         }
         return null;
+    }
+
+    /// <summary>
+    /// 计算 UI 的排序序号：池配置的固定 sortingOrder 优先，其次 UIPanelBase 层级，最后读取 Canvas
+    /// </summary>
+    public int GetUISortingOrder(GameObject prefab)
+    {
+        if (prefab == null) return 0;
+
+        UIPoolSetting setting = GetPoolSetting(prefab);
+        if (setting != null && setting.useCustomSortingOrder)
+        {
+            return setting.sortingOrder;
+        }
+
+        UIPanelBase panel = prefab.GetComponent<UIPanelBase>();
+        if (panel != null)
+        {
+            return GetBaseSortingOrder(panel.Layer);
+        }
+
+        Canvas canvas = prefab.GetComponent<Canvas>();
+        return canvas != null ? canvas.sortingOrder : 0;
+    }
+
+    /// <summary>
+    /// 该预制体是否算「面板级 UI」：参与开关规则、并且生成时记录为当前打开的 UI。
+    /// 继承 UIPanelBase 的面板、根节点自带 Canvas 的 UI、池配置里指定了 sortingOrder 具体数字的 UI 都算；
+    /// NodePanel / SpriteIcon / skinob 这类列表条目没有 Canvas，不参与规则，随便生成。
+    /// </summary>
+    public bool IsPanelUI(GameObject prefab)
+    {
+        if (prefab == null) return false;
+        if (prefab.GetComponent<UIPanelBase>() != null) return true;
+        if (prefab.GetComponent<Canvas>() != null) return true;
+
+        UIPoolSetting setting = GetPoolSetting(prefab);
+        return setting != null && setting.useCustomSortingOrder;
+    }
+
+    /// <summary>
+    /// 检查新 UI 是否允许打开。已打开 UI 时，排序序号更小的 UI 会被拒绝（equal 视为允许）。
+    /// 列表条目（非面板级 UI）不受限制。
+    /// </summary>
+    public bool CanOpenUI(GameObject prefab)
+    {
+        if (prefab == null) return false;
+
+        RefreshCurrentUI();
+        if (!blockLowerSortingOrder || CurrentUI == null) return true;
+        if (!IsPanelUI(prefab)) return true;
+
+        return GetUISortingOrder(prefab) >= CurrentUIOrder;
+    }
+
+    /// <summary>
+    /// 把某个 UI 记录为「当前打开的 UI」。
+    /// Spawn 生成面板级 UI 时会自动调用；场景里常驻的面板（不是池生成的）可以在打开时手动调用。
+    /// </summary>
+    public void MarkCurrentUI(GameObject instance)
+    {
+        if (instance == null) return;
+
+        int order = GetUISortingOrderOfInstance(instance);
+
+        // 重新生成 / 重新打开时，挪到最后 = 变成当前 UI
+        openUIs.Remove(instance);
+        openUIs.Add(instance);
+        openUIOrders[instance] = order;
+
+        RefreshCurrentUI();
+    }
+
+    /// <summary>取消记录某个 UI（关闭 / 回收时调用；Recycle 会自动调用）</summary>
+    public void UnmarkCurrentUI(GameObject instance)
+    {
+        if (instance == null) return;
+
+        openUIs.Remove(instance);
+        if (!object.ReferenceEquals(instance, null)) openUIOrders.Remove(instance);
+
+        RefreshCurrentUI();
+    }
+
+    /// <summary>清空当前 UI 记录</summary>
+    public void ClearCurrentUI()
+    {
+        openUIs.Clear();
+        openUIOrders.Clear();
+        CurrentUI = null;
+        CurrentUIOrder = 0;
+    }
+
+    // 丢掉已关闭 / 已销毁的记录，当前 UI 回退到最近还开着的那个
+    void RefreshCurrentUI()
+    {
+        for (int i = openUIs.Count - 1; i >= 0; i--)
+        {
+            GameObject ui = openUIs[i];
+            if (ui != null && ui.activeInHierarchy) continue;
+
+            if (!object.ReferenceEquals(ui, null)) openUIOrders.Remove(ui);
+            openUIs.RemoveAt(i);
+        }
+
+        if (openUIs.Count == 0)
+        {
+            CurrentUI = null;
+            CurrentUIOrder = 0;
+            return;
+        }
+
+        GameObject last = openUIs[openUIs.Count - 1];
+        CurrentUI = last;
+        CurrentUIOrder = openUIOrders.TryGetValue(last, out int order) ? order : 0;
+    }
+
+    // 实例的排序序号：优先按来源 prefab 算（和 CanOpenUI 用同一把尺子），没有来源就直接读组件
+    int GetUISortingOrderOfInstance(GameObject instance)
+    {
+        if (instance == null) return 0;
+
+        if (instanceToSource.TryGetValue(instance, out GameObject prefab) && prefab != null)
+        {
+            return GetUISortingOrder(prefab);
+        }
+
+        UIPanelBase panel = instance.GetComponent<UIPanelBase>();
+        if (panel != null) return GetBaseSortingOrder(panel.Layer);
+
+        Canvas canvas = instance.GetComponent<Canvas>();
+        return canvas != null ? canvas.sortingOrder : 0;
     }
 
     // 生成后套用池配置里的 sortingOrder 具体数字（勾选 useCustomSortingOrder 才生效）
@@ -265,6 +413,14 @@ public class UIcol : MonoBehaviour
     /// </summary>
     public GameObject Spawn(GameObject prefab, Transform parent = null)
     {
+        if (prefab == null) return null;
+
+        if (!CanOpenUI(prefab))
+        {
+            Debug.LogWarning($"[UIcol] 已打开 {CurrentUI.name}（sortingOrder={CurrentUIOrder}），拒绝打开 sortingOrder={GetUISortingOrder(prefab)} 的 {prefab.name}", this);
+            return null;
+        }
+
         if (parent == null) parent = GetSpawnNode(prefab);
 
         GameObject go = TakeFromPool(prefab);
@@ -286,6 +442,10 @@ public class UIcol : MonoBehaviour
 
         // 池配置里填了 sortingOrder 具体数字的话，最后套用（覆盖层级自动分配）
         ApplySpawnSorting(go, prefab);
+
+        // 功能①：面板级 UI 生成后记录为「现在打开的 UI」
+        if (IsPanelUI(prefab)) MarkCurrentUI(go);
+
         return go;
     }
 
@@ -294,7 +454,8 @@ public class UIcol : MonoBehaviour
     /// </summary>
     public T Spawn<T>(T prefab, Transform parent = null) where T : Component
     {
-        return Spawn(prefab.gameObject, parent).GetComponent<T>();
+        GameObject go = Spawn(prefab.gameObject, parent);
+        return go != null ? go.GetComponent<T>() : null;
     }
 
     /// <summary>
@@ -303,6 +464,9 @@ public class UIcol : MonoBehaviour
     public void Recycle(GameObject instance)
     {
         if (instance == null) return;
+
+        // 关掉的正是当前 UI 时，记录跟着清掉（当前 UI 自动回退到上一个还开着的）
+        UnmarkCurrentUI(instance);
 
         if (!instanceToSource.TryGetValue(instance, out GameObject prefab) || prefab == null)
         {
@@ -409,6 +573,7 @@ public class UIcol : MonoBehaviour
             GameObject go = queue.Dequeue();
             if (go == null) continue;
 
+            UnmarkCurrentUI(go);
             pooledInstances.Remove(go);
             instanceToSource.Remove(go);
             Destroy(go);
