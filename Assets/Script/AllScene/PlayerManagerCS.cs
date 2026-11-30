@@ -317,6 +317,10 @@ public class PlayerManagerCS : MonoBehaviour
         else next = PlayerStateType.Normal;
 
         SetState(next);
+
+        // 减益表现同步到动画（SPUMController 的 5_Debuff；死亡时已由 SetDeathState 清掉）
+        if (playerMove != null && !IsDead) playerMove.SetDebuff(HasDebuff());
+
         ApplyMoveLock();
     }
 

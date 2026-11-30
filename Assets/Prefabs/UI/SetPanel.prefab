@@ -1805,6 +1805,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 769923034420858522}
+  - component: {fileID: 6560985505557438566}
   m_Layer: 5
   m_Name: ControllerPage
   m_TagString: Untagged
@@ -1833,6 +1834,18 @@ RectTransform:
   m_AnchoredPosition: {x: -450, y: 41.3474}
   m_SizeDelta: {x: 900, y: 583.985}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &6560985505557438566
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1833178884959230395}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6d169602d125c4c4283696f00e21fcd2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &1956911050624910522
 GameObject:
   m_ObjectHideFlags: 0
@@ -7485,6 +7498,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7440090103428313700}
+  - component: {fileID: 7128778644767948876}
   m_Layer: 5
   m_Name: SoundPage
   m_TagString: Untagged
@@ -7514,6 +7528,18 @@ RectTransform:
   m_AnchoredPosition: {x: -450, y: 41.3474}
   m_SizeDelta: {x: 900, y: 583.985}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &7128778644767948876
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8527944170439822565}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7741b89d6fb9a134ea5957b942483ab0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &8573353797707430842
 GameObject:
   m_ObjectHideFlags: 0
@@ -8228,6 +8254,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3851162571742259050}
+  - component: {fileID: 3312785851284626088}
   m_Layer: 5
   m_Name: SystemPage
   m_TagString: Untagged
@@ -8257,6 +8284,18 @@ RectTransform:
   m_AnchoredPosition: {x: -450, y: 41.3474}
   m_SizeDelta: {x: 900, y: 583.985}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &3312785851284626088
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9197160567067280317}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1f2b3afcb75947e41a7a905794fa05ae, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1001 &2643583278191261862
 PrefabInstance:
   m_ObjectHideFlags: 0

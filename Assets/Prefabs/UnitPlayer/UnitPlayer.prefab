@@ -868,13 +868,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4b8a0afdbf4b1ae4abc9ebccb80d5fcf, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  logAnimationBinding: 1
+  directionOffset: 0
   Animator: {fileID: 0}
-  rb: {fileID: 0}
-  spriteRenderer: {fileID: 0}
   moveSpeed: 9
   acceleration: 70
   deceleration: 100
-  canMove: 1
   enableSprint: 1
   sprintKey: 304
   sprintMultiplier: 1.6
@@ -883,24 +882,7 @@ MonoBehaviour:
   dashDistance: 2.2
   dashDuration: 0.16
   dashCooldown: 0.6
-  dashIgnoreInput: 1
-  useFlipX: 0
   spriteFacesRight: 0
-  facingRight: 1
-  logAnimationBinding: 1
-  speedParam: 
-  xSpeedParam: 
-  ySpeedParam: 
-  isMovingParam: 1_Move
-  directionParam: 
-  dashParam: 
-  directionOffset: 0
-  attackParam: ATTACK
-  damagedParam: 
-  deathParam: 
-  deathStateParam: 
-  debuffParam: 
-  otherParam: 
 --- !u!1 &2765510720736273890
 GameObject:
   m_ObjectHideFlags: 0
