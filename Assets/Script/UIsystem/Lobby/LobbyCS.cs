@@ -150,7 +150,7 @@ public class LobbyCS : MonoBehaviour
         UIButtonFocus focus = btn.GetComponent<UIButtonFocus>();
         if (focus == null) focus = btn.gameObject.AddComponent<UIButtonFocus>();
         focus.buttonScale = hoverButtonScale;
-        focus.inDuration = focusAnimTime;
+        focus.enterDuration = focusAnimTime;
 
         return btn;
     }
