@@ -65,6 +65,7 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Assets\插件\Xlua\XLua\Src\Editor\Hotfix.cs" />
+    <Compile Include="Assets\Script\Editor\GoogleSheetImporterWindow.cs" />
     <Compile Include="Assets\Script\Editor\UnitPlayerEditor.cs" />
     <Compile Include="Assets\插件\Xlua\XLua\Editor\ExampleConfig.cs" />
     <Compile Include="Assets\插件\Xlua\XLua\Examples\08_Hotfix\Editor\HotfixTestCfg.cs" />
