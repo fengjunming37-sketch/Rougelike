@@ -47,8 +47,8 @@ MonoBehaviour:
   uiCol: {fileID: 0}
   keyBindings:
   - key: 113
-    poolIndex: 0
+    poolIndex: -1
     toggle: 1
   - key: 27
-    poolIndex: 1
+    poolIndex: -1
     toggle: 1
