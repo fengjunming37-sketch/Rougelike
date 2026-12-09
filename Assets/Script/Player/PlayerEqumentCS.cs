@@ -3,8 +3,10 @@ using System.Collections.Generic;
 using UnityEngine;
 public enum EqumentType
 {
-    armor
+    Helmet,
+    Armor
 }
+[System.Serializable]
 public class EquipmentNode
 {
     public EqumentType eType;
@@ -12,7 +14,9 @@ public class EquipmentNode
 }
 public class PlayerEqumentCS : MonoBehaviour
 {
-    public EquipmentNode HeadNode; 
+    public EquipmentNode HelmetNode;
+
+    public EquipmentNode AromrNode;
 
     // Start is called before the first frame update
     void Start()
