@@ -144,6 +144,7 @@ public partial class PlayerMoveCS : MonoBehaviour
     {
         if (rb == null) rb = GetComponent<Rigidbody2D>();
         if (Animator == null) Animator = GetComponentInChildren<Animator>();
+        if (attackAnim == null) attackAnim = GetComponent<PlayerAttackAnim>();
     }
 
     void SetupRigidbody()

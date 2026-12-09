@@ -49,7 +49,7 @@ public class GoogleSheetImporterWindow : EditorWindow
     Vector2 scroll;
     readonly Dictionary<string, string> pasteUrls = new Dictionary<string, string>();
 
-    [MenuItem("工具/策划配置表/Google 导表")]
+    [MenuItem("Tools/策划配置表/Google 导表")]
     public static void Open()
     {
         GetWindow<GoogleSheetImporterWindow>("Google 导表");

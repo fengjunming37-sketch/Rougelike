@@ -8,6 +8,7 @@ using UnityEngine;
 ///   · 每帧写入：只在数值变化时 SetXXX，避免无谓开销
 ///   · 状态 / 动作接口：TriggerAttack / TriggerDamaged / TriggerDeath /
 ///     SetDeathState / SetDebuff / TriggerOther
+///   · 攻击片段按武器类型切换：挂了 PlayerAttackAnim 时由它选招（PlayerAttackAnim.cs）
 ///   · 想接新的 AnimatorController：改下面的别名数组即可（大小写不敏感，按优先级排列），
 ///     不需要在检查器里逐个填参数名
 /// </summary>
@@ -36,6 +37,8 @@ public partial class PlayerMoveCS
     private AnimBinding bAttack, bDamaged, bDeath, bDeathState, bDebuff, bOther;
 
     private bool animBound;          // 是否完成过一次绑定
+
+    private PlayerAttackAnim attackAnim;   // 可选：按武器类型换攻击片段
 
     // 上一次写入 Animator 的值：只有变化时才写
     private float lastSpeed = -1f;
@@ -221,10 +224,11 @@ public partial class PlayerMoveCS
 
     // ---------------- 状态 / 动作接口（驱动 SPUMController）----------------
 
-    /// <summary>攻击：触发 2_Attack。死亡时无效。</summary>
+    /// <summary>攻击：触发 2_Attack。死亡时无效。挂了 PlayerAttackAnim 时先按武器类型换片段。</summary>
     public bool TriggerAttack()
     {
         if (isDead || !bAttack.exists) return false;
+        if (attackAnim != null) attackAnim.PrepareAttackClip();
         Animator.SetTrigger(bAttack.hash);
         return true;
     }
@@ -236,6 +240,7 @@ public partial class PlayerMoveCS
 
         isDashing = false;
         dashTimer = 0f;
+        if (attackAnim != null) attackAnim.CancelAttack();
 
         Animator.SetTrigger(bDamaged.hash);
         return true;
@@ -259,6 +264,7 @@ public partial class PlayerMoveCS
     {
         if (isDead == dead) return;
         isDead = dead;
+        if (dead && attackAnim != null) attackAnim.CancelAttack();
 
         if (bDeathState.exists) Animator.SetBool(bDeathState.hash, dead);
         if (dead && bDebuff.exists) Animator.SetBool(bDebuff.hash, false);   // 死亡时不保留减益表现

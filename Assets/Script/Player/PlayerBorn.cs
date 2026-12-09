@@ -114,6 +114,9 @@ public class PlayerBorn : MonoBehaviour
         // 同步一次节点数据（名字 / 当前 Sprite / 颜色，含 bodyNodes）
         player.SyncNodes();
 
+        // 装备读写（存档里穿戴的装备 → 角色）：预制体上没挂就补一个
+        if (player.GetComponent<PlayerEquipment>() == null) player.gameObject.AddComponent<PlayerEquipment>();
+
         if (applyNativeSkin)
         {
             ApplyDefaultSkin();
@@ -208,13 +211,16 @@ public class PlayerBorn : MonoBehaviour
     static PlayerSaveData GetSaveData()
     {
         PlayerDataCS data = PlayerDataCS.playerDataNow;
-        return data != null ? data.playerSaveDataNow : null;
+        if (data == null || data.playerSaveDataNow == null) return null;
+
+        PlayerSaveStore.Normalize(data.playerSaveDataNow);
+        return data.playerSaveDataNow;
     }
 
     static string GetSavedSkinId()
     {
         PlayerSaveData data = GetSaveData();
-        return data != null ? data.skinId : null;
+        return data != null ? data.character.skinId : null;
     }
 
     static void SaveSkinToProfile(string skinId)
@@ -223,9 +229,9 @@ public class PlayerBorn : MonoBehaviour
 
         PlayerSaveData data = GetSaveData();
         if (data == null) return;
-        if (data.skinId == skinId) return;
+        if (data.character.skinId == skinId) return;
 
-        data.skinId = skinId;
+        data.character.skinId = skinId;
         PlayerDataCS.playerDataNow.SavePlayDataNow();
     }
 

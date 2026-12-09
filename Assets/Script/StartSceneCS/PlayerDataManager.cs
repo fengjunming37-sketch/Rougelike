@@ -1,6 +1,5 @@
 using System.Collections;
 using System.Collections.Generic;
-using System.IO;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
@@ -12,21 +11,8 @@ public class PlayerDataManager : MonoBehaviour
     public Transform lSITtransform;
     public TMP_InputField DataNAme;
     public string PlayerNameNow;
-    private const string SaveFileName = "player_save.json";
-    private const string SaveFilePrefix = "player_save_";
-    private const string SaveFileExtension = ".json";
 
     public PlayerSaveData PlayerData { get; private set; }
-
-    private string SavePath
-    {
-        get { return Path.Combine(Application.persistentDataPath, SaveFileName); }
-    }
-
-    private string SaveSearchPattern
-    {
-        get { return SaveFilePrefix + "*" + SaveFileExtension; }
-    }
 
     private void Awake()
     {
@@ -106,126 +92,39 @@ public class PlayerDataManager : MonoBehaviour
 
     public PlayerSaveData CreatePlayerSave(int gold = 0, List<CardCountData> cards = null)
     {
-        string saveFileName = SaveFilePrefix + System.DateTime.Now.ToString("yyyyMMddHHmmssfff") + SaveFileExtension;
-
         PlayerData = new PlayerSaveData
-        { PlayerName = PlayerNameNow,
+        {
+            PlayerName = PlayerNameNow,
             gold = gold,
             lastLoginTime = System.DateTime.Now.ToString("o"),
-            saveFileName = saveFileName,
+            saveFileName = PlayerSaveStore.NewFileName(),
             cards = cards ?? new List<CardCountData>()
         };
 
         SavePlayerData(PlayerData);
-        Debug.Log("work");
         return PlayerData;
     }
 
+    /// <summary>读最近的一个存档；一个都没有就新建</summary>
     public PlayerSaveData LoadPlayerSave()
     {
-        string savePath = GetLatestSavePath();
-        if (string.IsNullOrEmpty(savePath))
-        {
-            return CreatePlayerSave();
-        }
-
-        string json = File.ReadAllText(savePath);
-        PlayerData = JsonUtility.FromJson<PlayerSaveData>(json);
-
-        if (PlayerData == null)
-        {
-            PlayerData = CreatePlayerSave();
-        }
-        else if (string.IsNullOrEmpty(PlayerData.saveFileName))
-        {
-            PlayerData.saveFileName = Path.GetFileName(savePath);
-        }
-
-        if (PlayerData.cards == null)
-        {
-            PlayerData.cards = new List<CardCountData>();
-        }
-
+        PlayerData = PlayerSaveStore.LoadLatest() ?? CreatePlayerSave();
         return PlayerData;
     }
 
     public List<PlayerSaveData> LoadAllPlayerSaves()
     {
-        List<PlayerSaveData> saves = new List<PlayerSaveData>();
-        List<string> savePaths = GetAllSavePaths();
-
-        for (int i = 0; i < savePaths.Count; i++)
-        {
-            string json = File.ReadAllText(savePaths[i]);
-            PlayerSaveData saveData = JsonUtility.FromJson<PlayerSaveData>(json);
-
-            if (saveData == null)
-            {
-                continue;
-            }
-
-            if (string.IsNullOrEmpty(saveData.saveFileName))
-            {
-                saveData.saveFileName = Path.GetFileName(savePaths[i]);
-            }
-
-            if (saveData.cards == null)
-            {
-                saveData.cards = new List<CardCountData>();
-            }
-
-            saves.Add(saveData);
-        }
-
-        saves.Sort((left, right) => string.Compare(right.lastLoginTime, left.lastLoginTime, System.StringComparison.Ordinal));
-        return saves;
+        return PlayerSaveStore.LoadAll();
     }
 
     public void SavePlayerData(PlayerSaveData data)
     {
-        if (data == null)
-        {
-            return;
-        }
-
-        if (string.IsNullOrEmpty(data.saveFileName))
-        {
-            data.saveFileName = SaveFileName;
-        }
-
-        string json = JsonUtility.ToJson(data, true);
-        File.WriteAllText(GetSavePath(data.saveFileName), json);
+        PlayerSaveStore.Save(data);
     }
 
     public bool DeletePlayerSave(PlayerSaveData data)
     {
-        if (data == null || string.IsNullOrEmpty(data.saveFileName))
-        {
-            return false;
-        }
-
-        string saveFileName = Path.GetFileName(data.saveFileName);
-        string savePath = GetSavePath(saveFileName);
-
-        if (!File.Exists(savePath))
-        {
-            return false;
-        }
-
-        try
-        {
-            File.Delete(savePath);
-        }
-        catch (IOException exception)
-        {
-            Debug.LogWarning("Delete save file failed: " + exception.Message);
-            return false;
-        }
-        catch (System.UnauthorizedAccessException exception)
-        {
-            Debug.LogWarning("Delete save file failed: " + exception.Message);
-            return false;
-        }
+        if (!PlayerSaveStore.Delete(data)) return false;
 
         if (PlayerData != null && PlayerData.saveFileName == data.saveFileName)
         {
@@ -234,60 +133,4 @@ public class PlayerDataManager : MonoBehaviour
 
         return true;
     }
-
-    private string GetSavePath(string saveFileName)
-    {
-        return Path.Combine(Application.persistentDataPath, saveFileName);
-    }
-
-    private string GetLatestSavePath()
-    {
-        List<string> savePaths = GetAllSavePaths();
-        if (savePaths.Count == 0)
-        {
-            return null;
-        }
-
-        savePaths.Sort((left, right) => File.GetLastWriteTimeUtc(right).CompareTo(File.GetLastWriteTimeUtc(left)));
-        return savePaths[0];
-    }
-
-    private List<string> GetAllSavePaths()
-    {
-        List<string> savePaths = new List<string>();
-
-        if (File.Exists(SavePath))
-        {
-            savePaths.Add(SavePath);
-        }
-
-        string[] slotSavePaths = Directory.GetFiles(Application.persistentDataPath, SaveSearchPattern);
-        for (int i = 0; i < slotSavePaths.Length; i++)
-        {
-            if (!savePaths.Contains(slotSavePaths[i]))
-            {
-                savePaths.Add(slotSavePaths[i]);
-            }
-        }
-
-        return savePaths;
-    }
-}
-
-[System.Serializable]
-public class PlayerSaveData
-{
-    public string PlayerName;
-    public int gold;
-    public string lastLoginTime;
-    public string saveFileName;
-    public List<CardCountData> cards = new List<CardCountData>();
-    public string skinId;
-}
-
-[System.Serializable]
-public class CardCountData
-{
-    public int id;
-    public int count;
 }

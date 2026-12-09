@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 7440725501679239116}
   - component: {fileID: 5251166276685841939}
   - component: {fileID: 6002805376910005141}
-  m_Layer: 0
+  m_Layer: 5
   m_Name: Fill
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -86,7 +86,7 @@ GameObject:
   - component: {fileID: 1885076135572074991}
   - component: {fileID: 7914731547580575909}
   - component: {fileID: 4751921086028279637}
-  m_Layer: 0
+  m_Layer: 5
   m_Name: Border
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -160,7 +160,7 @@ GameObject:
   m_Component:
   - component: {fileID: 7362653005264060002}
   - component: {fileID: 8071785121305032373}
-  m_Layer: 0
+  m_Layer: 5
   m_Name: Hp
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -325,7 +325,7 @@ GameObject:
   - component: {fileID: 7330619428101444002}
   - component: {fileID: 5602283814471878840}
   - component: {fileID: 5601050770841975636}
-  m_Layer: 0
+  m_Layer: 5
   m_Name: FillArea
   m_TagString: Untagged
   m_Icon: {fileID: 0}

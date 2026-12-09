@@ -1,0 +1,228 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c50302ea63eb32241b0d6f76c630e2ae, type: 3}
+  m_Name: PlayerAttackAnimSet
+  m_EditorClassIdentifier: 
+  attackSlotClip: {fileID: 7400000, guid: 1118fb874716a754796e33729c0f27b9, type: 2}
+  attackSlotClipName: Atk_Unarmed_3
+  pickMode: 0
+  comboResetTime: 0.6
+  entries:
+  - type: 1
+    moves:
+    - displayName: "\u6A2A\u65A9"
+      clip: {fileID: 7400000, guid: 166085c3ba8bf2840b6f1e67a5352241, type: 2}
+      clipLeftHand: {fileID: 7400000, guid: e37dc1e8090eabb4f90c4a73e0a53e5b, type: 2}
+      hitTimes:
+      - 0.42
+      comboOpen: 0.6
+    - displayName: "\u4E0A\u64A9"
+      clip: {fileID: 7400000, guid: 9644ce62526c529448e42aad1e676229, type: 2}
+      clipLeftHand: {fileID: 7400000, guid: 89c3a5f72a880324e80c5d79b5df948b, type: 2}
+      hitTimes:
+      - 0.48
+      comboOpen: 0.64
+    - displayName: "\u91CD\u5288"
+      clip: {fileID: 7400000, guid: 442ef4aee08b2da408084bf2741372eb, type: 2}
+      clipLeftHand: {fileID: 7400000, guid: 1548ae2f79d251b4082c6ccc5f0e08fd, type: 2}
+      hitTimes:
+      - 0.49
+      comboOpen: 0.73
+  - type: 10
+    moves:
+    - displayName: "\u62D4\u5200\u65A9"
+      clip: {fileID: 7400000, guid: b16c3c1a2f1571145a350629df3d6118, type: 2}
+      clipLeftHand: {fileID: 7400000, guid: 9e902032b6574834a9cb50e16ec1a5bf, type: 2}
+      hitTimes:
+      - 0.32
+      comboOpen: 0.64
+    - displayName: "\u8888\u88DF\u65A9"
+      clip: {fileID: 7400000, guid: 16506cf53a7180141ae3450e094d2a9e, type: 2}
+      clipLeftHand: {fileID: 7400000, guid: c4dc553322fa98b439a908f41fc7a6b4, type: 2}
+      hitTimes:
+      - 0.45
+      comboOpen: 0.71
+    - displayName: "\u9006\u8888\u88DF"
+      clip: {fileID: 7400000, guid: 225a9673c0089e04bb12166decf1f4f4, type: 2}
+      clipLeftHand: {fileID: 7400000, guid: c89e9afdd217fa4499e43fa41f1598b3, type: 2}
+      hitTimes:
+      - 0.42
+      comboOpen: 0.7
+    - displayName: "\u5C45\u5408\xB7\u4E00\u95EA"
+      clip: {fileID: 7400000, guid: 33174a418fc722c44b521d2157182cf6, type: 2}
+      clipLeftHand: {fileID: 7400000, guid: 30e64eeb5ba9cfa43aa444117ab6ae64, type: 2}
+      hitTimes:
+      - 0.41
+      comboOpen: 0.78
+  - type: 7
+    moves:
+    - displayName: "\u5FEB\u523A"
+      clip: {fileID: 7400000, guid: 4602b3f9fea9e7f41a912fce8e6be3e9, type: 2}
+      clipLeftHand: {fileID: 7400000, guid: 110a33d8ec7e3a44e8fc689eed014bc6, type: 2}
+      hitTimes:
+      - 0.42
+      comboOpen: 0.58
+    - displayName: "\u53CD\u624B\u523A"
+      clip: {fileID: 7400000, guid: 14c9b7be12480a841b01f46d7450154c, type: 2}
+      clipLeftHand: {fileID: 7400000, guid: f14e1f93ec8777842bb505f50ce64473, type: 2}
+      hitTimes:
+      - 0.43
+      comboOpen: 0.61
+    - displayName: "\u8DF3\u65A9"
+      clip: {fileID: 7400000, guid: fed8059da5dd4b445a1effde3ee6cf00, type: 2}
+      clipLeftHand: {fileID: 7400000, guid: 93abebdc4939a9c468b2d19ddc71b74c, type: 2}
+      hitTimes:
+      - 0.53
+      comboOpen: 0.76
+  - type: 4
+    moves:
+    - displayName: "\u7A81\u523A"
+      clip: {fileID: 7400000, guid: de725381b67f6e14eb5d737381d5df7e, type: 2}
+      clipLeftHand: {fileID: 7400000, guid: 1d67e8ee4714f6f449773b02a22d7b1d, type: 2}
+      hitTimes:
+      - 0.48
+      comboOpen: 0.68
+    - displayName: "\u8FDE\u523A"
+      clip: {fileID: 7400000, guid: 742f093f4f2d6be449c2b0137d0079ac, type: 2}
+      clipLeftHand: {fileID: 7400000, guid: 8bba8f19c7ebdaa41bedad6c87a9bcd2, type: 2}
+      hitTimes:
+      - 0.27
+      - 0.55
+      comboOpen: 0.73
+    - displayName: "\u6A2A\u626B"
+      clip: {fileID: 7400000, guid: 4803672641fc8d541bb38fc81bdc4203, type: 2}
+      clipLeftHand: {fileID: 7400000, guid: eb9cc081d1379c94e9b568a679e6e392, type: 2}
+      hitTimes:
+      - 0.5
+      comboOpen: 0.7
+  - type: 2
+    moves:
+    - displayName: "\u6A2A\u62A1"
+      clip: {fileID: 7400000, guid: fdf23d5338fd28342b6e27a936057147, type: 2}
+      clipLeftHand: {fileID: 7400000, guid: 71d79786ee7a830489e6aebeac51c6ea, type: 2}
+      hitTimes:
+      - 0.5
+      comboOpen: 0.7
+    - displayName: "\u84C4\u529B\u4E0B\u7838"
+      clip: {fileID: 7400000, guid: b056d44e6fbf3d64082b65b5fc7926ef, type: 2}
+      clipLeftHand: {fileID: 7400000, guid: 9f9c2087e331ab64fa75d1300eb968b1, type: 2}
+      hitTimes:
+      - 0.51
+      comboOpen: 0.74
+    - displayName: "\u8DF3\u5288"
+      clip: {fileID: 7400000, guid: 8556326c5ce0de94783207e1ced37e84, type: 2}
+      clipLeftHand: {fileID: 7400000, guid: 39182298a8b40c54ca63b3ff816f8f52, type: 2}
+      hitTimes:
+      - 0.51
+      comboOpen: 0.73
+  - type: 6
+    moves:
+    - displayName: "\u84C4\u529B\u4E0B\u7838"
+      clip: {fileID: 7400000, guid: b056d44e6fbf3d64082b65b5fc7926ef, type: 2}
+      clipLeftHand: {fileID: 7400000, guid: 9f9c2087e331ab64fa75d1300eb968b1, type: 2}
+      hitTimes:
+      - 0.51
+      comboOpen: 0.74
+    - displayName: "\u8DF3\u5288"
+      clip: {fileID: 7400000, guid: 8556326c5ce0de94783207e1ced37e84, type: 2}
+      clipLeftHand: {fileID: 7400000, guid: 39182298a8b40c54ca63b3ff816f8f52, type: 2}
+      hitTimes:
+      - 0.51
+      comboOpen: 0.73
+  - type: 8
+    moves:
+    - displayName: "\u6A2A\u62A1"
+      clip: {fileID: 7400000, guid: fdf23d5338fd28342b6e27a936057147, type: 2}
+      clipLeftHand: {fileID: 7400000, guid: 71d79786ee7a830489e6aebeac51c6ea, type: 2}
+      hitTimes:
+      - 0.5
+      comboOpen: 0.7
+    - displayName: "\u84C4\u529B\u4E0B\u7838"
+      clip: {fileID: 7400000, guid: b056d44e6fbf3d64082b65b5fc7926ef, type: 2}
+      clipLeftHand: {fileID: 7400000, guid: 9f9c2087e331ab64fa75d1300eb968b1, type: 2}
+      hitTimes:
+      - 0.51
+      comboOpen: 0.74
+  - type: 3
+    moves:
+    - displayName: "\u62C9\u5F13\u5C04\u51FB"
+      clip: {fileID: 7400000, guid: 23601e5f48a6feb4aae3259c784842c0, type: 2}
+      clipLeftHand: {fileID: 7400000, guid: b50b19038f069994a8d4cd61b991ae04, type: 2}
+      hitTimes:
+      - 0.65
+      comboOpen: 0.76
+    - displayName: "\u901F\u5C04"
+      clip: {fileID: 7400000, guid: d34d2096acb9f5544ba48c3cd023543e, type: 2}
+      clipLeftHand: {fileID: 7400000, guid: 7f3d2eee38b82c04aaf1627ae018b726, type: 2}
+      hitTimes:
+      - 0.56
+      comboOpen: 0.72
+    - displayName: 0_Attack_Bow
+      clip: {fileID: 7400000, guid: ccc66609eaae7425f967209ab0b3935f, type: 2}
+      clipLeftHand: {fileID: 0}
+      hitTimes:
+      - 0.6
+      comboOpen: 0.75
+  - type: 5
+    moves:
+    - displayName: "\u6325\u6756"
+      clip: {fileID: 7400000, guid: 8877db4ed1567484ba8dbd2e271b592d, type: 2}
+      clipLeftHand: {fileID: 7400000, guid: c60836f2da01eb846928a8d2b798a7ec, type: 2}
+      hitTimes:
+      - 0.48
+      comboOpen: 0.68
+    - displayName: "\u4E3E\u6756\u65BD\u6CD5"
+      clip: {fileID: 7400000, guid: 31b98904ac46c544ba0a7ca78bc53425, type: 2}
+      clipLeftHand: {fileID: 7400000, guid: 5827366642439e84bab522fadc8835ca, type: 2}
+      hitTimes:
+      - 0.69
+      comboOpen: 0.8
+    - displayName: 0_Attack_Magic
+      clip: {fileID: 7400000, guid: 6fb0d327821de4ca19ea0fcf940b27ee, type: 2}
+      clipLeftHand: {fileID: 0}
+      hitTimes:
+      - 0.6
+      comboOpen: 0.75
+  - type: 9
+    moves:
+    - displayName: "\u6A2A\u62A1"
+      clip: {fileID: 7400000, guid: fdf23d5338fd28342b6e27a936057147, type: 2}
+      clipLeftHand: {fileID: 7400000, guid: 71d79786ee7a830489e6aebeac51c6ea, type: 2}
+      hitTimes:
+      - 0.5
+      comboOpen: 0.7
+    - displayName: "\u6A2A\u65A9"
+      clip: {fileID: 7400000, guid: 166085c3ba8bf2840b6f1e67a5352241, type: 2}
+      clipLeftHand: {fileID: 7400000, guid: e37dc1e8090eabb4f90c4a73e0a53e5b, type: 2}
+      hitTimes:
+      - 0.42
+      comboOpen: 0.6
+  - type: 0
+    moves:
+    - displayName: "\u76F4\u62F3"
+      clip: {fileID: 7400000, guid: 669ab1c41f0e5a74b9e47cc878534ac7, type: 2}
+      clipLeftHand: {fileID: 7400000, guid: fdebf6bce02f1534699bf29f55770465, type: 2}
+      hitTimes:
+      - 0.38
+      comboOpen: 0.58
+    - displayName: "\u52FE\u62F3"
+      clip: {fileID: 7400000, guid: 929fda062d235c5468f83612840b5aff, type: 2}
+      clipLeftHand: {fileID: 7400000, guid: e2b8d371fe92290428db893c3d57ec03, type: 2}
+      hitTimes:
+      - 0.43
+      comboOpen: 0.61
+    - displayName: "\u98DE\u8E22"
+      clip: {fileID: 7400000, guid: 1118fb874716a754796e33729c0f27b9, type: 2}
+      clipLeftHand: {fileID: 7400000, guid: e2e6adebef6f33e4ba3eb54d56fafcda, type: 2}
+      hitTimes:
+      - 0.44
+      comboOpen: 0.71

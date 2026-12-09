@@ -3358,6 +3358,56 @@ MonoBehaviour:
     path: 'UnitParts/Weapons/Sword/Ver300/New_Weapon_20'
     category: 'Weapons/Sword'
     pack: 'Ver300'
+  - id: 10036
+    name: 'Katana_1'
+    path: 'UnitParts/Weapons/Sword/Katana/Katana_1'
+    category: 'Weapons/Sword'
+    pack: 'Katana'
+  - id: 10037
+    name: 'Katana_2'
+    path: 'UnitParts/Weapons/Sword/Katana/Katana_2'
+    category: 'Weapons/Sword'
+    pack: 'Katana'
+  - id: 10038
+    name: 'Katana_3'
+    path: 'UnitParts/Weapons/Sword/Katana/Katana_3'
+    category: 'Weapons/Sword'
+    pack: 'Katana'
+  - id: 10039
+    name: 'Katana_4'
+    path: 'UnitParts/Weapons/Sword/Katana/Katana_4'
+    category: 'Weapons/Sword'
+    pack: 'Katana'
+  - id: 10040
+    name: 'Katana_5'
+    path: 'UnitParts/Weapons/Sword/Katana/Katana_5'
+    category: 'Weapons/Sword'
+    pack: 'Katana'
+  - id: 10041
+    name: 'Katana_6'
+    path: 'UnitParts/Weapons/Sword/Katana/Katana_6'
+    category: 'Weapons/Sword'
+    pack: 'Katana'
+  - id: 10042
+    name: 'Katana_7'
+    path: 'UnitParts/Weapons/Sword/Katana/Katana_7'
+    category: 'Weapons/Sword'
+    pack: 'Katana'
+  - id: 10043
+    name: 'Katana_8'
+    path: 'UnitParts/Weapons/Sword/Katana/Katana_8'
+    category: 'Weapons/Sword'
+    pack: 'Katana'
+  - id: 10044
+    name: 'Katana_9'
+    path: 'UnitParts/Weapons/Sword/Katana/Katana_9'
+    category: 'Weapons/Sword'
+    pack: 'Katana'
+  - id: 10045
+    name: 'Katana_10'
+    path: 'UnitParts/Weapons/Sword/Katana/Katana_10'
+    category: 'Weapons/Sword'
+    pack: 'Katana'
   - id: 10500
     name: 'Axe_1'
     path: 'UnitParts/Weapons/Axe/Legacy/Axe_1'

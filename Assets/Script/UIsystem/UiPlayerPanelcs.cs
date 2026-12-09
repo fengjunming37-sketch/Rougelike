@@ -95,6 +95,7 @@ public class UiPlayerPanelcs : UIPanelBase
         CloseColorPicker();
         HideSpriteView();
         RestoreCamera();
+        SaveEquipment();   // 颜色是拖滑条改的，关面板时统一存一次
     }
 
     void Update()
@@ -357,6 +358,16 @@ public class UiPlayerPanelcs : UIPanelBase
 
         // NodePanelcs.SetSprite 内部会同步 UnitNode 数据和场景里的 SpriteRenderer
         pickedItem.SetSprite(sprite);
+        SaveEquipment();
+    }
+
+    // 把角色身上现在的装备写进存档（内容没变不会写盘）
+    void SaveEquipment()
+    {
+        if (unitPlayer == null) return;
+
+        PlayerEquipment equipment = unitPlayer.GetComponent<PlayerEquipment>();
+        if (equipment != null) equipment.Save();
     }
 
     // ---------------- 颜色调节 ----------------

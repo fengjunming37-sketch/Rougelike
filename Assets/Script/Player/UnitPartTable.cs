@@ -29,6 +29,7 @@ public class UnitPartTable : ScriptableObject
 
     private Dictionary<int, Entry> byId;
     private Dictionary<string, Entry> byPath;
+    private Dictionary<string, List<Entry>> byName;
     private Dictionary<int, Sprite> spriteCache;
 
     private static UnitPartTable instance;
@@ -58,6 +59,7 @@ public class UnitPartTable : ScriptableObject
 
         byId = new Dictionary<int, Entry>(entries.Count);
         byPath = new Dictionary<string, Entry>(entries.Count);
+        byName = new Dictionary<string, List<Entry>>(entries.Count);
         spriteCache = new Dictionary<int, Sprite>(entries.Count);
 
         for (int i = 0; i < entries.Count; i++)
@@ -67,6 +69,17 @@ public class UnitPartTable : ScriptableObject
 
             if (!byId.ContainsKey(e.id)) byId.Add(e.id, e);
             if (!string.IsNullOrEmpty(e.path) && !byPath.ContainsKey(e.path)) byPath.Add(e.path, e);
+
+            if (!string.IsNullOrEmpty(e.name))
+            {
+                List<Entry> sameName;
+                if (!byName.TryGetValue(e.name, out sameName))
+                {
+                    sameName = new List<Entry>(1);
+                    byName.Add(e.name, sameName);
+                }
+                sameName.Add(e);
+            }
         }
     }
 
@@ -84,6 +97,25 @@ public class UnitPartTable : ScriptableObject
         if (byPath == null) BuildIndex();
         Entry e;
         return (!string.IsNullOrEmpty(path) && byPath.TryGetValue(path, out e)) ? e : null;
+    }
+
+    /// <summary>
+    /// 由 Sprite 反查条目（存档记录身上穿的是哪个部件时用）。
+    /// 不同包里有同名 Sprite，所以先按名字找候选，再比对是不是同一张图；不在部件表里返回 null。
+    /// </summary>
+    public Entry FindBySprite(Sprite sprite)
+    {
+        if (sprite == null) return null;
+        if (byName == null) BuildIndex();
+
+        List<Entry> candidates;
+        if (!byName.TryGetValue(sprite.name, out candidates)) return null;
+
+        for (int i = 0; i < candidates.Count; i++)
+        {
+            if (GetSprite(candidates[i]) == sprite) return candidates[i];
+        }
+        return null;
     }
 
     /// <summary>按数字 ID 取 Sprite（带缓存）。</summary>
