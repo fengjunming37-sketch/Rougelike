@@ -4,16 +4,19 @@ using UnityEngine;
 public enum EqumentType
 {
     Helmet,
-    Armor
+    Armor,
+    Weapon
 }
 [System.Serializable]
 public class EquipmentNode
 {
     public EqumentType eType;
-    public Sprite NodeSprite;
+    public SpriteRenderer NodeSprite;
 }
 public class PlayerEqumentCS : MonoBehaviour
-{
+{   
+    public EquipmentNode WeaponNode;
+
     public EquipmentNode HelmetNode;
 
     public EquipmentNode AromrNode;

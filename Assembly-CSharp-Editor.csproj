@@ -65,9 +65,12 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Assets\插件\Xlua\XLua\Src\Editor\Hotfix.cs" />
+    <Compile Include="Assets\Script\Editor\EquipmentEditorWindow.cs" />
     <Compile Include="Assets\Script\Editor\GoogleSheetImporterWindow.cs" />
     <Compile Include="Assets\Script\Editor\UnitPlayerEditor.cs" />
+    <Compile Include="Assets\Script\Editor\CameraStackSetup.cs" />
     <Compile Include="Assets\插件\Xlua\XLua\Editor\ExampleConfig.cs" />
+    <Compile Include="Assets\Script\Editor\PlayerAttackClipGenerator.cs" />
     <Compile Include="Assets\插件\Xlua\XLua\Examples\08_Hotfix\Editor\HotfixTestCfg.cs" />
     <Compile Include="Assets\Script\Editor\UnitPartTableGenerator.cs" />
     <Compile Include="Assets\Script\Editor\UILinkTocolEditor.cs" />
@@ -76,9 +79,11 @@
     <Compile Include="Assets\插件\Xlua\XLua\Src\Editor\TemplateRef.cs" />
     <Compile Include="Assets\Script\Editor\CardAllSheetAssetGenerator.cs" />
     <Compile Include="Assets\插件\Xlua\XLua\Src\Editor\Report.cs" />
+    <Compile Include="Assets\Script\Editor\CareerSetupMenu.cs" />
     <Compile Include="Assets\Editor\PlasticHubCommandGuard.cs" />
     <Compile Include="Assets\角色素材\SPUM\Sample\Script\Editor\PlayerManagerEditor.cs" />
     <Compile Include="Assets\插件\Xlua\XLua\Src\Editor\Generator.cs" />
+    <Compile Include="Assets\Script\Editor\CareerWeaponTableGenerator.cs" />
     <Compile Include="Assets\插件\Xlua\XLua\Src\Editor\LinkXmlGen\LinkXmlGen.cs" />
   </ItemGroup>
   <ItemGroup>

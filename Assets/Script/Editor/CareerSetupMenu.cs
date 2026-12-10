@@ -17,7 +17,7 @@ public static class CareerSetupMenu
 {
     private const string PlayerPrefabPath = "Assets/Prefabs/UnitPlayer/UnitPlayer.prefab";
     private const string CareerFolder = "Assets/Resources/" + PlayerCareer.DefaultFolder;
-    private const string WeaponRoot = "Assets/Resources/UnitParts/Weapons/";
+    private const string WeaponRoot = "Assets/Resources/Weapon/";
 
     [MenuItem("Tools/Unit/职业：生成职业预制体")]
     public static void Setup()
@@ -43,18 +43,18 @@ public static class CareerSetupMenu
 
             Make<WarriorCareer>(host, CareerType.Warrior, "持剑持盾的近战职业", log, c =>
             {
-                c.weapons.rightWeapon = currentRight != null ? currentRight : Load("Sword/PaladinSet/Weapons_Sword_03.png");
-                c.weapons.leftShield = currentLeftShield != null ? currentLeftShield : Load("Shield/PaladinSet/Shield_04.png");
+                c.weapons.rightWeapon = currentRight != null ? currentRight : Load("Warrior/Sword/Sword_023.png");
+                c.weapons.leftShield = currentLeftShield != null ? currentLeftShield : Load("Shared/Shield/Shield_04.png");
                 c.weapons.rightShield = currentRightShield;
             });
             Make<SamuraiCareer>(host, CareerType.Samurai, "使用武士刀，拔刀斩与居合", log, c =>
-                c.weapons.rightWeapon = Load("Sword/Katana/Katana_1.png"));
+                c.weapons.rightWeapon = Load("Samurai/Sword/Sword_001.png"));
             Make<RangerCareer>(host, CareerType.Ranger, "使用弓箭的远程职业", log, c =>
-                c.weapons.rightWeapon = Load("Bow/Legacy/Bow_1.png"));
+                c.weapons.rightWeapon = Load("Ranger/Bow/Bow_006.png"));
             Make<MageCareer>(host, CareerType.Mage, "使用法杖施放法术", log, c =>
-                c.weapons.rightWeapon = Load("Wand/RetroHeroes/Weapon_Sorceress.png"));
+                c.weapons.rightWeapon = Load("Mage/Wand/Wand_015.png"));
             Make<SummonerCareer>(host, CareerType.Summoner, "召唤随从作战", log, c =>
-                c.weapons.rightWeapon = Load("Wand/Undead/Undead_Weapon_09.png"));
+                c.weapons.rightWeapon = Load("Summoner/Wand/Wand_004.png"));
 
             // 旧做法留下的职业组件：配置已迁移，从玩家身上移除
             bool playerChanged = false;

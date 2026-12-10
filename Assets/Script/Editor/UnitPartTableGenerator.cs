@@ -54,7 +54,7 @@ public static class UnitPartTableGenerator
         }
 
         // 扫描 Sprite
-        string[] guids = AssetDatabase.FindAssets("t:Sprite", new[] { SpriteRoot });
+        string[] guids = AssetDatabase.FindAssets("t:Sprite", new[] { SpriteRoot, ResourcesPrefix + "Weapon" });
         List<UnitPartTable.Entry> found = new List<UnitPartTable.Entry>();
         HashSet<string> seenPaths = new HashSet<string>();
 
@@ -164,6 +164,13 @@ public static class UnitPartTableGenerator
     {
         category = null;
         pack = null;
+
+        if (segs.Length == 3 && segs[0] == "Weapon")
+        {
+            category = "Weapons/" + segs[2];
+            pack = segs[1];
+            return true;
+        }
 
         if (segs.Length < 3 || segs[0] != "UnitParts") return false;
 

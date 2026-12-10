@@ -939,6 +939,15 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b63d10afe7bee944a8ef2d44b22e05d1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  WeaponNode:
+    eType: 0
+    NodeSprite: {fileID: 4173432351136281919}
+  HelmetNode:
+    eType: 0
+    NodeSprite: {fileID: 3905744388962789465}
+  AromrNode:
+    eType: 0
+    NodeSprite: {fileID: 0}
 --- !u!1 &2765510720736273890
 GameObject:
   m_ObjectHideFlags: 0
@@ -3509,7 +3518,7 @@ SpriteRenderer:
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 0.46875, y: 0.4375}
+  m_Size: {x: 1, y: 1}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 0

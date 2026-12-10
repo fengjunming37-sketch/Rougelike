@@ -69,6 +69,7 @@
     <Compile Include="Assets\Script\UIsystem\UILinkTocol.cs" />
     <Compile Include="Assets\插件\Xlua\XLua\Examples\07_AsyncTest\MessageBox.cs" />
     <Compile Include="Assets\各职业卡表\RangerSheet.cs" />
+    <Compile Include="Assets\Script\Careersystem\PlayerCareer.cs" />
     <Compile Include="Assets\XLua\Gen\UnityEngine_AnimationClipWrap.cs" />
     <Compile Include="Assets\XLua\Gen\XLuaTest_LuaBehaviourWrap.cs" />
     <Compile Include="Assets\XLua\Gen\UnityEngine_Vector2Wrap.cs" />
@@ -84,6 +85,7 @@
     <Compile Include="Assets\Script\UIsystem\PlayerStartPanel\PlayerStartPanelCS.cs" />
     <Compile Include="Assets\插件\Xlua\XLua\Src\LuaEnv.cs" />
     <Compile Include="Assets\插件\Xlua\XLua\Examples\06_Coroutine\CoroutineTest.cs" />
+    <Compile Include="Assets\Script\Player\PlayerEqumentCS.cs" />
     <Compile Include="Assets\XLua\Gen\XLuaTest_PeddingWrap.cs" />
     <Compile Include="Assets\XLua\Gen\XLuaTest_BaseTestWrap.cs" />
     <Compile Include="Assets\XLua\Gen\UnityEngine_ParticleSystemWrap.cs" />
@@ -98,6 +100,7 @@
     <Compile Include="Assets\插件\Xlua\XLua\Tutorial\LoadLuaScript\ByString\ByString.cs" />
     <Compile Include="Assets\各职业卡表\MageSheet.cs" />
     <Compile Include="Assets\角色素材\SPUM\Core\Script\Data\SpumTextureData.cs" />
+    <Compile Include="Assets\Script\Careersystem\Careers\RangerCareer.cs" />
     <Compile Include="Assets\插件\Xlua\XLua\Src\LuaBase.cs" />
     <Compile Include="Assets\角色素材\SPUM\Sample\Script\PlayerManager.cs" />
     <Compile Include="Assets\XLua\Gen\UnityEngine_SkinnedMeshRendererWrap.cs" />
@@ -112,8 +115,10 @@
     <Compile Include="Assets\插件\Xlua\XLua\Src\LuaDLL.cs" />
     <Compile Include="Assets\Script\UIsystem\SetPanel\SoundPageCS.cs" />
     <Compile Include="Assets\插件\Xlua\XLua\Examples\08_Hotfix\HotfixTest.cs" />
+    <Compile Include="Assets\Script\UIsystem\UIFollowWorld.cs" />
     <Compile Include="Assets\插件\Xlua\XLua\Src\ObjectTranslator.cs" />
     <Compile Include="Assets\场景素材\Cainos\Pixel Art Top Down - Basic\Script\TopDownCharacterController.cs" />
+    <Compile Include="Assets\Script\UIsystem\HeroPageLayout.cs" />
     <Compile Include="Assets\Script\Player\PlayerSkinCatalog.cs" />
     <Compile Include="Assets\插件\Xlua\XLua\Examples\11_RawObject\RawObjectTest.cs" />
     <Compile Include="Assets\Script\Player\UnitPartTable.cs" />
@@ -131,6 +136,7 @@
     <Compile Include="Assets\XLua\Gen\XLuaTest_FooExtensionWrap.cs" />
     <Compile Include="Assets\XLua\Gen\UnityEngine_BehaviourWrap.cs" />
     <Compile Include="Assets\角色素材\SPUM\Retro UI Set\2_ExtraScript\PageLayout.cs" />
+    <Compile Include="Assets\Script\UIsystem\CharacterHeroCS.cs" />
     <Compile Include="Assets\XLua\Gen\UnityEngine_Vector3Wrap.cs" />
     <Compile Include="Assets\角色素材\SPUM\Retro UI Set\2_ExtraScript\IconLayout.cs" />
     <Compile Include="Assets\插件\Xlua\XLua\Examples\09_GenericMethod\GenericMethodExample.cs" />
@@ -139,6 +145,7 @@
     <Compile Include="Assets\角色素材\SPUM\Sample\Script\PlayerObj.cs" />
     <Compile Include="Assets\Script\Player\UnitNodeType.cs" />
     <Compile Include="Assets\Script\UIsystem\UIPlayerStateCS.cs" />
+    <Compile Include="Assets\Script\Careersystem\Careers\WarriorCareer.cs" />
     <Compile Include="Assets\XLua\Gen\Tutorial_DerivedClassExtensionsWrap.cs" />
     <Compile Include="Assets\场景素材\Cainos\Pixel Art Top Down - Basic\Script\PropsAltar.cs" />
     <Compile Include="Assets\插件\Xlua\XLua\Src\TemplateEngine\TemplateEngine.cs" />
@@ -162,7 +169,9 @@
     <Compile Include="Assets\Script\UIsystem\UIcol.cs" />
     <Compile Include="Assets\Script\StartSceneCS\PlayerDataCS.cs" />
     <Compile Include="Assets\插件\Xlua\XLua\Src\CodeEmit.cs" />
+    <Compile Include="Assets\Script\Player\Attack\PlayerAttackAnimSet.cs" />
     <Compile Include="Assets\XLua\Gen\XLuaTest_Foo2ParentWrap.cs" />
+    <Compile Include="Assets\Script\StartSceneCS\PlayerSaveData.cs" />
     <Compile Include="Assets\Script\UIsystem\PlayerStartPanel\skinobcs.cs" />
     <Compile Include="Assets\XLua\Gen\XLuaTest_Foo1ChildWrap.cs" />
     <Compile Include="Assets\角色素材\SPUM\Core\Script\Data\SPUM_Prefabs.cs" />
@@ -174,15 +183,19 @@
     <Compile Include="Assets\XLua\Gen\UnityEngine_TransformWrap.cs" />
     <Compile Include="Assets\场景素材\Cainos\Pixel Art Top Down - Basic\Script\CameraFollow.cs" />
     <Compile Include="Assets\插件\Xlua\XLua\Src\InternalGlobals.cs" />
+    <Compile Include="Assets\Script\Player\PlayerEquipment.cs" />
+    <Compile Include="Assets\Script\Player\EquipmentTable.cs" />
     <Compile Include="Assets\XLua\Gen\XLuaTest_Foo1ParentWrap.cs" />
     <Compile Include="Assets\Script\ReadyGame\UIcolCS.cs" />
     <Compile Include="Assets\插件\Xlua\XLua\Src\LuaFunction.cs" />
     <Compile Include="Assets\XLua\Gen\UnityEngine_BoundsWrap.cs" />
     <Compile Include="Assets\Script\CardSystem\CardSheetReflectionUtility.cs" />
+    <Compile Include="Assets\Script\Careersystem\CareerType.cs" />
     <Compile Include="Assets\角色素材\SPUM\Core\Script\Data\SPUM_AnimationData.cs" />
     <Compile Include="Assets\XLua\Gen\UnityEngine_TimeWrap.cs" />
     <Compile Include="Assets\插件\Xlua\XLua\Tutorial\CSharpCallLua\CSCallLua.cs" />
     <Compile Include="Assets\插件\Xlua\XLua\Examples\04_LuaObjectOrented\InvokeLua.cs" />
+    <Compile Include="Assets\Script\Careersystem\Careers\SamuraiCareer.cs" />
     <Compile Include="Assets\XLua\Gen\UnityEngine_MonoBehaviourWrap.cs" />
     <Compile Include="Assets\角色素材\SPUM\Core\Script\Data\SpumAnimationClip.cs" />
     <Compile Include="Assets\Script\UIsystem\UiPlayerPanelcs.cs" />
@@ -190,8 +203,10 @@
     <Compile Include="Assets\插件\Xlua\XLua\Src\GenericDelegateBridge.cs" />
     <Compile Include="Assets\Script\UIsystem\Lobby\UIButtonFocus.cs" />
     <Compile Include="Assets\XLua\Gen\UnityEngine_ComponentWrap.cs" />
+    <Compile Include="Assets\Script\Careersystem\Careers\MageCareer.cs" />
     <Compile Include="Assets\插件\UnityExcelImporterX\Example\Scripts\MsItems.cs" />
     <Compile Include="Assets\XLua\Gen\UnityEngine_QuaternionWrap.cs" />
+    <Compile Include="Assets\Script\UIsystem\CharacterSelectCS.cs" />
     <Compile Include="Assets\Layer Lab\Scripts\PanelView.cs" />
     <Compile Include="Assets\XLua\Gen\UnityEngine_RendererWrap.cs" />
     <Compile Include="Assets\Script\Player\UnitPlayer.cs" />
@@ -200,11 +215,13 @@
     <Compile Include="Assets\XLua\Gen\XLuaTest_Foo2ChildWrap.cs" />
     <Compile Include="Assets\插件\UnityExcelImporterX\Example\Scripts\MstItemCustomType.cs" />
     <Compile Include="Assets\插件\Xlua\XLua\Src\StaticLuaCallbacks.cs" />
+    <Compile Include="Assets\Script\Careersystem\Careers\SummonerCareer.cs" />
     <Compile Include="Assets\XLua\Gen\UnityEngine_Ray2DWrap.cs" />
     <Compile Include="Assets\插件\Xlua\XLua\Src\MethodWarpsCache.cs" />
     <Compile Include="Assets\插件\Xlua\XLua\Src\RawObject.cs" />
     <Compile Include="Assets\插件\Xlua\XLua\Examples\08_Hotfix\HotfixTest2.cs" />
     <Compile Include="Assets\Script\UIsystem\UIPanelBase.cs" />
+    <Compile Include="Assets\Script\UIsystem\UICameraUtil.cs" />
     <Compile Include="Assets\XLua\Gen\UnityEngine_LightWrap.cs" />
     <Compile Include="Assets\角色素材\SPUM\Core\Script\Data\SpritePos.cs" />
     <Compile Include="Assets\XLua\Gen\Tutorial_BaseClassWrap.cs" />
@@ -219,6 +236,7 @@
     <Compile Include="Assets\角色素材\SPUM\Core\Script\Data\SPUM_ImprovedClassData.cs" />
     <Compile Include="Assets\XLua\Gen\XLuaTest_FooWrap.cs" />
     <Compile Include="Assets\XLua\Gen\System_ObjectWrap.cs" />
+    <Compile Include="Assets\Script\Player\Attack\WeaponAttackType.cs" />
     <Compile Include="Assets\各职业卡表\SmmonerSheet.cs" />
     <Compile Include="Assets\XLua\Gen\UnityEngine_GameObjectWrap.cs" />
     <Compile Include="Assets\XLua\Gen\Tutorial_CSCallLua_ItfDBridge.cs" />
@@ -226,9 +244,12 @@
     <Compile Include="Assets\插件\Xlua\XLua\Examples\06_Coroutine\Coroutine_Runner.cs" />
     <Compile Include="Assets\XLua\Gen\EnumWrap.cs" />
     <Compile Include="Assets\XLua\Gen\UnityEngine_KeyframeWrap.cs" />
+    <Compile Include="Assets\Script\Player\DataInPlayer.cs" />
     <Compile Include="Assets\插件\Xlua\XLua\Examples\ExampleGenConfig.cs" />
+    <Compile Include="Assets\Script\Player\Attack\PlayerAttackAnim.cs" />
     <Compile Include="Assets\角色素材\SPUM\Core\Script\Data\SPUM_CustomStyleData.cs" />
     <Compile Include="Assets\XLua\Gen\UnityEngine_ObjectWrap.cs" />
+    <Compile Include="Assets\Script\Careersystem\CareerBase.cs" />
   </ItemGroup>
   <ItemGroup>
     <None Include="Assets\插件\Xlua\XLua\Examples\07_AsyncTest\Resources\async_test.lua.txt" />

@@ -65,7 +65,15 @@ public static class WeaponAttackTypeUtil
 
         BuildIndex();
         if (categoryBySpriteName.TryGetValue(spriteName, out string category))
+        {
+            // Different careers can have identically numbered swords.
+            if (category == "Weapons/Sword" && UnitPartTable.Instance?.FindBySprite(sprite)?.pack == "Samurai")
+            {
+                type = WeaponAttackType.Katana;
+                return true;
+            }
             return TryFromCategory(category, out type);
+        }
 
         return TryGuessFromName(spriteName, out type);
     }
