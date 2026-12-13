@@ -1465,7 +1465,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3355350241189695504}
-  - component: {fileID: 3113374927614085158}
   m_Layer: 5
   m_Name: WeaponPanel
   m_TagString: Untagged
@@ -1493,20 +1492,6 @@ RectTransform:
   m_AnchoredPosition: {x: -244.02, y: 284.49}
   m_SizeDelta: {x: 487.99, y: 741.52}
   m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &3113374927614085158
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1629545408446735090}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 99cf42140c3104393ba145bec6abebb6, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  otherPanels:
-  - {fileID: 0}
 --- !u!1 &1647963136896089879
 GameObject:
   m_ObjectHideFlags: 0
@@ -2662,7 +2647,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 1}
   m_AnchorMax: {x: 0.5, y: 1}
-  m_AnchoredPosition: {x: -0.00014114, y: -0.001373291}
+  m_AnchoredPosition: {x: -0.00014114, y: 0.000030517578}
   m_SizeDelta: {x: 476.98, y: 0}
   m_Pivot: {x: 0.5, y: 1}
 --- !u!114 &584459332184252819
