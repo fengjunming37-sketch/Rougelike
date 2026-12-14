@@ -46,6 +46,21 @@ public class PlayerDataCS : MonoBehaviour
         PlayerSaveStore.Save(playerSaveDataNow);
     }
 
+    /// <summary>当前存档是否第一次进入游戏</summary>
+    public bool IsFirstEnterGame
+    {
+        get { return playerSaveDataNow != null && playerSaveDataNow.isFirstEnterGame; }
+    }
+
+    /// <summary>标记当前存档已经进入过游戏，并保存</summary>
+    public void MarkEnteredGame()
+    {
+        if (playerSaveDataNow == null || !playerSaveDataNow.isFirstEnterGame) return;
+
+        playerSaveDataNow.isFirstEnterGame = false;
+        SavePlayDataNow();
+    }
+
     public void SavePlayDataNow(int gold, List<CardCountData> cards)
     {
         if (playerSaveDataNow == null)

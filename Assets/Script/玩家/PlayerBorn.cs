@@ -7,7 +7,9 @@ using UnityEngine;
 /// </summary>
 [DefaultExecutionOrder(-100)]   // 比 UI 等脚本先执行，保证面板打开时角色已经存在
 public class PlayerBorn : MonoBehaviour
-{
+{   
+    public GameObject FirstCareerPanel;
+
     [Header("要生成的 UnitPlayer")]
     [Tooltip("UnitPlayer 预制体（Assets/Prefabs/UnitPlayer/UnitPlayer.prefab）")]
     public UnitPlayer unitPlayerPrefab;
@@ -73,7 +75,12 @@ public class PlayerBorn : MonoBehaviour
     /// 已经生成过（或复用了场景里的角色）时直接返回，不会重复生成。
     /// </summary>
     public UnitPlayer Born()
-    {
+    {   if (PlayerDataCS.playerDataNow.IsFirstEnterGame)
+{
+    // 打开首次选角界面
+    // 选完之后：
+    PlayerDataCS.playerDataNow.MarkEnteredGame();
+}
         if (Player != null) return Player;
 
         // 场景里已经有角色：直接复用

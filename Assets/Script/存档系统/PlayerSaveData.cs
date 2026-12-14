@@ -7,7 +7,7 @@ using UnityEngine;
 /// 玩家存档（一个存档 = persistentDataPath 下的一个 json 文件）。
 ///
 /// 结构（version 2）：
-///   存档信息   PlayerName / lastLoginTime / saveFileName
+///   存档信息   PlayerName / lastLoginTime / saveFileName / isFirstEnterGame
 ///   账号资产   gold / cards
 ///   角色       character { careerId 所选职业, skinId 皮肤, equipment[] 各节点的外观, equippedItems[] 穿着的装备 ID }
 ///
@@ -24,6 +24,9 @@ public class PlayerSaveData
     public string PlayerName;
     public string lastLoginTime;
     public string saveFileName;
+
+    [Tooltip("是否第一次进入游戏；新建存档为 true，进入过游戏后置为 false")]
+    public bool isFirstEnterGame = true;
 
     // ---- 账号资产 ----
     public int gold;
@@ -332,6 +335,13 @@ public static class PlayerSaveStore
                 data.character.skinId = old.skinId;
                 data.character.careerId = old.careerId;
             }
+        }
+
+        // 加这个字段之前的旧存档：选过职业就当作已经进过游戏
+        bool hasFirstEnterField = json.IndexOf("\"isFirstEnterGame\"", StringComparison.Ordinal) >= 0;
+        if (!hasFirstEnterField)
+        {
+            data.isFirstEnterGame = data.character == null || string.IsNullOrEmpty(data.character.careerId);
         }
 
         data.version = PlayerSaveData.CurrentVersion;

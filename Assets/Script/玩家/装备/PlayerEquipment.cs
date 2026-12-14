@@ -332,6 +332,8 @@ public class PlayerEquipment : MonoBehaviour
                 if (nodes[i].NodeType != part.nodeType) continue;
 
                 nodes[i].SetSprite(sprite);
+                // 装备图自带配色：清掉节点原有的染色（比如头发节点的发色），否则头盔会被染成发色
+                nodes[i].SetColor(Color.white);
                 found = true;
             }
 

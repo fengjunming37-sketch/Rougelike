@@ -1657,3 +1657,543 @@ MonoBehaviour:
       maxHp: 30
       attack: 0
       defense: 12
+  - id: 7001
+    displayName: "\u767D\u94B5\u5377"
+    description: "\u3010\u666E\u901A\u3011\u7F20\u5728\u989D\u4E0A\u7684\u767D\u5E03\u6761\u3002\u7CFB\u7D27\u5B83\u7684\u90A3\u4E00\u523B\uFF0C\u5FC3\u4E2D\u4FBF\u53EA\u5269\u4E0B\u773C\u524D\u7684\u5BF9\u624B\u3002"
+    slot: 7
+    parts:
+    - nodeType: 2
+      partId: 7000
+    careers: 03000000
+    stats:
+      maxHp: 0
+      attack: 2
+      defense: 1
+  - id: 7002
+    displayName: "\u8DB3\u8F7B\u94C1\u9635\u7B20"
+    description: "\u3010\u666E\u901A\u3011\u8DB3\u8F7B\u4EEC\u4EBA\u624B\u4E00\u9876\u7684\u94C1\u7B20\uFF0C\u80FD\u6321\u6D41\u77E2\uFF0C\u4E5F\u80FD\u5F53\u9505\u716E\u996D\u3002"
+    slot: 7
+    parts:
+    - nodeType: 2
+      partId: 7003
+    careers: 03000000
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 7003
+    displayName: "\u6D6A\u4EBA\u7F16\u7B20"
+    description: "\u3010\u7CBE\u826F\u3011\u538B\u4F4E\u7684\u7B20\u6A90\u906E\u4F4F\u4E86\u9762\u5BB9\u3002\u5931\u53BB\u4E3B\u541B\u7684\u6B66\u58EB\uFF0C\u53EA\u4E0E\u5200\u4E3A\u4F34\u3002"
+    slot: 7
+    parts:
+    - nodeType: 2
+      partId: 7009
+    careers: 03000000
+    stats:
+      maxHp: 5
+      attack: 2
+      defense: 2
+  - id: 7004
+    displayName: "\u6731\u6F06\u9635\u7B20"
+    description: "\u3010\u7CBE\u826F\u3011\u6731\u6F06\u6D82\u5C31\u7684\u9635\u7B20\uFF0C\u7F00\u7740\u6D41\u82CF\u3002\u8DB3\u8F7B\u7EC4\u5934\u7684\u8EAB\u4EFD\u6807\u8BB0\u3002"
+    slot: 7
+    parts:
+    - nodeType: 2
+      partId: 7008
+    careers: 03000000
+    stats:
+      maxHp: 8
+      attack: 1
+      defense: 3
+  - id: 7005
+    displayName: "\u8D64\u7F28\u7B4B\u515C"
+    description: "\u3010\u7A00\u6709\u3011\u94C6\u9489\u6392\u6210\u7B4B\u72B6\u7684\u94C1\u515C\uFF0C\u9876\u4E0A\u7CFB\u7740\u8D64\u8272\u7F28\u7EF3\uFF0C\u51B2\u9635\u65F6\u6700\u4E3A\u663E\u773C\u3002"
+    slot: 7
+    parts:
+    - nodeType: 2
+      partId: 7006
+    careers: 03000000
+    stats:
+      maxHp: 10
+      attack: 1
+      defense: 4
+  - id: 7006
+    displayName: "\u5FCD\u4E4B\u5934\u5DFE"
+    description: "\u3010\u7A00\u6709\u3011\u53EA\u9732\u53CC\u773C\u7684\u9ED1\u5934\u5DFE\u3002\u591C\u8272\u4E4B\u4E2D\uFF0C\u8C01\u4E5F\u770B\u4E0D\u6E05\u4F60\u662F\u8C01\u3002"
+    slot: 7
+    parts:
+    - nodeType: 2
+      partId: 7112
+    careers: 03000000
+    stats:
+      maxHp: 0
+      attack: 4
+      defense: 2
+  - id: 7007
+    displayName: "\u9ED1\u6F06\u988A\u5F53\u515C"
+    description: "\u3010\u53F2\u8BD7\u3011\u9644\u6709\u62A4\u988A\u7684\u9ED1\u6F06\u515C\uFF0C\u4FA7\u9762\u5782\u4E0B\u7684\u953B\u94C1\u62A4\u4F4F\u4E86\u9762\u95E8\u4E0E\u9888\u4FA7\u3002"
+    slot: 7
+    parts:
+    - nodeType: 2
+      partId: 7005
+    careers: 03000000
+    stats:
+      maxHp: 15
+      attack: 2
+      defense: 6
+  - id: 7008
+    displayName: "\u591C\u53C9\u9B3C\u89D2\u515C"
+    description: "\u3010\u53F2\u8BD7\u3011\u7ACB\u7740\u4E00\u5BF9\u5F2F\u89D2\u7684\u9B3C\u9762\u515C\u3002\u654C\u4EBA\u770B\u6E05\u5B83\u65F6\uFF0C\u5F80\u5F80\u5DF2\u7ECF\u6765\u4E0D\u53CA\u9003\u4E86\u3002"
+    slot: 7
+    parts:
+    - nodeType: 2
+      partId: 7133
+    careers: 03000000
+    stats:
+      maxHp: 12
+      attack: 4
+      defense: 5
+  - id: 7009
+    displayName: "\u91D1\u7B94\u9762\u988A\u515C"
+    description: "\u3010\u4F20\u8BF4\u3011\u91D1\u7B94\u8D34\u9970\u3001\u914D\u6709\u9762\u988A\u7684\u5927\u5C06\u515C\u3002\u636E\u8BF4\u5386\u4EE3\u5BB6\u4E3B\u7686\u6234\u5B83\u51FA\u9635\uFF0C\u4ECE\u672A\u8D25\u9000\u3002"
+    slot: 7
+    parts:
+    - nodeType: 2
+      partId: 7010
+    careers: 03000000
+    stats:
+      maxHp: 20
+      attack: 3
+      defense: 8
+  - id: 7010
+    displayName: "\u5927\u5C06\u524D\u7ACB\u515C"
+    description: "\u3010\u4F20\u8BF4\u3011\u91D1\u515C\u4E4B\u524D\u9AD8\u9AD8\u7AD6\u8D77\u8D64\u8272\u524D\u7ACB\uFF0C\u662F\u6218\u573A\u4E0A\u5168\u519B\u671B\u4E4B\u800C\u8FDB\u7684\u65D7\u5E1C\u3002"
+    slot: 7
+    parts:
+    - nodeType: 2
+      partId: 7011
+    careers: 03000000
+    stats:
+      maxHp: 18
+      attack: 5
+      defense: 7
+  - id: 7011
+    displayName: "\u6708\u8F6E\u524D\u7ACB\u515C"
+    description: "\u3010\u53F2\u8BD7\u3011\u9ED1\u6F06\u515C\u4E0A\u7ACB\u7740\u4E00\u5F2F\u91D1\u8272\u6708\u8F6E\u524D\u7ACB\uFF0C\u591C\u6218\u4E4B\u4E2D\u4E5F\u80FD\u8BA9\u90E8\u4E0B\u8BA4\u51FA\u4E3B\u5C06\u3002"
+    slot: 7
+    parts:
+    - nodeType: 2
+      partId: 7138
+    careers: 03000000
+    stats:
+      maxHp: 14
+      attack: 4
+      defense: 5
+  - id: 7031
+    displayName: "\u6D6A\u4EBA\u7D20\u8863"
+    description: "\u3010\u666E\u901A\u3011\u6D17\u5F97\u53D1\u767D\u7684\u65E7\u8863\u4E0E\u88B4\u3002\u8863\u4E0A\u6CA1\u6709\u5BB6\u7EB9\uFF0C\u4E3B\u4EBA\u4E5F\u4E0D\u518D\u6548\u5FE0\u4EFB\u4F55\u4EBA\u3002"
+    slot: 8
+    parts:
+    - nodeType: 1
+      partId: 5000
+    - nodeType: 13
+      partId: 5009
+    - nodeType: 14
+      partId: 5018
+    - nodeType: 15
+      partId: 6000
+    - nodeType: 16
+      partId: 6002
+    careers: 03000000
+    stats:
+      maxHp: 10
+      attack: 1
+      defense: 2
+  - id: 7032
+    displayName: "\u8DB3\u8F7B\u80F4\u4E38"
+    description: "\u3010\u666E\u901A\u3011\u6279\u91CF\u6253\u9020\u7684\u7B80\u6613\u80F4\u4E38\uFF0C\u62A4\u4F4F\u80F8\u8179\uFF0C\u8DB3\u8F7B\u4E0A\u9635\u7684\u6807\u914D\u3002"
+    slot: 8
+    parts:
+    - nodeType: 1
+      partId: 8001
+    - nodeType: 13
+      partId: 8005
+    - nodeType: 14
+      partId: 8009
+    careers: 03000000
+    stats:
+      maxHp: 10
+      attack: 0
+      defense: 3
+  - id: 7033
+    displayName: "\u9ED1\u7EB9\u4ED8\u7FBD\u7EC7\u88B4"
+    description: "\u3010\u7CBE\u826F\u3011\u9ED1\u5E95\u767D\u7EB9\u7684\u6B63\u88C5\u7FBD\u7EC7\uFF0C\u914D\u540C\u8272\u9A6C\u4E58\u88B4\u3002\u793C\u88C5\u4EA6\u662F\u6218\u88C5\u3002"
+    slot: 8
+    parts:
+    - nodeType: 1
+      partId: 5004
+    - nodeType: 13
+      partId: 5013
+    - nodeType: 14
+      partId: 5022
+    - nodeType: 15
+      partId: 6001
+    - nodeType: 16
+      partId: 6003
+    careers: 03000000
+    stats:
+      maxHp: 15
+      attack: 2
+      defense: 3
+  - id: 7034
+    displayName: "\u7EEF\u8272\u9635\u7FBD\u7EC7"
+    description: "\u3010\u7CBE\u826F\u3011\u7F69\u5728\u94E0\u7532\u5916\u7684\u7EEF\u7EA2\u9635\u7FBD\u7EC7\uFF0C\u8BA9\u4E3B\u5C06\u5728\u4E71\u519B\u4E4B\u4E2D\u4E00\u773C\u53EF\u8FA8\u3002"
+    slot: 8
+    parts:
+    - nodeType: 1
+      partId: 5002
+    - nodeType: 13
+      partId: 5011
+    - nodeType: 14
+      partId: 5020
+    - nodeType: 15
+      partId: 6001
+    - nodeType: 16
+      partId: 6003
+    careers: 03000000
+    stats:
+      maxHp: 12
+      attack: 3
+      defense: 3
+  - id: 7035
+    displayName: "\u8179\u5377\u94C1\u7532"
+    description: "\u3010\u7CBE\u826F\u3011\u4ECE\u8179\u90E8\u5377\u88F9\u81F3\u80CC\u540E\u7684\u94C1\u7532\uFF0C\u8F7B\u4FBF\u8010\u7528\uFF0C\u6DF1\u53D7\u4E0B\u7EA7\u6B66\u58EB\u559C\u7231\u3002"
+    slot: 8
+    parts:
+    - nodeType: 1
+      partId: 8002
+    - nodeType: 13
+      partId: 8006
+    - nodeType: 14
+      partId: 8010
+    careers: 03000000
+    stats:
+      maxHp: 15
+      attack: 0
+      defense: 5
+  - id: 7036
+    displayName: "\u5F71\u5FCD\u88C5\u675F"
+    description: "\u3010\u7A00\u6709\u3011\u6DF1\u8272\u7684\u5FCD\u8005\u88C5\u675F\uFF0C\u6D88\u53BB\u811A\u6B65\u58F0\uFF0C\u4E5F\u6D88\u53BB\u8EAB\u5F62\u3002"
+    slot: 8
+    parts:
+    - nodeType: 1
+      partId: 5005
+    - nodeType: 13
+      partId: 5014
+    - nodeType: 14
+      partId: 5023
+    - nodeType: 15
+      partId: 6001
+    - nodeType: 16
+      partId: 6003
+    careers: 03000000
+    stats:
+      maxHp: 10
+      attack: 5
+      defense: 3
+  - id: 7037
+    displayName: "\u9ED1\u91D1\u5BB6\u7EB9\u76F4\u5782"
+    description: "\u3010\u7A00\u6709\u3011\u4EE5\u91D1\u7EBF\u7EE3\u51FA\u5BB6\u7EB9\u7684\u9ED1\u8272\u76F4\u5782\uFF0C\u662F\u4E0A\u7EA7\u6B66\u58EB\u51FA\u4ED5\u65F6\u7684\u6B63\u88C5\u3002"
+    slot: 8
+    parts:
+    - nodeType: 1
+      partId: 5006
+    - nodeType: 13
+      partId: 5015
+    - nodeType: 14
+      partId: 5024
+    - nodeType: 15
+      partId: 6001
+    - nodeType: 16
+      partId: 6003
+    careers: 03000000
+    stats:
+      maxHp: 20
+      attack: 2
+      defense: 6
+  - id: 7038
+    displayName: "\u9ED1\u6F06\u5F53\u4E16\u5177\u8DB3"
+    description: "\u3010\u53F2\u8BD7\u3011\u9ED1\u6F06\u94C1\u672D\u5C42\u5C42\u7F00\u5408\u7684\u5F53\u4E16\u5177\u8DB3\uFF0C\u6321\u5F97\u4F4F\u94C1\u70AE\uFF0C\u4E5F\u6321\u5F97\u4F4F\u957F\u67AA\u3002"
+    slot: 8
+    parts:
+    - nodeType: 1
+      partId: 8003
+    - nodeType: 13
+      partId: 8007
+    - nodeType: 14
+      partId: 8011
+    careers: 03000000
+    stats:
+      maxHp: 30
+      attack: 3
+      defense: 9
+  - id: 7039
+    displayName: "\u8D64\u5907\u5927\u94E0"
+    description: "\u3010\u4F20\u8BF4\u3011\u901A\u4F53\u6731\u7EA2\u7684\u5927\u94E0\u3002\u8D64\u5907\u4E4B\u540D\u4E00\u51FA\uFF0C\u654C\u9635\u672A\u6218\u5148\u4E71\u3002"
+    slot: 8
+    parts:
+    - nodeType: 1
+      partId: 8004
+    - nodeType: 13
+      partId: 8008
+    - nodeType: 14
+      partId: 8012
+    careers: 03000000
+    stats:
+      maxHp: 40
+      attack: 5
+      defense: 12
+  - id: 7040
+    displayName: "\u7EA2\u7EEA\u80F4\u4E38"
+    description: "\u3010\u53F2\u8BD7\u3011\u8D64\u6F06\u5C0F\u672D\u4EE5\u9ED1\u7EEA\u5C42\u5C42\u7F00\u5408\uFF0C\u8F7B\u4FBF\u53C8\u575A\u56FA\uFF0C\u662F\u6B66\u58EB\u6700\u4FE1\u8D56\u7684\u4E00\u9886\u7532\u3002"
+    slot: 8
+    parts:
+    - nodeType: 1
+      partId: 5182
+    - nodeType: 13
+      partId: 5187
+    - nodeType: 14
+      partId: 5192
+    - nodeType: 15
+      partId: 6072
+    - nodeType: 16
+      partId: 6077
+    careers: 03000000
+    stats:
+      maxHp: 28
+      attack: 4
+      defense: 8
+  - id: 7061
+    displayName: "\u8D64\u7EF3\u8977"
+    description: "\u3010\u7CBE\u826F\u3011\u7528\u6765\u675F\u8D77\u8863\u8896\u7684\u7EA2\u7EF3\u3002\u8896\u5B50\u675F\u8D77\u6765\uFF0C\u6325\u5200\u4FBF\u518D\u65E0\u7275\u7ECA\u3002"
+    slot: 17
+    parts:
+    - nodeType: 9
+      partId: 9026
+    careers: 03000000
+    stats:
+      maxHp: 0
+      attack: 3
+      defense: 0
+  - id: 7062
+    displayName: "\u5F71\u8D70\u62AB\u98CE"
+    description: "\u3010\u7A00\u6709\u3011\u5FCD\u8005\u591C\u884C\u65F6\u62AB\u7684\u6DF1\u8272\u6597\u7BF7\uFF0C\u6708\u5149\u7167\u4E0D\u5230\u5B83\u7684\u8FB9\u7F18\u3002"
+    slot: 17
+    parts:
+    - nodeType: 9
+      partId: 9027
+    careers: 03000000
+    stats:
+      maxHp: 5
+      attack: 3
+      defense: 1
+  - id: 7063
+    displayName: "\u8D64\u6BCD\u8863"
+    description: "\u3010\u53F2\u8BD7\u3011\u80CC\u5728\u8EAB\u540E\u9F13\u98CE\u800C\u8D77\u7684\u8D64\u8272\u6BCD\u8863\uFF0C\u80FD\u6321\u4F4F\u80CC\u540E\u5C04\u6765\u7684\u6D41\u77E2\u3002\u53EA\u6709\u7CBE\u9510\u4F7F\u756A\u624D\u6709\u8D44\u683C\u80CC\u8D1F\u3002"
+    slot: 17
+    parts:
+    - nodeType: 9
+      partId: 9024
+    careers: 03000000
+    stats:
+      maxHp: 25
+      attack: 2
+      defense: 3
+  - id: 7064
+    displayName: "\u65ED\u65E5\u6307\u7269"
+    description: "\u3010\u53F2\u8BD7\u3011\u63D2\u5728\u80CC\u540E\u7684\u65ED\u65E5\u65D7\u6307\u7269\u3002\u65D7\u5728\uFF0C\u9635\u5C31\u5728\u3002"
+    slot: 17
+    parts:
+    - nodeType: 9
+      partId: 9036
+    careers: 03000000
+    stats:
+      maxHp: 12
+      attack: 5
+      defense: 2
+  - id: 7101
+    displayName: "\u8D64\u7FBD\u94C1\u536B\u76D4"
+    description: "\u3010\u53F2\u8BD7\u3011\u94A2\u94C1\u5706\u76D4\u9876\u7740\u4E00\u9053\u8D64\u8272\u7FBD\u51A0\uFF0C\u51B2\u950B\u65F6\u5982\u540C\u4E00\u56E2\u71C3\u70E7\u7684\u706B\u3002"
+    slot: 7
+    parts:
+    - nodeType: 2
+      partId: 7140
+    careers: 02000000
+    stats:
+      maxHp: 18
+      attack: 1
+      defense: 7
+  - id: 7131
+    displayName: "\u94C1\u536B\u80F8\u7532"
+    description: "\u3010\u53F2\u8BD7\u3011\u7CBE\u94A2\u80F8\u7532\u5916\u7F69\u4E00\u4EF6\u7EE3\u91D1\u5341\u5B57\u7684\u8D64\u8272\u7F69\u888D\uFF0C\u662F\u738B\u56FD\u94C1\u536B\u7684\u5236\u5F0F\u88C5\u675F\u3002"
+    slot: 8
+    parts:
+    - nodeType: 1
+      partId: 5184
+    - nodeType: 13
+      partId: 5189
+    - nodeType: 14
+      partId: 5194
+    - nodeType: 15
+      partId: 6074
+    - nodeType: 16
+      partId: 6079
+    careers: 02000000
+    stats:
+      maxHp: 35
+      attack: 1
+      defense: 11
+  - id: 7161
+    displayName: "\u94C1\u536B\u7EA2\u62AB\u98CE"
+    description: "\u3010\u53F2\u8BD7\u3011\u8FB9\u7F18\u9576\u91D1\u7684\u539A\u91CD\u7EA2\u62AB\u98CE\u3002\u62AB\u4E0A\u5B83\uFF0C\u5C31\u610F\u5473\u7740\u8981\u7AD9\u5728\u6240\u6709\u4EBA\u524D\u9762\u3002"
+    slot: 17
+    parts:
+    - nodeType: 9
+      partId: 9038
+    careers: 02000000
+    stats:
+      maxHp: 25
+      attack: 1
+      defense: 4
+  - id: 7201
+    displayName: "\u6797\u884C\u8005\u515C\u5E3D"
+    description: "\u3010\u53F2\u8BD7\u3011\u957F\u5C3E\u7EFF\u515C\u5E3D\u63D2\u7740\u4E00\u6839\u96C0\u7FBD\uFF0C\u80FD\u628A\u4EBA\u6574\u4E2A\u85CF\u8FDB\u6811\u5F71\u91CC\u3002"
+    slot: 7
+    parts:
+    - nodeType: 2
+      partId: 7137
+    careers: 04000000
+    stats:
+      maxHp: 8
+      attack: 5
+      defense: 3
+  - id: 7231
+    displayName: "\u6797\u884C\u8005\u76AE\u7532"
+    description: "\u3010\u53F2\u8BD7\u3011\u7EFF\u8272\u77ED\u8863\u5916\u5957\u97A3\u76AE\u80CC\u5FC3\uFF0C\u659C\u630E\u7740\u7BAD\u5E26\uFF0C\u8DD1\u8D77\u6765\u6084\u65E0\u58F0\u606F\u3002"
+    slot: 8
+    parts:
+    - nodeType: 1
+      partId: 5181
+    - nodeType: 13
+      partId: 5186
+    - nodeType: 14
+      partId: 5191
+    - nodeType: 15
+      partId: 6071
+    - nodeType: 16
+      partId: 6076
+    careers: 04000000
+    stats:
+      maxHp: 20
+      attack: 5
+      defense: 5
+  - id: 7261
+    displayName: "\u7EA2\u7FBD\u7BAD\u888B"
+    description: "\u3010\u53F2\u8BD7\u3011\u659C\u80CC\u7684\u76AE\u9769\u7BAD\u888B\uFF0C\u6EE1\u63D2\u7EA2\u767D\u7BAD\u7FBD\u3002\u7BAD\u5C3D\u4E4B\u524D\uFF0C\u730E\u7269\u5C31\u5DF2\u5012\u4E0B\u3002"
+    slot: 17
+    parts:
+    - nodeType: 9
+      partId: 9035
+    careers: 04000000
+    stats:
+      maxHp: 5
+      attack: 6
+      defense: 1
+  - id: 7301
+    displayName: "\u661F\u8F89\u5C16\u5E3D"
+    description: "\u3010\u53F2\u8BD7\u3011\u7F00\u7740\u91D1\u661F\u7684\u5BBD\u6A90\u5C16\u5E3D\uFF0C\u5E3D\u5C16\u603B\u4F1A\u671D\u65BD\u6CD5\u8005\u601D\u8003\u7684\u65B9\u5411\u504F\u53BB\u3002"
+    slot: 7
+    parts:
+    - nodeType: 2
+      partId: 7136
+    careers: 00000000
+    stats:
+      maxHp: 5
+      attack: 6
+      defense: 2
+  - id: 7331
+    displayName: "\u661F\u8F89\u957F\u888D"
+    description: "\u3010\u53F2\u8BD7\u3011\u6DF1\u84DD\u957F\u888D\u4EE5\u91D1\u7EBF\u6536\u8FB9\uFF0C\u636E\u8BF4\u6BCF\u4E00\u9488\u90FD\u7F1D\u8FDB\u4E86\u4E00\u53E5\u5492\u6587\u3002"
+    slot: 8
+    parts:
+    - nodeType: 1
+      partId: 5180
+    - nodeType: 13
+      partId: 5185
+    - nodeType: 14
+      partId: 5190
+    - nodeType: 15
+      partId: 6070
+    - nodeType: 16
+      partId: 6075
+    careers: 00000000
+    stats:
+      maxHp: 15
+      attack: 7
+      defense: 3
+  - id: 7361
+    displayName: "\u661F\u591C\u6597\u7BF7"
+    description: "\u3010\u53F2\u8BD7\u3011\u591C\u8272\u822C\u7684\u6597\u7BF7\u4E0A\u6563\u843D\u7740\u91D1\u8272\u661F\u70B9\uFF0C\u5C55\u5F00\u65F6\u4EFF\u4F5B\u62AB\u7740\u6574\u7247\u661F\u7A7A\u3002"
+    slot: 17
+    parts:
+    - nodeType: 9
+      partId: 9034
+    careers: 00000000
+    stats:
+      maxHp: 8
+      attack: 6
+      defense: 1
+  - id: 7401
+    displayName: "\u9AA8\u89D2\u515C\u5E3D"
+    description: "\u3010\u53F2\u8BD7\u3011\u7D2B\u8272\u515C\u5E3D\u989D\u524D\u70D9\u7740\u4E00\u679A\u53D1\u5149\u7684\u5951\u7EA6\u4E4B\u773C\uFF0C\u4E24\u4FA7\u4F38\u51FA\u517D\u9AA8\u957F\u89D2\u3002"
+    slot: 7
+    parts:
+    - nodeType: 2
+      partId: 7139
+    careers: 01000000
+    stats:
+      maxHp: 20
+      attack: 3
+      defense: 3
+  - id: 7431
+    displayName: "\u5951\u7EA6\u6CD5\u888D"
+    description: "\u3010\u53F2\u8BD7\u3011\u80F8\u524D\u7EE3\u7740\u53EC\u5524\u6CD5\u5370\u7684\u7D2B\u8272\u957F\u888D\uFF0C\u8170\u95F4\u7CFB\u7740\u9AA8\u73E0\u4E32\u6210\u7684\u8170\u5E26\u3002"
+    slot: 8
+    parts:
+    - nodeType: 1
+      partId: 5183
+    - nodeType: 13
+      partId: 5188
+    - nodeType: 14
+      partId: 5193
+    - nodeType: 15
+      partId: 6073
+    - nodeType: 16
+      partId: 6078
+    careers: 01000000
+    stats:
+      maxHp: 38
+      attack: 3
+      defense: 4
+  - id: 7461
+    displayName: "\u53EC\u5524\u6CD5\u9635"
+    description: "\u3010\u53F2\u8BD7\u3011\u5728\u53EC\u5524\u5E08\u8EAB\u540E\u7F13\u7F13\u65CB\u8F6C\u7684\u9752\u8272\u6CD5\u9635\uFF0C\u5F02\u754C\u7684\u751F\u7075\u6B63\u4ECE\u4E2D\u6CE8\u89C6\u7740\u8FD9\u8FB9\u3002"
+    slot: 17
+    parts:
+    - nodeType: 9
+      partId: 9037
+    careers: 01000000
+    stats:
+      maxHp: 30
+      attack: 4
+      defense: 1

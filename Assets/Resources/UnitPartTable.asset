@@ -1573,6 +1573,81 @@ MonoBehaviour:
     path: UnitParts/Cloth/Ver300/New_Cloth_12
     category: Cloth
     pack: Ver300
+  - id: 5180
+    name: Cloth_Body_Mage_01
+    path: UnitParts/Cloth/CareerSet/Cloth_Body_Mage_01
+    category: Cloth
+    pack: CareerSet
+  - id: 5181
+    name: Cloth_Body_Ranger_01
+    path: UnitParts/Cloth/CareerSet/Cloth_Body_Ranger_01
+    category: Cloth
+    pack: CareerSet
+  - id: 5182
+    name: Cloth_Body_Samurai_01
+    path: UnitParts/Cloth/CareerSet/Cloth_Body_Samurai_01
+    category: Cloth
+    pack: CareerSet
+  - id: 5183
+    name: Cloth_Body_Summoner_01
+    path: UnitParts/Cloth/CareerSet/Cloth_Body_Summoner_01
+    category: Cloth
+    pack: CareerSet
+  - id: 5184
+    name: Cloth_Body_Warrior_01
+    path: UnitParts/Cloth/CareerSet/Cloth_Body_Warrior_01
+    category: Cloth
+    pack: CareerSet
+  - id: 5185
+    name: Cloth_Left_Mage_01
+    path: UnitParts/Cloth/CareerSet/Cloth_Left_Mage_01
+    category: Cloth
+    pack: CareerSet
+  - id: 5186
+    name: Cloth_Left_Ranger_01
+    path: UnitParts/Cloth/CareerSet/Cloth_Left_Ranger_01
+    category: Cloth
+    pack: CareerSet
+  - id: 5187
+    name: Cloth_Left_Samurai_01
+    path: UnitParts/Cloth/CareerSet/Cloth_Left_Samurai_01
+    category: Cloth
+    pack: CareerSet
+  - id: 5188
+    name: Cloth_Left_Summoner_01
+    path: UnitParts/Cloth/CareerSet/Cloth_Left_Summoner_01
+    category: Cloth
+    pack: CareerSet
+  - id: 5189
+    name: Cloth_Left_Warrior_01
+    path: UnitParts/Cloth/CareerSet/Cloth_Left_Warrior_01
+    category: Cloth
+    pack: CareerSet
+  - id: 5190
+    name: Cloth_Right_Mage_01
+    path: UnitParts/Cloth/CareerSet/Cloth_Right_Mage_01
+    category: Cloth
+    pack: CareerSet
+  - id: 5191
+    name: Cloth_Right_Ranger_01
+    path: UnitParts/Cloth/CareerSet/Cloth_Right_Ranger_01
+    category: Cloth
+    pack: CareerSet
+  - id: 5192
+    name: Cloth_Right_Samurai_01
+    path: UnitParts/Cloth/CareerSet/Cloth_Right_Samurai_01
+    category: Cloth
+    pack: CareerSet
+  - id: 5193
+    name: Cloth_Right_Summoner_01
+    path: UnitParts/Cloth/CareerSet/Cloth_Right_Summoner_01
+    category: Cloth
+    pack: CareerSet
+  - id: 5194
+    name: Cloth_Right_Warrior_01
+    path: UnitParts/Cloth/CareerSet/Cloth_Right_Warrior_01
+    category: Cloth
+    pack: CareerSet
   - id: 6000
     name: Pant_Left_001
     path: UnitParts/Pant/ChosunSet/Pant_Left_001
@@ -1923,6 +1998,56 @@ MonoBehaviour:
     path: UnitParts/Pant/Ver300/New_Pant_12
     category: Pant
     pack: Ver300
+  - id: 6070
+    name: Pant_Left_Mage_01
+    path: UnitParts/Pant/CareerSet/Pant_Left_Mage_01
+    category: Pant
+    pack: CareerSet
+  - id: 6071
+    name: Pant_Left_Ranger_01
+    path: UnitParts/Pant/CareerSet/Pant_Left_Ranger_01
+    category: Pant
+    pack: CareerSet
+  - id: 6072
+    name: Pant_Left_Samurai_01
+    path: UnitParts/Pant/CareerSet/Pant_Left_Samurai_01
+    category: Pant
+    pack: CareerSet
+  - id: 6073
+    name: Pant_Left_Summoner_01
+    path: UnitParts/Pant/CareerSet/Pant_Left_Summoner_01
+    category: Pant
+    pack: CareerSet
+  - id: 6074
+    name: Pant_Left_Warrior_01
+    path: UnitParts/Pant/CareerSet/Pant_Left_Warrior_01
+    category: Pant
+    pack: CareerSet
+  - id: 6075
+    name: Pant_Right_Mage_01
+    path: UnitParts/Pant/CareerSet/Pant_Right_Mage_01
+    category: Pant
+    pack: CareerSet
+  - id: 6076
+    name: Pant_Right_Ranger_01
+    path: UnitParts/Pant/CareerSet/Pant_Right_Ranger_01
+    category: Pant
+    pack: CareerSet
+  - id: 6077
+    name: Pant_Right_Samurai_01
+    path: UnitParts/Pant/CareerSet/Pant_Right_Samurai_01
+    category: Pant
+    pack: CareerSet
+  - id: 6078
+    name: Pant_Right_Summoner_01
+    path: UnitParts/Pant/CareerSet/Pant_Right_Summoner_01
+    category: Pant
+    pack: CareerSet
+  - id: 6079
+    name: Pant_Right_Warrior_01
+    path: UnitParts/Pant/CareerSet/Pant_Right_Warrior_01
+    category: Pant
+    pack: CareerSet
   - id: 7000
     name: Helmet_001
     path: UnitParts/Helmet/ChosunSet/Helmet_001
@@ -2603,6 +2728,31 @@ MonoBehaviour:
     path: UnitParts/Helmet/Ver300/New_Helmet_10
     category: Helmet
     pack: Ver300
+  - id: 7136
+    name: Helmet_Mage_01
+    path: UnitParts/Helmet/CareerSet/Helmet_Mage_01
+    category: Helmet
+    pack: CareerSet
+  - id: 7137
+    name: Helmet_Ranger_01
+    path: UnitParts/Helmet/CareerSet/Helmet_Ranger_01
+    category: Helmet
+    pack: CareerSet
+  - id: 7138
+    name: Helmet_Samurai_01
+    path: UnitParts/Helmet/CareerSet/Helmet_Samurai_01
+    category: Helmet
+    pack: CareerSet
+  - id: 7139
+    name: Helmet_Summoner_01
+    path: UnitParts/Helmet/CareerSet/Helmet_Summoner_01
+    category: Helmet
+    pack: CareerSet
+  - id: 7140
+    name: Helmet_Warrior_01
+    path: UnitParts/Helmet/CareerSet/Helmet_Warrior_01
+    category: Helmet
+    pack: CareerSet
   - id: 8000
     name: Armor_Body_001
     path: UnitParts/Armor/ChosunSet/Armor_Body_001
@@ -3178,6 +3328,31 @@ MonoBehaviour:
     path: UnitParts/Back/Ver300/New_Back_02
     category: Back
     pack: Ver300
+  - id: 9034
+    name: Back_Mage_01
+    path: UnitParts/Back/CareerSet/Back_Mage_01
+    category: Back
+    pack: CareerSet
+  - id: 9035
+    name: Back_Ranger_01
+    path: UnitParts/Back/CareerSet/Back_Ranger_01
+    category: Back
+    pack: CareerSet
+  - id: 9036
+    name: Back_Samurai_01
+    path: UnitParts/Back/CareerSet/Back_Samurai_01
+    category: Back
+    pack: CareerSet
+  - id: 9037
+    name: Back_Summoner_01
+    path: UnitParts/Back/CareerSet/Back_Summoner_01
+    category: Back
+    pack: CareerSet
+  - id: 9038
+    name: Back_Warrior_01
+    path: UnitParts/Back/CareerSet/Back_Warrior_01
+    category: Back
+    pack: CareerSet
   - id: 10000
     name: Sword_001
     path: Weapon/Warrior/Sword/Sword_001
