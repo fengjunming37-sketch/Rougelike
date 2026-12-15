@@ -26,6 +26,9 @@ public class PlayerEquipment : MonoBehaviour
     [Tooltip("节点颜色也一起存 / 读")]
     public bool saveColors = true;
 
+    [Tooltip("装备数值是否加进 PlayerManagerCS（UI 展示模特要关掉，避免给玩家重复加成）")]
+    public bool affectStats = true;
+
     public bool logApply = false;
 
     private UnitPlayer unitPlayer;
@@ -51,7 +54,7 @@ public class PlayerEquipment : MonoBehaviour
 
         // 角色销毁：把加到玩家状态终端上的装备加成退回去，下一个角色重新加，不会叠两次
         PlayerManagerCS manager = PlayerManagerCS.Instance;
-        if (manager != null && !appliedStats.IsZero)
+        if (manager != null && affectStats && !appliedStats.IsZero)
         {
             manager.attack -= appliedStats.attack;
             manager.defense -= appliedStats.defense;
@@ -293,6 +296,12 @@ public class PlayerEquipment : MonoBehaviour
     {
         PlayerManagerCS manager = PlayerManagerCS.Instance;
         if (manager == null) return;   // 没有玩家状态终端的场景（大厅等）：下次有的时候再加
+        if (!affectStats)
+        {
+            appliedStats = GetTotalStats();    // 展示模特不影响数值，但记录当前装备避免恢复后重复加
+            OnEquipmentChanged?.Invoke();
+            return;
+        }
 
         EquipStats total = GetTotalStats();
         EquipStats delta = total - appliedStats;

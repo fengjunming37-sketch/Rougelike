@@ -4,11 +4,19 @@ using UnityEngine;
 /// 玩家出生点：在指定位置生成 UnitPlayer（角色 / 换装节点宿主）。
 /// 场景开始时自动生成，也可以由其它脚本调用 Born() 手动生成。
 /// 生成后会从皮肤列表里挑一套（存档 > defaultSkinId > 列表第一个）并套用。
+///
+/// 首次进入（存档 isFirstEnterGame = true）：先打开选角面板 FirstCharacterSelect，暂不生成角色；
+/// 选完（PlayerStartPanelCS.FinishSelection）再调用 Born()，角色直接按刚选好的存档生成。
 /// </summary>
 [DefaultExecutionOrder(-100)]   // 比 UI 等脚本先执行，保证面板打开时角色已经存在
 public class PlayerBorn : MonoBehaviour
-{   
+{
+    [Header("首次进入")]
+    [Tooltip("首次选角面板：拖 FirstCharacterSelect 预制体（首次进入时才实例化），或场景里已经摆好的面板")]
     public GameObject FirstCareerPanel;
+
+    [Tooltip("选角面板实例化到哪个节点下，留空自动用主 Canvas 下的 UIroot")]
+    public Transform firstPanelParent;
 
     [Header("要生成的 UnitPlayer")]
     [Tooltip("UnitPlayer 预制体（Assets/Prefabs/UnitPlayer/UnitPlayer.prefab）")]
@@ -41,7 +49,9 @@ public class PlayerBorn : MonoBehaviour
     [Tooltip("场景开始时自动生成")]
     public bool bornOnStart = true;
 
-    /// <summary>生成出来的玩家（重复调用 Born 会返回同一个）</summary>
+    const string UIRootName = "UIroot";
+
+    /// <summary>生成出来的玩家（重复调用 Born 会返回同一个；首次选角完成前为空）</summary>
     public UnitPlayer Player { get; private set; }
 
     /// <summary>当前套用的皮肤</summary>
@@ -67,26 +77,87 @@ public class PlayerBorn : MonoBehaviour
 
     void Start()
     {
+        // 第一次开这个存档：先选角，选完再生成角色
+        if (TryOpenFirstSelect()) return;
+
         if (bornOnStart) Born();
     }
+
+    // ---------------- 首次进入 ----------------
+
+    /// <summary>当前存档是第一次进入时打开选角面板；返回是否打开了</summary>
+    bool TryOpenFirstSelect()
+    {
+        // FirstCareerPanel 可能是预制体资源：资源不能 SetActive，要实例化出来用
+        bool inScene = FirstCareerPanel != null && FirstCareerPanel.scene.IsValid();
+
+        PlayerDataCS data = PlayerDataCS.playerDataNow;
+        if (data == null || !data.IsFirstEnterGame)
+        {
+            if (inScene) FirstCareerPanel.SetActive(false);
+            return false;
+        }
+
+        if (FirstCareerPanel == null)
+        {
+            // 不标记成已进入：配好面板之后，这个存档下次还能选角
+            Debug.LogWarning($"{name} : 首次进入，但没有配置 FirstCareerPanel，跳过选角", this);
+            return false;
+        }
+
+        GameObject panel = FirstCareerPanel;
+        if (!inScene)
+        {
+            Transform parent = ResolveFirstPanelParent();
+            if (parent == null)
+            {
+                Debug.LogWarning($"{name} : 场景里没有 Canvas，无法打开选角面板", this);
+                return false;
+            }
+
+            panel = Instantiate(FirstCareerPanel, parent, false);
+            panel.name = FirstCareerPanel.name;
+        }
+
+        panel.transform.SetAsLastSibling();   // 盖住大厅等同级 UI
+        panel.SetActive(true);
+        return true;
+    }
+
+    Transform ResolveFirstPanelParent()
+    {
+        if (firstPanelParent != null) return firstPanelParent;
+
+        foreach (Canvas canvas in FindObjectsOfType<Canvas>())
+        {
+            if (!canvas.isRootCanvas || canvas.renderMode == RenderMode.WorldSpace) continue;
+
+            Transform uiRoot = canvas.transform.Find(UIRootName);
+            return uiRoot != null ? uiRoot : canvas.transform;
+        }
+        return null;
+    }
+
+    // ---------------- 生成 ----------------
 
     /// <summary>
     /// 生成玩家，返回 UnitPlayer。
     /// 已经生成过（或复用了场景里的角色）时直接返回，不会重复生成。
     /// </summary>
     public UnitPlayer Born()
-    {   if (PlayerDataCS.playerDataNow.IsFirstEnterGame)
-{
-    // 打开首次选角界面
-    // 选完之后：
-    PlayerDataCS.playerDataNow.MarkEnteredGame();
-}
+    {
         if (Player != null) return Player;
 
-        // 场景里已经有角色：直接复用
+        // 场景里已经有角色：直接复用（跳过 Canvas 下的 UI 展示模特，比如首进捏脸面板的 NormalPlayer）
         if (reuseExisting)
         {
-            Player = FindObjectOfType<UnitPlayer>();
+            foreach (UnitPlayer candidate in FindObjectsOfType<UnitPlayer>())
+            {
+                if (candidate.GetComponentInParent<Canvas>() != null) continue;
+                Player = candidate;
+                break;
+            }
+
             if (Player != null)
             {
                 Debug.Log($"{name} : 场景里已有 UnitPlayer，直接复用");

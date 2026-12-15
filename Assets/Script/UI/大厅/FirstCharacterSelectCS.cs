@@ -33,6 +33,19 @@ public class FirstCharacterSelectCS : MonoBehaviour
     [Header("可选：显示当前职业名称的文本")]
     public TextMeshProUGUI nameText;
 
+    [Header("可选：选职业时同步切换的展示角色（皮肤面板的 NormalPlayer 上的 PlayerCareer），留空自动在子物体里找")]
+    public PlayerCareer targetCareer;
+
+    [Header("流程：职业 → 皮肤")]
+    [Tooltip("职业确认按钮（ButtonArea 下的按钮），点击进入皮肤面板")]
+    public Button confirmCareerButton;
+
+    [Tooltip("皮肤面板（PlayerStartPanel），留空自动在子物体里找")]
+    public PlayerStartPanelCS startPanel;
+
+    [Tooltip("职业选择面板，留空自动按名字找 CareerPanel")]
+    public GameObject careerPanelRoot;
+
     [Header("打开面板时按存档恢复上次的展示（不写存档）")]
     public bool restoreViewFromSave = true;
 
@@ -50,11 +63,18 @@ public class FirstCharacterSelectCS : MonoBehaviour
     void Awake()
     {
         RegisterButtons();
+        HookConfirmButton();
     }
 
     void OnEnable()
     {
+        // 初始面板状态：先职业选择，皮肤面板等职业确认后再开
+        EnsureFlowRefs();
+        if (careerPanelRoot != null) careerPanelRoot.SetActive(true);
+        if (startPanel != null) startPanel.Hide();
+
         if (restoreViewFromSave) RestoreView();
+        ShowDefaultIfEmpty();
     }
 
     void OnDestroy()
@@ -64,6 +84,31 @@ public class FirstCharacterSelectCS : MonoBehaviour
             if (listeners[i].Key != null) listeners[i].Key.onClick.RemoveListener(listeners[i].Value);
         }
         listeners.Clear();
+
+        if (confirmCareerButton != null) confirmCareerButton.onClick.RemoveListener(BtnToChoose);
+    }
+
+    // ---------------- 流程引用 ----------------
+
+    void HookConfirmButton()
+    {
+        EnsureFlowRefs();
+        if (confirmCareerButton != null)
+        {
+            confirmCareerButton.onClick.RemoveListener(BtnToChoose);
+            confirmCareerButton.onClick.AddListener(BtnToChoose);
+        }
+    }
+
+    void EnsureFlowRefs()
+    {
+        if (targetCareer == null) targetCareer = GetComponentInChildren<PlayerCareer>(true);
+        if (startPanel == null) startPanel = GetComponentInChildren<PlayerStartPanelCS>(true);
+        if (careerPanelRoot == null)
+        {
+            Transform panel = transform.Find("CareerPanel");
+            if (panel != null) careerPanelRoot = panel.gameObject;
+        }
     }
 
     // ---------------- 按钮注册 ----------------
@@ -111,33 +156,53 @@ public class FirstCharacterSelectCS : MonoBehaviour
             return;
         }
 
-        if (nameText != null) nameText.text = CareerTypeUtil.GetDisplayName(career);
+        ShowCareerName(career);
 
         SelectedCareer = career;
         HasSelection = true;
 
         if (save) SaveCareer(career);
 
+        // 换装模特同步切职业（武器外观跟选择一致；不写档，存档上面已经写过了）。
+        // 皮肤面板还没打开时模特没初始化，切了也不生效，等面板打开时由 PlayerStartPanelCS 按存档切
+        if (targetCareer == null) targetCareer = GetComponentInChildren<PlayerCareer>(true);
+        if (targetCareer != null && targetCareer.isActiveAndEnabled) targetCareer.SwitchCareer(career, false);
+
         OnCareerSelected?.Invoke(career);
     }
 
     /// <summary>
-    /// 确认按钮：把当前高亮的职业写入存档。
+    /// 确认按钮：把当前高亮的职业写入存档，然后进入皮肤面板（职业 → 皮肤 → 进游戏）。
     /// 还没点选过时，按存档 / 当前激活的展示对象 / 列表第一项的顺序确定一个职业。
     /// </summary>
     public void BtnToChoose()
     {
+        CareerType chosen;
+        bool has = TryResolveChoice(out chosen);
+        if (!has)
+        {
+            Debug.LogWarning($"{name} : 职业列表为空，无法确认选择", this);
+            return;
+        }
+
+        SelectCareer(chosen, true);
+        GoToSkinPanel();
+    }
+
+    // 确定本次要确认的职业：已点选 > 存档 > 当前激活的展示对象 > 列表第一项
+    bool TryResolveChoice(out CareerType chosen)
+    {
         if (HasSelection)
         {
-            SaveCareer(SelectedCareer);
-            return;
+            chosen = SelectedCareer;
+            return true;
         }
 
         CareerType? saved = GetSavedCareer();
         if (saved.HasValue && HasPanel(saved.Value))
         {
-            SelectCareer(saved.Value, true);
-            return;
+            chosen = saved.Value;
+            return true;
         }
 
         for (int i = 0; i < careerPanels.Count; i++)
@@ -145,8 +210,8 @@ public class FirstCharacterSelectCS : MonoBehaviour
             FirstCareerPanel panel = careerPanels[i];
             if (panel != null && panel.CareerPrefab != null && panel.CareerPrefab.activeSelf)
             {
-                SelectCareer(panel.Career, true);
-                return;
+                chosen = panel.Career;
+                return true;
             }
         }
 
@@ -154,12 +219,22 @@ public class FirstCharacterSelectCS : MonoBehaviour
         {
             if (careerPanels[i] != null)
             {
-                SelectCareer(careerPanels[i].Career, true);
-                return;
+                chosen = careerPanels[i].Career;
+                return true;
             }
         }
 
-        Debug.LogWarning($"{name} : 职业列表为空，无法确认选择", this);
+        chosen = default;
+        return false;
+    }
+
+    // 职业确认后进入皮肤面板
+    void GoToSkinPanel()
+    {
+        EnsureFlowRefs();
+        if (careerPanelRoot != null) careerPanelRoot.SetActive(false);
+        if (startPanel != null) startPanel.Show();
+        else Debug.LogWarning($"{name} : 找不到皮肤面板（PlayerStartPanel），无法进入下一步", this);
     }
 
     // ---------------- 恢复展示 ----------------
@@ -186,6 +261,30 @@ public class FirstCharacterSelectCS : MonoBehaviour
         }
     }
 
+    // 一个职业都没展示时默认展示列表第一项，避免刚打开面板中间是空的
+    void ShowDefaultIfEmpty()
+    {
+        FirstCareerPanel first = null;
+        for (int i = 0; i < careerPanels.Count; i++)
+        {
+            FirstCareerPanel panel = careerPanels[i];
+            if (panel == null || panel.CareerPrefab == null) continue;
+            if (panel.CareerPrefab.activeSelf) return;
+            if (first == null) first = panel;
+        }
+        if (first != null) ApplyView(first.Career);
+    }
+
+    // 职业名：字体里没有中文字形时（会显示成方块）改用英文名，和按钮文字一致
+    void ShowCareerName(CareerType career)
+    {
+        if (nameText == null) return;
+
+        string display = CareerTypeUtil.GetDisplayName(career);
+        bool canShow = nameText.font != null && nameText.font.HasCharacters(display, out uint[] _, true, true);
+        nameText.text = canShow ? display : career.ToString();
+    }
+
     /// <summary>只切换展示，不标记选择、不写存档</summary>
     void ApplyView(CareerType career)
     {
@@ -196,7 +295,7 @@ public class FirstCharacterSelectCS : MonoBehaviour
                 panel.CareerPrefab.SetActive(panel.Career == career);
         }
 
-        if (nameText != null) nameText.text = CareerTypeUtil.GetDisplayName(career);
+        ShowCareerName(career);
         SelectedCareer = career;
     }
 

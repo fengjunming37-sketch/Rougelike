@@ -100,16 +100,24 @@ public class UiPlayerPanelcs : UIPanelBase
 
     void Update()
     {
-        // 打开期间摄像机跟随角色
-        if (!IsShowing || !followWhileOpen || cam == null || unitPlayer == null) return;
+        // 打开期间摄像机跟随角色（UI 展示模特不跟随）
+        if (!IsShowing || !followWhileOpen || IsUiDisplayPlayer() || cam == null || unitPlayer == null) return;
 
         cam.transform.position = unitPlayer.transform.position + cameraOffset;
     }
 
     // ---------------- 摄像机拉近 ----------------
 
+    // UI 里嵌入的展示模特（Canvas 下的 UnitPlayer，如首进捏脸面板）不需要拉场景摄像机
+    bool IsUiDisplayPlayer()
+    {
+        return unitPlayer != null && unitPlayer.GetComponentInParent<Canvas>() != null;
+    }
+
     void ZoomCameraToUnit()
     {
+        if (IsUiDisplayPlayer()) return;
+
         if (cam == null) cam = Camera.main != null ? Camera.main : FindObjectOfType<Camera>();
         if (cam == null) return;
 

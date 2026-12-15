@@ -6,11 +6,17 @@ using UnityEngine.UI;
 /// 角色开始 / 换装面板（UI 显示规范：继承 UIPanelBase）：
 /// 1. 开关（Show / Hide / Toggle）由本面板统一负责，UiPlayerPanel 作为子面板跟着一起开关
 /// 2. 从 PlayerSkinCatalog 取出所有皮肤，在 Scroll View/Content 里生成 skinob 列表
-/// 3. 点选某一项 → 立即套用到角色（PlayerBorn）并写入当前存档
+/// 3. 点选某一项 → 立即套用到换装模特 displayPlayer（NormalPlayer）并写入当前存档；
+///    正式角色由 PlayerBorn 出生/同步时从同一份存档读出来
 /// 4. 打开时同步打开子面板 UiPlayerPanel（摄像机拉近 + 节点列表）
+/// 5. 作为首进流程的皮肤步骤：FinishSelection 标记 isFirstEnterGame 完成并关闭整个选角面板
 /// </summary>
 public class PlayerStartPanelCS : UIPanelBase
 {
+    [Header("换装模特")]
+    [Tooltip("皮肤/部件实际套用到的展示角色（面板里的 NormalPlayer），留空自动在子物体里找 UnitPlayer")]
+    public UnitPlayer displayPlayer;
+
     [Header("皮肤列表")]
     [Tooltip("皮肤列表，留空自动加载 Resources/PlayerSkinCatalog")]
     public PlayerSkinCatalog skinCatalog;
@@ -69,6 +75,10 @@ public class PlayerStartPanelCS : UIPanelBase
     {
         EnsureRefs();
         HookButtons();
+        SetupDisplayPlayer();
+
+        // 换装模特的职业跟存档走（职业步骤选完进到这里时，武器外观要一致）
+        SyncDisplayCareer();
 
         if (items.Count == 0) Build();
         else RefreshSelection();
@@ -113,10 +123,21 @@ public class PlayerStartPanelCS : UIPanelBase
         if (uiPlayerPanel != null) uiPlayerPanel.Toggle();
     }
 
-    /// <summary>完成选择：关闭角色面板并关闭整个开始面板</summary>
+    /// <summary>完成选择：关闭整个选角面板、标记首进完成、生成（或同步）正式角色</summary>
     public void FinishSelection()
     {
+        FirstCharacterSelectCS selectRoot = GetComponentInParent<FirstCharacterSelectCS>();
+
+        // 先关面板：关闭时才会把捏好的外观写进存档，后面生成角色要读它
         Hide();
+        if (selectRoot != null) selectRoot.gameObject.SetActive(false);
+
+        // 首进流程的最后一步：标记已完成首进（选职业 + 捏皮肤都结束了）
+        PlayerDataCS data = PlayerDataCS.playerDataNow;
+        if (data != null) data.MarkEnteredGame();
+
+        // 首进时角色还没生成，这里按选好的存档生成；已经有角色就把皮肤 / 装备同步过去
+        SpawnOrSyncPlayer();
     }
 
     // ---------------- 皮肤列表 ----------------
@@ -196,6 +217,15 @@ public class PlayerStartPanelCS : UIPanelBase
 
         if (!apply || skin == null) return;
 
+        // 优先套到换装模特（NormalPlayer）并写存档——正式角色出生/同步时从存档读
+        UnitPlayer target = ResolveDisplayPlayer();
+        if (target != null)
+        {
+            skin.ApplyTo(target);
+            if (saveSelection) SaveSkinToProfile(skin.skinId);
+            return;
+        }
+
         if (playerBorn == null)
         {
             playerBorn = FindObjectOfType<PlayerBorn>();
@@ -220,6 +250,89 @@ public class PlayerStartPanelCS : UIPanelBase
     }
 
     // ---------------- 内部 ----------------
+
+    // 换装模特：检查器指定 > 子物体里的 UnitPlayer
+    UnitPlayer ResolveDisplayPlayer()
+    {
+        if (displayPlayer != null) return displayPlayer;
+        displayPlayer = GetComponentInChildren<UnitPlayer>(true);
+        return displayPlayer;
+    }
+
+    // 换装模特只用来展示：能把捏好的外观写进存档，但不加数值、不响应移动输入
+    void SetupDisplayPlayer()
+    {
+        UnitPlayer target = ResolveDisplayPlayer();
+        if (target == null) return;
+
+        PlayerEquipment equipment = target.GetComponent<PlayerEquipment>();
+        if (equipment == null) equipment = target.gameObject.AddComponent<PlayerEquipment>();
+        equipment.affectStats = false;
+
+        PlayerMoveCS mover = target.GetComponent<PlayerMoveCS>();
+        if (mover != null) mover.SetCanMove(false);
+
+        if (uiPlayerPanel != null) uiPlayerPanel.unitPlayer = target;
+    }
+
+    // 换装模特的职业跟存档一致（只切显示，不写档——存档在职业步骤已经写过了）
+    void SyncDisplayCareer()
+    {
+        UnitPlayer target = ResolveDisplayPlayer();
+        if (target == null) return;
+
+        PlayerCareer career = target.GetComponent<PlayerCareer>();
+        if (career == null) return;
+
+        PlayerDataCS data = PlayerDataCS.playerDataNow;
+        if (data == null || data.playerSaveDataNow == null) return;
+
+        PlayerSaveStore.Normalize(data.playerSaveDataNow);
+        string id = data.playerSaveDataNow.character.careerId;
+        if (!string.IsNullOrEmpty(id) && System.Enum.TryParse(id, out CareerType type) && career.CurrentType != type)
+        {
+            career.SwitchCareer(type, false);
+        }
+    }
+
+    // 正式角色还没生成就现在生成；已经生成了就把存档里的皮肤 / 装备同步过去
+    void SpawnOrSyncPlayer()
+    {
+        if (playerBorn == null) playerBorn = FindObjectOfType<PlayerBorn>();
+        if (playerBorn == null) return;
+
+        if (playerBorn.Player == null)
+        {
+            playerBorn.Born();
+            return;
+        }
+
+        PlayerDataCS data = PlayerDataCS.playerDataNow;
+        if (data != null && data.playerSaveDataNow != null)
+        {
+            PlayerSaveStore.Normalize(data.playerSaveDataNow);
+            string skinId = data.playerSaveDataNow.character.skinId;
+            if (!string.IsNullOrEmpty(skinId)) playerBorn.ApplySkin(skinId, false);
+        }
+
+        PlayerEquipment equipment = playerBorn.Player.GetComponent<PlayerEquipment>();
+        if (equipment != null) equipment.ApplySaved();
+    }
+
+    // 皮肤选择写进存档（与 PlayerBorn 读档逻辑一致）
+    static void SaveSkinToProfile(string skinId)
+    {
+        PlayerDataCS data = PlayerDataCS.playerDataNow;
+        if (data == null || data.playerSaveDataNow == null)
+        {
+            Debug.LogWarning("PlayerStartPanelCS : 还没有存档数据（PlayerDataCS 未初始化），皮肤只套用了显示");
+            return;
+        }
+
+        PlayerSaveStore.Normalize(data.playerSaveDataNow);
+        data.playerSaveDataNow.character.skinId = skinId;
+        data.SavePlayDataNow();
+    }
 
     void HookButtons()
     {
