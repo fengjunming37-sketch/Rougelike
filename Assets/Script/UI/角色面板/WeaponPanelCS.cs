@@ -8,7 +8,7 @@ using UnityEngine.UI;
 ///
 /// 流程：
 ///   1. CharacterHeroCS 上的装备位按钮被点击 → 调 ShowForSlot(UnitNodeType)
-///   2. 面板 Show，根据装备位类型从 EquipmentTable 取当前职业能穿的装备
+///   2. 面板 Show，根据装备位类型只加载背包（PlayerInventory）里拥有、且当前职业能穿的装备
 ///   3. 用 UIcol 池在 Content 下生成 WeaponItem 列表
 ///   4. 点击某件装备 → 玩家角色 PlayerEquipment.EquipItem(id) → 刷新显示
 ///
@@ -35,11 +35,14 @@ public class WeaponPanelCS : UIPanelBase
     public Button closeButton;
 
     [Header("过滤")]
+    [Tooltip("只列出背包里拥有的装备；取消勾选 = 列出装备表全部（没有的置灰，不能穿）")]
+    public bool onlyOwned = true;
+
     [Tooltip("只列出当前职业可穿戴的装备")]
     public bool filterByCareer = true;
 
-    [Tooltip("职业不符的装备是否以置灰形式列出（否则直接不显示）")]
-    public bool showUnusableAsDisabled = true;
+    [Tooltip("职业不符的装备是否以置灰形式列出；不勾选 = 不加载、不显示")]
+    public bool showUnusableAsDisabled = false;
 
     // 当前装备位类型（ weapons / helmet / armor / accessory ... ）
     UnitNodeType currentSlot = UnitNodeType.None;
@@ -60,6 +63,8 @@ public class WeaponPanelCS : UIPanelBase
 
     void OnDestroy()
     {
+        PlayerInventory.OnChanged -= HandleInventoryChanged;
+
         if (closeButton != null)
         {
             closeButton.onClick.RemoveListener(Hide);
@@ -115,12 +120,24 @@ public class WeaponPanelCS : UIPanelBase
 
     protected override void OnShow()
     {
+        // 同一个面板可能连续 Show（切装备位），先退订避免重复
+        PlayerInventory.OnChanged -= HandleInventoryChanged;
+        PlayerInventory.OnChanged += HandleInventoryChanged;
         RefreshList();
     }
 
     protected override void OnHide()
     {
+        PlayerInventory.OnChanged -= HandleInventoryChanged;
         ClearList();
+    }
+
+    // 面板开着时获得 / 失去装备：刷新列表
+    void HandleInventoryChanged(int itemId, int count)
+    {
+        EquipmentTable table = EquipmentTable.Instance;
+        EquipmentData item = table != null ? table.Get(itemId) : null;
+        if (item != null && item.slot == currentSlot) RefreshList();
     }
 
     // ---------------- 列表刷新 ----------------
@@ -145,14 +162,17 @@ public class WeaponPanelCS : UIPanelBase
         PlayerEquipment playerEquip = FindPlayerEquipment();
         CareerType career = GetCurrentCareer(playerEquip);
 
-        // 拉装备：当前槽位 + （可选）当前职业能穿的
+        // 拉装备：当前槽位 + 背包里有的 + （可选）当前职业能穿的
         for (int i = 0; i < table.items.Count; i++)
         {
             EquipmentData item = table.items[i];
             if (item == null) continue;
             if (item.slot != currentSlot) continue;
 
-            bool usable = !filterByCareer || item.IsUsableBy(career);
+            bool owned = PlayerInventory.Has(item.id);
+            if (onlyOwned && !owned) continue;
+
+            bool usable = owned && (!filterByCareer || item.IsUsableBy(career));
             if (!usable && !showUnusableAsDisabled) continue;
 
             WeaponItem entry = UIcol.Instance != null
@@ -193,7 +213,8 @@ public class WeaponPanelCS : UIPanelBase
             return;
         }
 
-        // 已穿着 → 脱下；未穿着 → 穿上
+        // 已穿着 → 脱下；未穿着 → 穿上。
+        // 穿脱成功会触发 OnEquipmentChanged，由 CharacterHeroCS 统一刷新图标和本列表
         if (playerEquip.IsEquipped(itemId))
         {
             playerEquip.UnequipItem(itemId);
@@ -202,8 +223,6 @@ public class WeaponPanelCS : UIPanelBase
         {
             playerEquip.EquipItem(itemId);
         }
-
-        RefreshList();
     }
 
     // ---------------- 玩家查询 ----------------
@@ -211,8 +230,7 @@ public class WeaponPanelCS : UIPanelBase
     static PlayerEquipment FindPlayerEquipment()
     {
         // 玩家是动态生成的（PlayerBorn），每次用时再找，不缓存
-        UnitPlayer player = FindObjectOfType<UnitPlayer>();
-        return player != null ? player.GetComponent<PlayerEquipment>() : null;
+        return PlayerEquipment.FindScenePlayer();
     }
 
     static CareerType GetCurrentCareer(PlayerEquipment equip)

@@ -6,17 +6,18 @@ using UnityEngine;
 /// <summary>
 /// 玩家存档（一个存档 = persistentDataPath 下的一个 json 文件）。
 ///
-/// 结构（version 2）：
+/// 结构（version 3）：
 ///   存档信息   PlayerName / lastLoginTime / saveFileName / isFirstEnterGame
-///   账号资产   gold / cards
+///   账号资产   gold / cards / inventory（背包：拥有的装备 ID + 数量）
 ///   角色       character { careerId 所选职业, skinId 皮肤, equipment[] 各节点的外观, equippedItems[] 穿着的装备 ID }
 ///
 /// version 1 的旧存档把 skinId / careerId 平铺在最外层，读取时由 PlayerSaveStore 自动迁移。
+/// version 2 没有 inventory，读取时把穿着的装备补进背包。
 /// </summary>
 [Serializable]
 public class PlayerSaveData
 {
-    public const int CurrentVersion = 2;
+    public const int CurrentVersion = 3;
 
     public int version = CurrentVersion;
 
@@ -32,6 +33,9 @@ public class PlayerSaveData
     public int gold;
     public List<CardCountData> cards = new List<CardCountData>();
 
+    [Tooltip("背包：拥有的装备（含正穿着的）。增删走 PlayerInventory")]
+    public List<ItemCountData> inventory = new List<ItemCountData>();
+
     // ---- 角色 ----
     public CharacterSaveData character = new CharacterSaveData();
 }
@@ -39,6 +43,15 @@ public class PlayerSaveData
 [Serializable]
 public class CardCountData
 {
+    public int id;
+    public int count;
+}
+
+/// <summary>背包里的一种装备：同 ID 的装备没有区别，只记数量</summary>
+[Serializable]
+public class ItemCountData
+{
+    [Tooltip("装备 ID（EquipmentTable）")]
     public int id;
     public int count;
 }
@@ -307,10 +320,12 @@ public static class PlayerSaveStore
         if (data == null) return;
 
         if (data.cards == null) data.cards = new List<CardCountData>();
+        if (data.inventory == null) data.inventory = new List<ItemCountData>();
         if (data.character == null) data.character = new CharacterSaveData();
         if (data.character.equipment == null) data.character.equipment = new List<EquipSlotData>();
         if (data.character.equippedItems == null) data.character.equippedItems = new List<int>();
         data.character.equipment.RemoveAll(e => e == null || string.IsNullOrEmpty(e.slot));
+        data.inventory.RemoveAll(e => e == null || e.count <= 0);
     }
 
     // version 1：skinId / careerId 平铺在最外层
@@ -342,6 +357,17 @@ public static class PlayerSaveStore
         if (!hasFirstEnterField)
         {
             data.isFirstEnterGame = data.character == null || string.IsNullOrEmpty(data.character.careerId);
+        }
+
+        // version 2 及更早没有背包：穿着的装备当作已拥有，各补 1 件
+        bool hasInventory = json.IndexOf("\"inventory\"", StringComparison.Ordinal) >= 0;
+        if (!hasInventory && data.character != null && data.character.equippedItems != null)
+        {
+            data.inventory = new List<ItemCountData>();
+            foreach (int id in new HashSet<int>(data.character.equippedItems))
+            {
+                data.inventory.Add(new ItemCountData { id = id, count = 1 });
+            }
         }
 
         data.version = PlayerSaveData.CurrentVersion;

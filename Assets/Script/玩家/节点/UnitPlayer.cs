@@ -267,6 +267,76 @@ public class UnitPlayer : MonoBehaviour
         get { return CollectValid(bodyNodes).Count; }
     }
 
+    // ---------------- 外观同步（UI 展示模特用） ----------------
+
+    struct LookPair
+    {
+        public SpriteRenderer from;
+        public SpriteRenderer to;
+    }
+
+    UnitPlayer lookSource;
+    readonly List<LookPair> lookPairs = new List<LookPair>();
+
+    /// <summary>
+    /// 把另一个角色的外观照搬过来：皮肤、衣服、武器、盾等所有部件的图和颜色。
+    /// 按节点路径一一对应，两边要用同一套骨架。只改有变化的部件，可以每帧调用。
+    /// </summary>
+    public void CopyLookFrom(UnitPlayer source)
+    {
+        if (source == null || source == this) return;
+
+        if (lookSource != source)
+        {
+            lookSource = source;
+            BuildLookPairs(source.transform, "");
+        }
+
+        for (int i = 0; i < lookPairs.Count; i++)
+        {
+            SpriteRenderer from = lookPairs[i].from;
+            SpriteRenderer to = lookPairs[i].to;
+            if (from == null || to == null) continue;
+
+            if (to.enabled != from.enabled) to.enabled = from.enabled;
+            if (to.sprite == from.sprite && to.color == from.color) continue;
+
+            // 登记过的节点走节点接口，节点数据一起更新
+            UnitNode node = GetNode(to.transform) ?? GetBodyNode(to.transform);
+            if (node != null)
+            {
+                node.SetSprite(from.sprite);
+                node.SetColor(from.color);
+            }
+            else
+            {
+                to.sprite = from.sprite;
+                to.color = from.color;
+            }
+        }
+    }
+
+    void BuildLookPairs(Transform parent, string parentPath)
+    {
+        if (parentPath.Length == 0) lookPairs.Clear();
+
+        for (int i = 0; i < parent.childCount; i++)
+        {
+            Transform child = parent.GetChild(i);
+            string path = parentPath.Length == 0 ? child.name : parentPath + "/" + child.name;
+
+            SpriteRenderer from = child.GetComponent<SpriteRenderer>();
+            if (from != null)
+            {
+                Transform match = transform.Find(path);
+                SpriteRenderer to = match != null ? match.GetComponent<SpriteRenderer>() : null;
+                if (to != null) lookPairs.Add(new LookPair { from = from, to = to });
+            }
+
+            BuildLookPairs(child, path);
+        }
+    }
+
     static List<UnitNode> CollectValid(List<UnitNode> source)
     {
         List<UnitNode> list = new List<UnitNode>();

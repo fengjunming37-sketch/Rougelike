@@ -6,13 +6,13 @@ using UnityEngine;
 ///
 /// 装备槽位 = UnitPlayer.unitNodes 里登记的换装节点（头发 / 上衣 / 鞋 / 袖套 / 背部 …）。
 /// 想让武器、盾也进存档，把 R_Weapon / L_Weapon / R_Shield / L_Shield 加进 unitNodes 即可；
-/// 没登记的节点不存，武器就完全跟着职业走。
+/// 没登记时武器 / 盾的外观 = 穿着的装备（equippedItems），没穿就用职业自带的。
 ///
 /// 存档里每个槽位记：槽位路径 + 部件表 ID（UnitPartTable）+ 颜色，
 /// 位置在 PlayerSaveData.character.equipment。
 ///
 /// 装备表（EquipmentTable）里的装备用 EquipItem / UnequipItem 穿脱：换外观 + 数值加成，
-/// 穿着的装备 ID 记在 PlayerSaveData.character.equippedItems。
+/// 穿着的装备 ID 记在 PlayerSaveData.character.equippedItems；只能穿背包（PlayerInventory）里有的。
 ///
 /// 开局顺序：职业先套自己的武器（PlayerCareer），再用存档里的装备覆盖（存档优先）。
 /// </summary>
@@ -75,14 +75,39 @@ public class PlayerEquipment : MonoBehaviour
         // 开局还原存档职业时不记：那时装备还没读回来，记了会把存档里的装备冲掉
         if (career != null && career.IsRestoring) return;
 
+        ApplyHandItems();   // 新职业刚套上自带武器，穿着的武器 / 盾能用的话再换回来
         Capture();
         RefreshStats();   // 换了职业，有的装备可能不再生效
     }
 
     // ---------------- 对外接口 ----------------
 
+    /// <summary>
+    /// 场景里真正的玩家（面板外的角色）身上的装备组件；角色还没生成时返回 null。
+    /// UI 面板里的展示模特也是 UnitPlayer，直接 FindObjectOfType 可能拿到模特，所以统一从这里取。
+    /// </summary>
+    public static PlayerEquipment FindScenePlayer()
+    {
+        PlayerBorn born = FindObjectOfType<PlayerBorn>();
+        if (born != null && born.Player != null) return born.Player.GetComponent<PlayerEquipment>();
+
+        foreach (PlayerEquipment candidate in FindObjectsOfType<PlayerEquipment>())
+        {
+            if (candidate.GetComponentInParent<Canvas>() == null) return candidate;
+        }
+        return null;
+    }
+
     /// <summary>把存档里的装备穿到角色身上；返回实际换了几个槽位</summary>
     public int ApplySaved()
+    {
+        int applied = ApplySavedNodes() + ApplyHandItems();
+        if (logApply) Debug.Log($"{name} : 已从存档穿上 {applied} 件装备", this);
+        return applied;
+    }
+
+    // 登记在 unitNodes 里的节点：按存档里记的部件还原
+    int ApplySavedNodes()
     {
         CharacterSaveData save = GetCharacterSave();
         if (save == null || save.equipment == null || save.equipment.Count == 0) return 0;
@@ -125,7 +150,6 @@ public class PlayerEquipment : MonoBehaviour
             }
         }
 
-        if (logApply) Debug.Log($"{name} : 已从存档穿上 {applied} 件装备", this);
         return applied;
     }
 
@@ -222,7 +246,7 @@ public class PlayerEquipment : MonoBehaviour
 
     /// <summary>
     /// 穿上装备表里的一件装备：换外观、加数值、记进存档（save = 同时写盘）。
-    /// 同一个装备位已经穿着别的装备时先替换掉。职业不符或 ID 不存在返回 false。
+    /// 同一个装备位已经穿着别的装备时先替换掉。职业不符、背包里没有或 ID 不存在返回 false。
     /// </summary>
     public bool EquipItem(int itemId, bool save = true)
     {
@@ -243,6 +267,12 @@ public class PlayerEquipment : MonoBehaviour
         CharacterSaveData data = GetCharacterSave();
         if (data == null) return false;
 
+        if (!PlayerInventory.Has(itemId))
+        {
+            Debug.LogWarning($"{name} : 背包里没有「{item.displayName}」", this);
+            return false;
+        }
+
         // 同装备位只留一件
         if (item.slot != UnitNodeType.None)
         {
@@ -262,11 +292,18 @@ public class PlayerEquipment : MonoBehaviour
         return true;
     }
 
-    /// <summary>脱下一件装备：去掉数值加成（外观保持，想换回别的图用换装界面或再穿一件）</summary>
+    /// <summary>
+    /// 脱下一件装备：去掉数值加成。武器 / 盾换回职业自带的；
+    /// 其它部位外观保持，想换回别的图用换装界面或再穿一件。
+    /// </summary>
     public bool UnequipItem(int itemId, bool save = true)
     {
         CharacterSaveData data = GetCharacterSave();
         if (data == null || !data.equippedItems.Remove(itemId)) return false;
+
+        EquipmentTable table = EquipmentTable.Instance;
+        EquipmentData item = table != null ? table.Get(itemId) : null;
+        if (item != null && IsHandType(item.slot)) RestoreHandLook(item.slot);
 
         RefreshStats();
 
@@ -295,7 +332,12 @@ public class PlayerEquipment : MonoBehaviour
     public void RefreshStats()
     {
         PlayerManagerCS manager = PlayerManagerCS.Instance;
-        if (manager == null) return;   // 没有玩家状态终端的场景（大厅等）：下次有的时候再加
+        if (manager == null)
+        {
+            // 没有玩家状态终端的场景（大厅等）：数值下次有的时候再加，但穿着变了要通知 UI
+            OnEquipmentChanged?.Invoke();
+            return;
+        }
         if (!affectStats)
         {
             appliedStats = GetTotalStats();    // 展示模特不影响数值，但记录当前装备避免恢复后重复加
@@ -346,12 +388,69 @@ public class PlayerEquipment : MonoBehaviour
                 found = true;
             }
 
+            // 武器 / 盾没登记在 unitNodes 里：直接换手上的图
+            if (!found && IsHandType(part.nodeType)) found = SetHandSprite(part.nodeType, sprite);
+
             if (!found)
             {
                 Debug.LogWarning($"{name} : 装备「{item.displayName}」要穿到「{UnitNodeTypeUtil.GetDisplayName(part.nodeType)}」节点，" +
                                  "但玩家的 unitNodes 里没有这种类型的节点", this);
             }
         }
+    }
+
+    // ---------------- 武器 / 盾（手上的东西） ----------------
+
+    static bool IsHandType(UnitNodeType type)
+    {
+        return type == UnitNodeType.Weapon || type == UnitNodeType.Shield;
+    }
+
+    // 穿着的武器 / 盾换到手上；没穿（或当前职业不能用）的保持职业自带的。返回换了几件
+    int ApplyHandItems()
+    {
+        CharacterSaveData data = GetCharacterSave();
+        EquipmentTable table = EquipmentTable.Instance;
+        if (data == null || table == null) return 0;
+
+        int applied = 0;
+        for (int i = 0; i < data.equippedItems.Count; i++)
+        {
+            EquipmentData item = table.Get(data.equippedItems[i]);
+            if (item == null || !IsHandType(item.slot) || !CanEquip(item)) continue;
+
+            ApplyItemLook(item);
+            applied++;
+        }
+        return applied;
+    }
+
+    // 脱下武器 / 盾后换回职业自带的
+    void RestoreHandLook(UnitNodeType type)
+    {
+        if (career == null || career.Current == null) return;
+
+        CareerWeaponLoadout loadout = career.Current.weapons;
+        if (loadout == null || !loadout.applyOnEnter) return;
+
+        SetHandSprite(type, type == UnitNodeType.Weapon ? loadout.rightWeapon : loadout.leftShield);
+    }
+
+    // 武器拿右手、盾拿左手（和职业自带的一致）
+    bool SetHandSprite(UnitNodeType type, Sprite sprite)
+    {
+        string nodeName = type == UnitNodeType.Weapon ? "R_Weapon" : "L_Shield";
+
+        foreach (SpriteRenderer sr in GetComponentsInChildren<SpriteRenderer>(true))
+        {
+            if (sr.name != nodeName) continue;
+
+            UnitNode node = unitPlayer != null ? unitPlayer.GetNode(sr.transform) : null;
+            if (node != null) node.SetSprite(sprite);
+            else sr.sprite = sprite;
+            return true;
+        }
+        return false;
     }
 
     static void WriteSave()
