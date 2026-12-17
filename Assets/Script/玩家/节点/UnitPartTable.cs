@@ -31,6 +31,7 @@ public class UnitPartTable : ScriptableObject
     private Dictionary<string, Entry> byPath;
     private Dictionary<string, List<Entry>> byName;
     private Dictionary<int, Sprite> spriteCache;
+    private Dictionary<int, Sprite[]> sheetCache;
 
     private static UnitPartTable instance;
 
@@ -61,6 +62,7 @@ public class UnitPartTable : ScriptableObject
         byPath = new Dictionary<string, Entry>(entries.Count);
         byName = new Dictionary<string, List<Entry>>(entries.Count);
         spriteCache = new Dictionary<int, Sprite>(entries.Count);
+        sheetCache = new Dictionary<int, Sprite[]>();
 
         for (int i = 0; i < entries.Count; i++)
         {
@@ -140,6 +142,42 @@ public class UnitPartTable : ScriptableObject
 
         spriteCache[e.id] = sprite;
         return sprite;
+    }
+
+    /// <summary>
+    /// 按数字 ID 取穿到某种节点上的 Sprite。
+    /// 护甲图大多是一张图切成 Body / Left / Right 三块，护甲取 Body，左右肩甲取 Left / Right；
+    /// 这张图里没有对应的块返回 null。没切块的图和其它节点类型等同 GetSprite(id)。
+    /// </summary>
+    public Sprite GetSprite(int id, UnitNodeType nodeType)
+    {
+        string block;
+        switch (nodeType)
+        {
+            case UnitNodeType.Armor: block = "Body"; break;
+            case UnitNodeType.ShoulderLeft: block = "Left"; break;
+            case UnitNodeType.ShoulderRight: block = "Right"; break;
+            default: return GetSprite(id);
+        }
+
+        Entry e = GetEntry(id);
+        if (e == null || string.IsNullOrEmpty(e.path)) return null;
+        if (sheetCache == null) sheetCache = new Dictionary<int, Sprite[]>();
+
+        Sprite[] sheet;
+        if (!sheetCache.TryGetValue(id, out sheet))
+        {
+            sheet = Resources.LoadAll<Sprite>(e.path);
+            sheetCache[id] = sheet;
+        }
+
+        for (int i = 0; i < sheet.Length; i++)
+        {
+            if (sheet[i].name == block) return sheet[i];
+        }
+
+        // 没切块的单图：Sprite 名就是文件名
+        return sheet.Length == 1 && sheet[0].name == e.name ? sheet[0] : null;
     }
 
     /// <summary>取某个分类下的所有条目。</summary>

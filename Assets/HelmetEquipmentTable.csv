@@ -1,0 +1,142 @@
+﻿装备ID,类别,名称,最大生命,攻击力,防御力,部位,Resources路径
+9000,ChosunSet,ChosunSet 001,5,0,2,头盔,UnitParts/Helmet/ChosunSet/Helmet_001
+9001,ChosunSet,ChosunSet 002,5,0,2,头盔,UnitParts/Helmet/ChosunSet/Helmet_002
+9002,ChosunSet,ChosunSet 003,5,0,2,头盔,UnitParts/Helmet/ChosunSet/Helmet_003
+9003,ChosunSet,ChosunSet 004,5,0,2,头盔,UnitParts/Helmet/ChosunSet/Helmet_004
+9004,ChosunSet,ChosunSet 005,5,0,2,头盔,UnitParts/Helmet/ChosunSet/Helmet_005
+9005,ChosunSet,ChosunSet 006,5,0,2,头盔,UnitParts/Helmet/ChosunSet/Helmet_006
+9006,ChosunSet,ChosunSet 007,5,0,2,头盔,UnitParts/Helmet/ChosunSet/Helmet_007
+9007,ChosunSet,ChosunSet 008,5,0,2,头盔,UnitParts/Helmet/ChosunSet/Helmet_008
+9008,ChosunSet,ChosunSet 009,5,0,2,头盔,UnitParts/Helmet/ChosunSet/Helmet_009
+9009,ChosunSet,ChosunSet 010,5,0,2,头盔,UnitParts/Helmet/ChosunSet/Helmet_010
+9010,ChosunSet,ChosunSet 011,5,0,2,头盔,UnitParts/Helmet/ChosunSet/Helmet_011
+9011,ChosunSet,ChosunSet 012,5,0,2,头盔,UnitParts/Helmet/ChosunSet/Helmet_012
+9012,Elf,Elf 01,5,0,2,头盔,UnitParts/Helmet/Elf/Elf_Helmet_01
+9013,Elf,Elf 02,5,0,2,头盔,UnitParts/Helmet/Elf/Elf_Helmet_02
+9014,Elf,Elf 03,5,0,2,头盔,UnitParts/Helmet/Elf/Elf_Helmet_03
+9015,Elf,Elf 04,5,0,2,头盔,UnitParts/Helmet/Elf/Elf_Helmet_04
+9016,Elf,Elf 05,5,0,2,头盔,UnitParts/Helmet/Elf/Elf_Helmet_05
+9017,Elf,Elf 06,5,0,2,头盔,UnitParts/Helmet/Elf/Elf_Helmet_06
+9018,Elf,Elf 07,5,0,2,头盔,UnitParts/Helmet/Elf/Elf_Helmet_07
+9019,Elf,Elf 08,5,0,2,头盔,UnitParts/Helmet/Elf/Elf_Helmet_08
+9020,Elf,Elf 09,5,0,2,头盔,UnitParts/Helmet/Elf/Elf_Helmet_09
+9021,Elf,Elf 10,5,0,2,头盔,UnitParts/Helmet/Elf/Elf_Helmet_10
+9022,Elf,Elf 11,5,0,2,头盔,UnitParts/Helmet/Elf/Elf_Helmet_11
+9023,Elf,Elf 12,5,0,2,头盔,UnitParts/Helmet/Elf/Elf_Helmet_12
+9024,Elf,Elf 13,5,0,2,头盔,UnitParts/Helmet/Elf/Elf_Helmet_13
+9025,Elf,Elf 14,5,0,2,头盔,UnitParts/Helmet/Elf/Elf_Helmet_14
+9026,Elf,Elf 15,5,0,2,头盔,UnitParts/Helmet/Elf/Elf_Helmet_15
+9027,Elf,Elf 16,5,0,2,头盔,UnitParts/Helmet/Elf/Elf_Helmet_16
+9028,Elf,Elf 17,5,0,2,头盔,UnitParts/Helmet/Elf/Elf_Helmet_17
+9029,Elf,Elf 18,5,0,2,头盔,UnitParts/Helmet/Elf/Elf_Helmet_18
+9030,Elf,Elf 19,5,0,2,头盔,UnitParts/Helmet/Elf/Elf_Helmet_19
+9031,Elf,Elf 20,5,0,2,头盔,UnitParts/Helmet/Elf/Elf_Helmet_20
+9032,Legacy,Legacy F SR,5,0,2,头盔,UnitParts/Helmet/Legacy/F_SR_Helmet
+9033,Legacy,Legacy 1,5,0,2,头盔,UnitParts/Helmet/Legacy/Helmet_1
+9034,Legacy,Legacy 2,5,0,2,头盔,UnitParts/Helmet/Legacy/Helmet_2
+9035,Legacy,Legacy 3,5,0,2,头盔,UnitParts/Helmet/Legacy/Helmet_3
+9036,Legacy,Legacy 4,5,0,2,头盔,UnitParts/Helmet/Legacy/Helmet_4
+9037,Legacy,Legacy 5,5,0,2,头盔,UnitParts/Helmet/Legacy/Helmet_5
+9038,Legacy,Legacy 6,5,0,2,头盔,UnitParts/Helmet/Legacy/Helmet_6
+9039,Legacy,Legacy 7,5,0,2,头盔,UnitParts/Helmet/Legacy/Helmet_7
+9040,Legacy,Legacy 8,5,0,2,头盔,UnitParts/Helmet/Legacy/Helmet_8
+9041,Legacy,Legacy 9,5,0,2,头盔,UnitParts/Helmet/Legacy/Helmet_9
+9042,MS_Orc,MS_Orc 02,5,0,2,头盔,UnitParts/Helmet/MS_Orc/Orc_Helmet_02
+9043,MS_Orc,MS_Orc 03,5,0,2,头盔,UnitParts/Helmet/MS_Orc/Orc_Helmet_03
+9044,MS_Orc,MS_Orc 04,5,0,2,头盔,UnitParts/Helmet/MS_Orc/Orc_Helmet_04
+9045,MS_Orc,MS_Orc 05,5,0,2,头盔,UnitParts/Helmet/MS_Orc/Orc_Helmet_05
+9046,MS_Orc,MS_Orc 06,5,0,2,头盔,UnitParts/Helmet/MS_Orc/Orc_Helmet_06
+9047,ModernPackVer1,ModernPackVer1 m01,5,0,2,头盔,UnitParts/Helmet/ModernPackVer1/Helmet_m01
+9048,ModernPackVer1,ModernPackVer1 m01 black,5,0,2,头盔,UnitParts/Helmet/ModernPackVer1/Helmet_m01_black
+9049,ModernPackVer1,ModernPackVer1 m01 blonde,5,0,2,头盔,UnitParts/Helmet/ModernPackVer1/Helmet_m01_blonde
+9050,ModernPackVer1,ModernPackVer1 m01 brown,5,0,2,头盔,UnitParts/Helmet/ModernPackVer1/Helmet_m01_brown
+9051,ModernPackVer1,ModernPackVer1 m01 color,5,0,2,头盔,UnitParts/Helmet/ModernPackVer1/Helmet_m01_color
+9052,ModernPackVer1,ModernPackVer1 m02,5,0,2,头盔,UnitParts/Helmet/ModernPackVer1/Helmet_m02
+9053,ModernPackVer1,ModernPackVer1 m02 black,5,0,2,头盔,UnitParts/Helmet/ModernPackVer1/Helmet_m02_black
+9054,ModernPackVer1,ModernPackVer1 m02 blonde,5,0,2,头盔,UnitParts/Helmet/ModernPackVer1/Helmet_m02_blonde
+9055,ModernPackVer1,ModernPackVer1 m02 brown,5,0,2,头盔,UnitParts/Helmet/ModernPackVer1/Helmet_m02_brown
+9056,ModernPackVer1,ModernPackVer1 m02 color,5,0,2,头盔,UnitParts/Helmet/ModernPackVer1/Helmet_m02_color
+9057,ModernPackVer1,ModernPackVer1 m03,5,0,2,头盔,UnitParts/Helmet/ModernPackVer1/Helmet_m03
+9058,ModernPackVer1,ModernPackVer1 m03 black,5,0,2,头盔,UnitParts/Helmet/ModernPackVer1/Helmet_m03_black
+9059,ModernPackVer1,ModernPackVer1 m03 blonde,5,0,2,头盔,UnitParts/Helmet/ModernPackVer1/Helmet_m03_blonde
+9060,ModernPackVer1,ModernPackVer1 m03 brown,5,0,2,头盔,UnitParts/Helmet/ModernPackVer1/Helmet_m03_brown
+9061,ModernPackVer1,ModernPackVer1 m03 color,5,0,2,头盔,UnitParts/Helmet/ModernPackVer1/Helmet_m03_color
+9062,ModernPackVer1,ModernPackVer1 m04,5,0,2,头盔,UnitParts/Helmet/ModernPackVer1/Helmet_m04
+9063,ModernPackVer1,ModernPackVer1 m04 black,5,0,2,头盔,UnitParts/Helmet/ModernPackVer1/Helmet_m04_black
+9064,ModernPackVer1,ModernPackVer1 m04 blonde,5,0,2,头盔,UnitParts/Helmet/ModernPackVer1/Helmet_m04_blonde
+9065,ModernPackVer1,ModernPackVer1 m04 brown,5,0,2,头盔,UnitParts/Helmet/ModernPackVer1/Helmet_m04_brown
+9066,ModernPackVer1,ModernPackVer1 m04 color,5,0,2,头盔,UnitParts/Helmet/ModernPackVer1/Helmet_m04_color
+9067,ModernPackVer1,ModernPackVer1 m05,5,0,2,头盔,UnitParts/Helmet/ModernPackVer1/Helmet_m05
+9068,ModernPackVer1,ModernPackVer1 m05 black,5,0,2,头盔,UnitParts/Helmet/ModernPackVer1/Helmet_m05_black
+9069,ModernPackVer1,ModernPackVer1 m05 blonde,5,0,2,头盔,UnitParts/Helmet/ModernPackVer1/Helmet_m05_blonde
+9070,ModernPackVer1,ModernPackVer1 m05 brown,5,0,2,头盔,UnitParts/Helmet/ModernPackVer1/Helmet_m05_brown
+9071,ModernPackVer1,ModernPackVer1 m05 color,5,0,2,头盔,UnitParts/Helmet/ModernPackVer1/Helmet_m05_color
+9072,ModernPackVer1,ModernPackVer1 m06,5,0,2,头盔,UnitParts/Helmet/ModernPackVer1/Helmet_m06
+9073,ModernPackVer1,ModernPackVer1 m06 black,5,0,2,头盔,UnitParts/Helmet/ModernPackVer1/Helmet_m06_black
+9074,ModernPackVer1,ModernPackVer1 m06 blonde,5,0,2,头盔,UnitParts/Helmet/ModernPackVer1/Helmet_m06_blonde
+9075,ModernPackVer1,ModernPackVer1 m06 brown,5,0,2,头盔,UnitParts/Helmet/ModernPackVer1/Helmet_m06_brown
+9076,ModernPackVer1,ModernPackVer1 m06 color,5,0,2,头盔,UnitParts/Helmet/ModernPackVer1/Helmet_m06_color
+9077,ModernPackVer1,ModernPackVer1 m07,5,0,2,头盔,UnitParts/Helmet/ModernPackVer1/Helmet_m07
+9078,ModernPackVer1,ModernPackVer1 m07 black,5,0,2,头盔,UnitParts/Helmet/ModernPackVer1/Helmet_m07_black
+9079,ModernPackVer1,ModernPackVer1 m07 blonde,5,0,2,头盔,UnitParts/Helmet/ModernPackVer1/Helmet_m07_blonde
+9080,ModernPackVer1,ModernPackVer1 m07 brown,5,0,2,头盔,UnitParts/Helmet/ModernPackVer1/Helmet_m07_brown
+9081,ModernPackVer1,ModernPackVer1 m07 color,5,0,2,头盔,UnitParts/Helmet/ModernPackVer1/Helmet_m07_color
+9082,ModernPackVer1,ModernPackVer1 m08,5,0,2,头盔,UnitParts/Helmet/ModernPackVer1/Helmet_m08
+9083,ModernPackVer1,ModernPackVer1 m08 black,5,0,2,头盔,UnitParts/Helmet/ModernPackVer1/Helmet_m08_black
+9084,ModernPackVer1,ModernPackVer1 m08 blonde,5,0,2,头盔,UnitParts/Helmet/ModernPackVer1/Helmet_m08_blonde
+9085,ModernPackVer1,ModernPackVer1 m08 brown,5,0,2,头盔,UnitParts/Helmet/ModernPackVer1/Helmet_m08_brown
+9086,ModernPackVer1,ModernPackVer1 m08 color,5,0,2,头盔,UnitParts/Helmet/ModernPackVer1/Helmet_m08_color
+9087,ModernPackVer1,ModernPackVer1 m09,5,0,2,头盔,UnitParts/Helmet/ModernPackVer1/Helmet_m09
+9088,ModernPackVer1,ModernPackVer1 m09 black,5,0,2,头盔,UnitParts/Helmet/ModernPackVer1/Helmet_m09_black
+9089,ModernPackVer1,ModernPackVer1 m09 blonde,5,0,2,头盔,UnitParts/Helmet/ModernPackVer1/Helmet_m09_blonde
+9090,ModernPackVer1,ModernPackVer1 m09 brown,5,0,2,头盔,UnitParts/Helmet/ModernPackVer1/Helmet_m09_brown
+9091,ModernPackVer1,ModernPackVer1 m09 color,5,0,2,头盔,UnitParts/Helmet/ModernPackVer1/Helmet_m09_color
+9092,ModernPackVer1,ModernPackVer1 m10,5,0,2,头盔,UnitParts/Helmet/ModernPackVer1/Helmet_m10
+9093,ModernPackVer1,ModernPackVer1 m10 black,5,0,2,头盔,UnitParts/Helmet/ModernPackVer1/Helmet_m10_black
+9094,ModernPackVer1,ModernPackVer1 m10 blonde,5,0,2,头盔,UnitParts/Helmet/ModernPackVer1/Helmet_m10_blonde
+9095,ModernPackVer1,ModernPackVer1 m10 brown,5,0,2,头盔,UnitParts/Helmet/ModernPackVer1/Helmet_m10_brown
+9096,ModernPackVer1,ModernPackVer1 m10 color,5,0,2,头盔,UnitParts/Helmet/ModernPackVer1/Helmet_m10_color
+9097,ModernPackVer1,ModernPackVer1 m11,5,0,2,头盔,UnitParts/Helmet/ModernPackVer1/Helmet_m11
+9098,ModernPackVer1,ModernPackVer1 m11 black,5,0,2,头盔,UnitParts/Helmet/ModernPackVer1/Helmet_m11_black
+9099,ModernPackVer1,ModernPackVer1 m11 blonde,5,0,2,头盔,UnitParts/Helmet/ModernPackVer1/Helmet_m11_blonde
+9100,ModernPackVer1,ModernPackVer1 m11 brown,5,0,2,头盔,UnitParts/Helmet/ModernPackVer1/Helmet_m11_brown
+9101,ModernPackVer1,ModernPackVer1 m11 color,5,0,2,头盔,UnitParts/Helmet/ModernPackVer1/Helmet_m11_color
+9102,PaladinSet,PaladinSet 01,5,0,2,头盔,UnitParts/Helmet/PaladinSet/Helmet_01
+9103,PaladinSet,PaladinSet 02,5,0,2,头盔,UnitParts/Helmet/PaladinSet/Helmet_02
+9104,PaladinSet,PaladinSet 03,5,0,2,头盔,UnitParts/Helmet/PaladinSet/Helmet_03
+9105,PaladinSet,PaladinSet 04,5,0,2,头盔,UnitParts/Helmet/PaladinSet/Helmet_04
+9106,RetroHeroes,RetroHeroes Archer 1,5,0,2,头盔,UnitParts/Helmet/RetroHeroes/Helmet_Archer_1
+9107,RetroHeroes,RetroHeroes Archer 2,5,0,2,头盔,UnitParts/Helmet/RetroHeroes/Helmet_Archer_2
+9108,RetroHeroes,RetroHeroes Healer 1,5,0,2,头盔,UnitParts/Helmet/RetroHeroes/Helmet_Healer_1
+9109,RetroHeroes,RetroHeroes Healer 2,5,0,2,头盔,UnitParts/Helmet/RetroHeroes/Helmet_Healer_2
+9110,RetroHeroes,RetroHeroes Knight 1,5,0,2,头盔,UnitParts/Helmet/RetroHeroes/Helmet_Knight_1
+9111,RetroHeroes,RetroHeroes Knight 2,5,0,2,头盔,UnitParts/Helmet/RetroHeroes/Helmet_Knight_2
+9112,RetroHeroes,RetroHeroes Rogue 1,5,0,2,头盔,UnitParts/Helmet/RetroHeroes/Helmet_Rogue_1
+9113,RetroHeroes,RetroHeroes Rogue 2,5,0,2,头盔,UnitParts/Helmet/RetroHeroes/Helmet_Rogue_2
+9114,RetroHeroes,RetroHeroes Sorcerer,5,0,2,头盔,UnitParts/Helmet/RetroHeroes/Helmet_Sorcerer
+9115,RetroHeroes,RetroHeroes Sorceress,5,0,2,头盔,UnitParts/Helmet/RetroHeroes/Helmet_Sorceress
+9116,Undead,Undead 01,5,0,2,头盔,UnitParts/Helmet/Undead/Undead_Helmet_01
+9117,Undead,Undead 02,5,0,2,头盔,UnitParts/Helmet/Undead/Undead_Helmet_02
+9118,Undead,Undead 03,5,0,2,头盔,UnitParts/Helmet/Undead/Undead_Helmet_03
+9119,Undead,Undead 04,5,0,2,头盔,UnitParts/Helmet/Undead/Undead_Helmet_04
+9120,Undead,Undead 05,5,0,2,头盔,UnitParts/Helmet/Undead/Undead_Helmet_05
+9121,Undead,Undead 06,5,0,2,头盔,UnitParts/Helmet/Undead/Undead_Helmet_06
+9122,Undead,Undead 07,5,0,2,头盔,UnitParts/Helmet/Undead/Undead_Helmet_07
+9123,Ver121,Ver121 1,5,0,2,头盔,UnitParts/Helmet/Ver121/Normal_Helmet1
+9124,Ver121,Ver121 2,5,0,2,头盔,UnitParts/Helmet/Ver121/Normal_Helmet2
+9125,Ver121,Ver121 3,5,0,2,头盔,UnitParts/Helmet/Ver121/Normal_Helmet3
+9126,Ver300,Ver300 01,5,0,2,头盔,UnitParts/Helmet/Ver300/New_Helmet_01
+9127,Ver300,Ver300 02,5,0,2,头盔,UnitParts/Helmet/Ver300/New_Helmet_02
+9128,Ver300,Ver300 03,5,0,2,头盔,UnitParts/Helmet/Ver300/New_Helmet_03
+9129,Ver300,Ver300 04,5,0,2,头盔,UnitParts/Helmet/Ver300/New_Helmet_04
+9130,Ver300,Ver300 05,5,0,2,头盔,UnitParts/Helmet/Ver300/New_Helmet_05
+9131,Ver300,Ver300 06,5,0,2,头盔,UnitParts/Helmet/Ver300/New_Helmet_06
+9132,Ver300,Ver300 07,5,0,2,头盔,UnitParts/Helmet/Ver300/New_Helmet_07
+9133,Ver300,Ver300 08,5,0,2,头盔,UnitParts/Helmet/Ver300/New_Helmet_08
+9134,Ver300,Ver300 09,5,0,2,头盔,UnitParts/Helmet/Ver300/New_Helmet_09
+9135,Ver300,Ver300 10,5,0,2,头盔,UnitParts/Helmet/Ver300/New_Helmet_10
+9136,CareerSet,CareerSet Mage 01,5,0,2,头盔,UnitParts/Helmet/CareerSet/Helmet_Mage_01
+9137,CareerSet,CareerSet Ranger 01,5,0,2,头盔,UnitParts/Helmet/CareerSet/Helmet_Ranger_01
+9138,CareerSet,CareerSet Samurai 01,5,0,2,头盔,UnitParts/Helmet/CareerSet/Helmet_Samurai_01
+9139,CareerSet,CareerSet Summoner 01,5,0,2,头盔,UnitParts/Helmet/CareerSet/Helmet_Summoner_01
+9140,CareerSet,CareerSet Warrior 01,5,0,2,头盔,UnitParts/Helmet/CareerSet/Helmet_Warrior_01

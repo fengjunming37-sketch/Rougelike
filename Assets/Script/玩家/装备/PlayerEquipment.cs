@@ -7,6 +7,7 @@ using UnityEngine;
 /// 装备槽位 = UnitPlayer.unitNodes 里登记的换装节点（头发 / 上衣 / 鞋 / 袖套 / 背部 …）。
 /// 想让武器、盾也进存档，把 R_Weapon / L_Weapon / R_Shield / L_Shield 加进 unitNodes 即可；
 /// 没登记时武器 / 盾的外观 = 穿着的装备（equippedItems），没穿就用职业自带的。
+/// 头盔 / 护甲同理：穿在头发 / 衣服外面的头盔、护甲、肩甲节点上，外观只看 equippedItems，没穿就是空的。
 ///
 /// 存档里每个槽位记：槽位路径 + 部件表 ID（UnitPartTable）+ 颜色，
 /// 位置在 PlayerSaveData.character.equipment。
@@ -75,7 +76,7 @@ public class PlayerEquipment : MonoBehaviour
         // 开局还原存档职业时不记：那时装备还没读回来，记了会把存档里的装备冲掉
         if (career != null && career.IsRestoring) return;
 
-        ApplyHandItems();   // 新职业刚套上自带武器，穿着的武器 / 盾能用的话再换回来
+        ApplyOverlayItems();   // 新职业刚套上自带武器，穿着的武器 / 盾 / 头盔 / 护甲能用的话再换回来
         Capture();
         RefreshStats();   // 换了职业，有的装备可能不再生效
     }
@@ -101,7 +102,7 @@ public class PlayerEquipment : MonoBehaviour
     /// <summary>把存档里的装备穿到角色身上；返回实际换了几个槽位</summary>
     public int ApplySaved()
     {
-        int applied = ApplySavedNodes() + ApplyHandItems();
+        int applied = ApplySavedNodes() + ApplyOverlayItems();
         if (logApply) Debug.Log($"{name} : 已从存档穿上 {applied} 件装备", this);
         return applied;
     }
@@ -293,7 +294,7 @@ public class PlayerEquipment : MonoBehaviour
     }
 
     /// <summary>
-    /// 脱下一件装备：去掉数值加成。武器 / 盾换回职业自带的；
+    /// 脱下一件装备：去掉数值加成。武器 / 盾换回职业自带的，头盔 / 护甲清空；
     /// 其它部位外观保持，想换回别的图用换装界面或再穿一件。
     /// </summary>
     public bool UnequipItem(int itemId, bool save = true)
@@ -303,7 +304,8 @@ public class PlayerEquipment : MonoBehaviour
 
         EquipmentTable table = EquipmentTable.Instance;
         EquipmentData item = table != null ? table.Get(itemId) : null;
-        if (item != null && IsHandType(item.slot)) RestoreHandLook(item.slot);
+        if (item != null && IsWearType(item.slot)) ClearWearLook(item.slot);
+        else if (item != null && IsHandType(item.slot)) RestoreHandLook(item.slot);
 
         RefreshStats();
 
@@ -369,12 +371,16 @@ public class PlayerEquipment : MonoBehaviour
 
         List<UnitNode> nodes = unitPlayer.GetValidNodes();
 
+        // 不是每件护甲都有胸甲和两边肩甲，先清掉上一件留下的
+        if (IsWearType(item.slot)) ClearWearLook(item.slot);
+        if (item.slot == UnitNodeType.Helmet) SetHairVisible(!item.hideHair);
+
         for (int p = 0; p < item.parts.Count; p++)
         {
             EquipPart part = item.parts[p];
             if (part == null || part.partId <= 0) continue;
 
-            Sprite sprite = partTable.GetSprite(part.partId);
+            Sprite sprite = partTable.GetSprite(part.partId, part.nodeType);
             if (sprite == null) continue;
 
             bool found = false;
@@ -388,8 +394,8 @@ public class PlayerEquipment : MonoBehaviour
                 found = true;
             }
 
-            // 武器 / 盾没登记在 unitNodes 里：直接换手上的图
-            if (!found && IsHandType(part.nodeType)) found = SetHandSprite(part.nodeType, sprite);
+            // 武器 / 盾 / 头盔 / 护甲没登记在 unitNodes 里：直接换对应渲染器上的图
+            if (!found) found = SetOverlaySprite(part.nodeType, sprite);
 
             if (!found)
             {
@@ -399,25 +405,35 @@ public class PlayerEquipment : MonoBehaviour
         }
     }
 
-    // ---------------- 武器 / 盾（手上的东西） ----------------
+    // ---------------- 武器 / 盾 / 头盔 / 护甲（不在 unitNodes 里的部位） ----------------
 
     static bool IsHandType(UnitNodeType type)
     {
         return type == UnitNodeType.Weapon || type == UnitNodeType.Shield;
     }
 
-    // 穿着的武器 / 盾换到手上；没穿（或当前职业不能用）的保持职业自带的。返回换了几件
-    int ApplyHandItems()
+    // 穿在头发 / 衣服外面的装备位：没穿时对应节点是空的
+    static bool IsWearType(UnitNodeType type)
+    {
+        return type == UnitNodeType.Helmet || type == UnitNodeType.Armor;
+    }
+
+    // 穿着的武器 / 盾 / 头盔 / 护甲换到身上；没穿（或当前职业不能用）的武器和盾保持职业自带的，头盔和护甲清空。返回换了几件
+    int ApplyOverlayItems()
     {
         CharacterSaveData data = GetCharacterSave();
         EquipmentTable table = EquipmentTable.Instance;
         if (data == null || table == null) return 0;
 
+        ClearWearLook(UnitNodeType.Helmet);
+        ClearWearLook(UnitNodeType.Armor);
+
         int applied = 0;
         for (int i = 0; i < data.equippedItems.Count; i++)
         {
             EquipmentData item = table.Get(data.equippedItems[i]);
-            if (item == null || !IsHandType(item.slot) || !CanEquip(item)) continue;
+            if (item == null || !CanEquip(item)) continue;
+            if (!IsHandType(item.slot) && !IsWearType(item.slot)) continue;
 
             ApplyItemLook(item);
             applied++;
@@ -433,13 +449,53 @@ public class PlayerEquipment : MonoBehaviour
         CareerWeaponLoadout loadout = career.Current.weapons;
         if (loadout == null || !loadout.applyOnEnter) return;
 
-        SetHandSprite(type, type == UnitNodeType.Weapon ? loadout.rightWeapon : loadout.leftShield);
+        SetOverlaySprite(type, type == UnitNodeType.Weapon ? loadout.rightWeapon : loadout.leftShield);
     }
 
-    // 武器拿右手、盾拿左手（和职业自带的一致）
-    bool SetHandSprite(UnitNodeType type, Sprite sprite)
+    void ClearWearLook(UnitNodeType slot)
     {
-        string nodeName = type == UnitNodeType.Weapon ? "R_Weapon" : "L_Shield";
+        SetOverlaySprite(slot, null);
+        if (slot == UnitNodeType.Helmet) SetHairVisible(true);
+        if (slot != UnitNodeType.Armor) return;
+
+        SetOverlaySprite(UnitNodeType.ShoulderLeft, null);
+        SetOverlaySprite(UnitNodeType.ShoulderRight, null);
+    }
+
+    // 只开关渲染器，不动头发的图：存档里记的发型不变，脱下头盔就恢复
+    void SetHairVisible(bool visible)
+    {
+        if (unitPlayer == null) return;
+
+        List<UnitNode> nodes = unitPlayer.GetValidNodes();
+        for (int i = 0; i < nodes.Count; i++)
+        {
+            if (nodes[i].NodeType != UnitNodeType.Hair) continue;
+
+            SpriteRenderer sr = nodes[i].GetRenderer();
+            if (sr != null) sr.enabled = visible;
+        }
+    }
+
+    // 各部位在角色骨架里的渲染器名；武器拿右手、盾拿左手（和职业自带的一致）
+    static string GetOverlayNodeName(UnitNodeType type)
+    {
+        switch (type)
+        {
+            case UnitNodeType.Weapon: return "R_Weapon";
+            case UnitNodeType.Shield: return "L_Shield";
+            case UnitNodeType.Helmet: return "11_Helmet1";
+            case UnitNodeType.Armor: return "BodyArmor";
+            case UnitNodeType.ShoulderLeft: return "25_L_Shoulder";
+            case UnitNodeType.ShoulderRight: return "-15_R_Shoulder";
+            default: return null;
+        }
+    }
+
+    bool SetOverlaySprite(UnitNodeType type, Sprite sprite)
+    {
+        string nodeName = GetOverlayNodeName(type);
+        if (nodeName == null) return false;
 
         foreach (SpriteRenderer sr in GetComponentsInChildren<SpriteRenderer>(true))
         {

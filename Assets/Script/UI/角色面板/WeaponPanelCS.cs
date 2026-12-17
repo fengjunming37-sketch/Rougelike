@@ -118,6 +118,13 @@ public class WeaponPanelCS : UIPanelBase
 
     // ---------------- UIPanelBase ----------------
 
+    // 角色面板从池里生成时会连子面板一起通知；装备列表只在点装备格（ShowForSlot）时才打开
+    public override void OnSpawned()
+    {
+        Hide();
+        gameObject.SetActive(false);   // 上次可能没走 Hide 就跟着角色面板一起关掉了
+    }
+
     protected override void OnShow()
     {
         // 同一个面板可能连续 Show（切装备位），先退订避免重复

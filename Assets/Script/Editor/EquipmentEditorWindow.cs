@@ -160,7 +160,9 @@ public class EquipmentEditorWindow : EditorWindow
             GUI.Label(nameRect, item.id + "  " + (string.IsNullOrEmpty(item.displayName) ? "（未命名）" : item.displayName), EditorStyles.boldLabel);
 
             Rect infoRect = new Rect(nameRect.x, nameRect.yMax, nameRect.width, 16f);
-            GUI.Label(infoRect, UnitNodeTypeUtil.GetDisplayName(item.slot) + " · " + CareersText(item), EditorStyles.miniLabel);
+            GUI.Label(infoRect, UnitNodeTypeUtil.GetDisplayName(item.slot) + " · " +
+                (string.IsNullOrEmpty(item.category) ? "" : item.category + " · ") + CareersText(item) +
+                (item.slot == UnitNodeType.Helmet && item.hideHair ? " · 隐藏头发" : ""), EditorStyles.miniLabel);
 
             if (Event.current.type == EventType.MouseDown && row.Contains(Event.current.mousePosition))
             {
@@ -183,6 +185,7 @@ public class EquipmentEditorWindow : EditorWindow
         if (key == null) return true;
 
         if (item.id.ToString().Contains(key)) return true;
+        if (!string.IsNullOrEmpty(item.category) && item.category.ToLowerInvariant().Contains(key)) return true;
         return !string.IsNullOrEmpty(item.displayName) && item.displayName.ToLowerInvariant().Contains(key);
     }
 
@@ -244,12 +247,18 @@ public class EquipmentEditorWindow : EditorWindow
         else if (IsDuplicateId(item)) EditorGUILayout.HelpBox("装备 ID 和别的装备重复了，存档按 ID 记装备，必须唯一", MessageType.Error);
 
         item.displayName = EditorGUILayout.TextField("名称", item.displayName);
+        item.category = EditorGUILayout.TextField("类别", item.category);
 
         EditorGUILayout.LabelField("描述");
         item.description = EditorGUILayout.TextArea(item.description, GUILayout.MinHeight(40f));
 
         item.slot = NodeTypePopup("装备位", item.slot);
         if (item.slot == UnitNodeType.None) EditorGUILayout.HelpBox("没有指定装备位：同一个装备位只能穿一件，不指定就不会和其它装备互相替换", MessageType.Warning);
+
+        if (item.slot == UnitNodeType.Helmet)
+        {
+            item.hideHair = EditorGUILayout.Toggle(new GUIContent("戴上后隐藏头发", "全包的头盔勾上；草帽、头带这类会露出头发的不要勾"), item.hideHair);
+        }
     }
 
     void DrawParts(EquipmentData item)
@@ -271,7 +280,7 @@ public class EquipmentEditorWindow : EditorWindow
             if (part == null) { item.parts[i] = part = new EquipPart(); }
 
             UnitPartTable.Entry entry = part.partId > 0 ? partTable.GetEntry(part.partId) : null;
-            Sprite sprite = entry != null ? partTable.GetSprite(entry) : null;
+            Sprite sprite = entry != null ? partTable.GetSprite(part.partId, part.nodeType) : null;
 
             EditorGUILayout.BeginHorizontal("box");
 
@@ -360,6 +369,8 @@ public class EquipmentEditorWindow : EditorWindow
             case UnitNodeType.ShoeRight: return UnitNodeType.ShoeLeft;
             case UnitNodeType.SleeveLeft: return UnitNodeType.SleeveRight;
             case UnitNodeType.SleeveRight: return UnitNodeType.SleeveLeft;
+            case UnitNodeType.ShoulderLeft: return UnitNodeType.ShoulderRight;
+            case UnitNodeType.ShoulderRight: return UnitNodeType.ShoulderLeft;
             default: return UnitNodeType.None;
         }
     }
@@ -436,7 +447,9 @@ public class EquipmentEditorWindow : EditorWindow
         {
             item.displayName = source.displayName + " 副本";
             item.description = source.description;
+            item.category = source.category;
             item.slot = source.slot;
+            item.hideHair = source.hideHair;
             item.stats = source.stats;
             if (source.careers != null) item.careers.AddRange(source.careers);
             if (source.parts != null)

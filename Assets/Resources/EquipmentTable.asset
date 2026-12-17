@@ -13,25 +13,15 @@ MonoBehaviour:
   m_Name: EquipmentTable
   m_EditorClassIdentifier: 
   items:
-  - id: 1
-    displayName: "\u65B0\u88C5\u5907"
-    description: 
-    slot: 0
-    parts:
-    - nodeType: 0
-      partId: 0
-    careers: 
-    stats:
-      maxHp: 0
-      attack: 0
-      defense: 0
   - id: 1001
     displayName: "\u666E\u901A\u6218\u58EB\u957F\u5251 01"
     description: "\u3010\u666E\u901A\u3011\u6218\u58EB\u6B66\u5668 \xB7 \u957F\u5251"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 10000
+    hideHair: 0
     careers: 02000000
     stats:
       maxHp: 0
@@ -40,10 +30,12 @@ MonoBehaviour:
   - id: 1002
     displayName: "\u666E\u901A\u6218\u58EB\u957F\u5251 02"
     description: "\u3010\u666E\u901A\u3011\u6218\u58EB\u6B66\u5668 \xB7 \u957F\u5251"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 10001
+    hideHair: 0
     careers: 02000000
     stats:
       maxHp: 0
@@ -52,10 +44,12 @@ MonoBehaviour:
   - id: 1003
     displayName: "\u666E\u901A\u6218\u58EB\u957F\u5251 03"
     description: "\u3010\u666E\u901A\u3011\u6218\u58EB\u6B66\u5668 \xB7 \u957F\u5251"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 10002
+    hideHair: 0
     careers: 02000000
     stats:
       maxHp: 0
@@ -64,10 +58,12 @@ MonoBehaviour:
   - id: 1004
     displayName: "\u666E\u901A\u6218\u58EB\u957F\u5251 04"
     description: "\u3010\u666E\u901A\u3011\u6218\u58EB\u6B66\u5668 \xB7 \u957F\u5251"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 10003
+    hideHair: 0
     careers: 02000000
     stats:
       maxHp: 0
@@ -76,10 +72,12 @@ MonoBehaviour:
   - id: 1005
     displayName: "\u666E\u901A\u6218\u58EB\u957F\u5251 05"
     description: "\u3010\u666E\u901A\u3011\u6218\u58EB\u6B66\u5668 \xB7 \u957F\u5251"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 10004
+    hideHair: 0
     careers: 02000000
     stats:
       maxHp: 0
@@ -88,10 +86,12 @@ MonoBehaviour:
   - id: 1006
     displayName: "\u666E\u901A\u6218\u58EB\u957F\u5251 06"
     description: "\u3010\u666E\u901A\u3011\u6218\u58EB\u6B66\u5668 \xB7 \u957F\u5251"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 10005
+    hideHair: 0
     careers: 02000000
     stats:
       maxHp: 0
@@ -100,10 +100,12 @@ MonoBehaviour:
   - id: 1007
     displayName: "\u666E\u901A\u6218\u58EB\u957F\u5251 07"
     description: "\u3010\u666E\u901A\u3011\u6218\u58EB\u6B66\u5668 \xB7 \u957F\u5251"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 10006
+    hideHair: 0
     careers: 02000000
     stats:
       maxHp: 0
@@ -112,10 +114,12 @@ MonoBehaviour:
   - id: 1008
     displayName: "\u666E\u901A\u6218\u58EB\u957F\u5251 08"
     description: "\u3010\u666E\u901A\u3011\u6218\u58EB\u6B66\u5668 \xB7 \u957F\u5251"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 10007
+    hideHair: 0
     careers: 02000000
     stats:
       maxHp: 0
@@ -124,10 +128,12 @@ MonoBehaviour:
   - id: 1009
     displayName: "\u7CBE\u826F\u6218\u58EB\u957F\u5251 09"
     description: "\u3010\u7CBE\u826F\u3011\u6218\u58EB\u6B66\u5668 \xB7 \u957F\u5251"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 10008
+    hideHair: 0
     careers: 02000000
     stats:
       maxHp: 0
@@ -136,10 +142,12 @@ MonoBehaviour:
   - id: 1010
     displayName: "\u7CBE\u826F\u6218\u58EB\u957F\u5251 10"
     description: "\u3010\u7CBE\u826F\u3011\u6218\u58EB\u6B66\u5668 \xB7 \u957F\u5251"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 10009
+    hideHair: 0
     careers: 02000000
     stats:
       maxHp: 0
@@ -148,10 +156,12 @@ MonoBehaviour:
   - id: 1011
     displayName: "\u7CBE\u826F\u6218\u58EB\u957F\u5251 11"
     description: "\u3010\u7CBE\u826F\u3011\u6218\u58EB\u6B66\u5668 \xB7 \u957F\u5251"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 10010
+    hideHair: 0
     careers: 02000000
     stats:
       maxHp: 0
@@ -160,10 +170,12 @@ MonoBehaviour:
   - id: 1012
     displayName: "\u7CBE\u826F\u6218\u58EB\u957F\u5251 12"
     description: "\u3010\u7CBE\u826F\u3011\u6218\u58EB\u6B66\u5668 \xB7 \u957F\u5251"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 10011
+    hideHair: 0
     careers: 02000000
     stats:
       maxHp: 0
@@ -172,10 +184,12 @@ MonoBehaviour:
   - id: 1013
     displayName: "\u7CBE\u826F\u6218\u58EB\u957F\u5251 13"
     description: "\u3010\u7CBE\u826F\u3011\u6218\u58EB\u6B66\u5668 \xB7 \u957F\u5251"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 10012
+    hideHair: 0
     careers: 02000000
     stats:
       maxHp: 0
@@ -184,10 +198,12 @@ MonoBehaviour:
   - id: 1014
     displayName: "\u7CBE\u826F\u6218\u58EB\u957F\u5251 14"
     description: "\u3010\u7CBE\u826F\u3011\u6218\u58EB\u6B66\u5668 \xB7 \u957F\u5251"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 10013
+    hideHair: 0
     careers: 02000000
     stats:
       maxHp: 0
@@ -196,10 +212,12 @@ MonoBehaviour:
   - id: 1015
     displayName: "\u7CBE\u826F\u6218\u58EB\u957F\u5251 15"
     description: "\u3010\u7CBE\u826F\u3011\u6218\u58EB\u6B66\u5668 \xB7 \u957F\u5251"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 10014
+    hideHair: 0
     careers: 02000000
     stats:
       maxHp: 0
@@ -208,10 +226,12 @@ MonoBehaviour:
   - id: 1016
     displayName: "\u7A00\u6709\u6218\u58EB\u957F\u5251 16"
     description: "\u3010\u7A00\u6709\u3011\u6218\u58EB\u6B66\u5668 \xB7 \u957F\u5251"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 10015
+    hideHair: 0
     careers: 02000000
     stats:
       maxHp: 0
@@ -220,10 +240,12 @@ MonoBehaviour:
   - id: 1017
     displayName: "\u7A00\u6709\u6218\u58EB\u957F\u5251 17"
     description: "\u3010\u7A00\u6709\u3011\u6218\u58EB\u6B66\u5668 \xB7 \u957F\u5251"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 10016
+    hideHair: 0
     careers: 02000000
     stats:
       maxHp: 0
@@ -232,10 +254,12 @@ MonoBehaviour:
   - id: 1018
     displayName: "\u7A00\u6709\u6218\u58EB\u957F\u5251 18"
     description: "\u3010\u7A00\u6709\u3011\u6218\u58EB\u6B66\u5668 \xB7 \u957F\u5251"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 10017
+    hideHair: 0
     careers: 02000000
     stats:
       maxHp: 0
@@ -244,10 +268,12 @@ MonoBehaviour:
   - id: 1019
     displayName: "\u7A00\u6709\u6218\u58EB\u957F\u5251 19"
     description: "\u3010\u7A00\u6709\u3011\u6218\u58EB\u6B66\u5668 \xB7 \u957F\u5251"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 10018
+    hideHair: 0
     careers: 02000000
     stats:
       maxHp: 0
@@ -256,10 +282,12 @@ MonoBehaviour:
   - id: 1020
     displayName: "\u7A00\u6709\u6218\u58EB\u957F\u5251 20"
     description: "\u3010\u7A00\u6709\u3011\u6218\u58EB\u6B66\u5668 \xB7 \u957F\u5251"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 10019
+    hideHair: 0
     careers: 02000000
     stats:
       maxHp: 0
@@ -268,10 +296,12 @@ MonoBehaviour:
   - id: 1021
     displayName: "\u7A00\u6709\u6218\u58EB\u957F\u5251 21"
     description: "\u3010\u7A00\u6709\u3011\u6218\u58EB\u6B66\u5668 \xB7 \u957F\u5251"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 10020
+    hideHair: 0
     careers: 02000000
     stats:
       maxHp: 0
@@ -280,10 +310,12 @@ MonoBehaviour:
   - id: 1022
     displayName: "\u7A00\u6709\u6218\u58EB\u957F\u5251 22"
     description: "\u3010\u7A00\u6709\u3011\u6218\u58EB\u6B66\u5668 \xB7 \u957F\u5251"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 10021
+    hideHair: 0
     careers: 02000000
     stats:
       maxHp: 0
@@ -292,10 +324,12 @@ MonoBehaviour:
   - id: 1023
     displayName: "\u53F2\u8BD7\u6218\u58EB\u957F\u5251 23"
     description: "\u3010\u53F2\u8BD7\u3011\u6218\u58EB\u6B66\u5668 \xB7 \u957F\u5251"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 10022
+    hideHair: 0
     careers: 02000000
     stats:
       maxHp: 0
@@ -304,10 +338,12 @@ MonoBehaviour:
   - id: 1024
     displayName: "\u53F2\u8BD7\u6218\u58EB\u957F\u5251 24"
     description: "\u3010\u53F2\u8BD7\u3011\u6218\u58EB\u6B66\u5668 \xB7 \u957F\u5251"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 10023
+    hideHair: 0
     careers: 02000000
     stats:
       maxHp: 0
@@ -316,10 +352,12 @@ MonoBehaviour:
   - id: 1025
     displayName: "\u53F2\u8BD7\u6218\u58EB\u957F\u5251 25"
     description: "\u3010\u53F2\u8BD7\u3011\u6218\u58EB\u6B66\u5668 \xB7 \u957F\u5251"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 10024
+    hideHair: 0
     careers: 02000000
     stats:
       maxHp: 0
@@ -328,10 +366,12 @@ MonoBehaviour:
   - id: 1026
     displayName: "\u53F2\u8BD7\u6218\u58EB\u957F\u5251 26"
     description: "\u3010\u53F2\u8BD7\u3011\u6218\u58EB\u6B66\u5668 \xB7 \u957F\u5251"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 10025
+    hideHair: 0
     careers: 02000000
     stats:
       maxHp: 0
@@ -340,10 +380,12 @@ MonoBehaviour:
   - id: 1027
     displayName: "\u53F2\u8BD7\u6218\u58EB\u957F\u5251 27"
     description: "\u3010\u53F2\u8BD7\u3011\u6218\u58EB\u6B66\u5668 \xB7 \u957F\u5251"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 10026
+    hideHair: 0
     careers: 02000000
     stats:
       maxHp: 0
@@ -352,10 +394,12 @@ MonoBehaviour:
   - id: 1028
     displayName: "\u53F2\u8BD7\u6218\u58EB\u957F\u5251 28"
     description: "\u3010\u53F2\u8BD7\u3011\u6218\u58EB\u6B66\u5668 \xB7 \u957F\u5251"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 10027
+    hideHair: 0
     careers: 02000000
     stats:
       maxHp: 0
@@ -364,10 +408,12 @@ MonoBehaviour:
   - id: 1029
     displayName: "\u53F2\u8BD7\u6218\u58EB\u957F\u5251 29"
     description: "\u3010\u53F2\u8BD7\u3011\u6218\u58EB\u6B66\u5668 \xB7 \u957F\u5251"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 10028
+    hideHair: 0
     careers: 02000000
     stats:
       maxHp: 0
@@ -376,10 +422,12 @@ MonoBehaviour:
   - id: 1030
     displayName: "\u4F20\u8BF4\u6218\u58EB\u957F\u5251 30"
     description: "\u3010\u4F20\u8BF4\u3011\u6218\u58EB\u6B66\u5668 \xB7 \u957F\u5251"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 10029
+    hideHair: 0
     careers: 02000000
     stats:
       maxHp: 0
@@ -388,10 +436,12 @@ MonoBehaviour:
   - id: 1031
     displayName: "\u4F20\u8BF4\u6218\u58EB\u957F\u5251 31"
     description: "\u3010\u4F20\u8BF4\u3011\u6218\u58EB\u6B66\u5668 \xB7 \u957F\u5251"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 10030
+    hideHair: 0
     careers: 02000000
     stats:
       maxHp: 0
@@ -400,10 +450,12 @@ MonoBehaviour:
   - id: 1032
     displayName: "\u4F20\u8BF4\u6218\u58EB\u957F\u5251 32"
     description: "\u3010\u4F20\u8BF4\u3011\u6218\u58EB\u6B66\u5668 \xB7 \u957F\u5251"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 10031
+    hideHair: 0
     careers: 02000000
     stats:
       maxHp: 0
@@ -412,10 +464,12 @@ MonoBehaviour:
   - id: 1033
     displayName: "\u4F20\u8BF4\u6218\u58EB\u957F\u5251 33"
     description: "\u3010\u4F20\u8BF4\u3011\u6218\u58EB\u6B66\u5668 \xB7 \u957F\u5251"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 10032
+    hideHair: 0
     careers: 02000000
     stats:
       maxHp: 0
@@ -424,10 +478,12 @@ MonoBehaviour:
   - id: 1034
     displayName: "\u4F20\u8BF4\u6218\u58EB\u957F\u5251 34"
     description: "\u3010\u4F20\u8BF4\u3011\u6218\u58EB\u6B66\u5668 \xB7 \u957F\u5251"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 10033
+    hideHair: 0
     careers: 02000000
     stats:
       maxHp: 0
@@ -436,10 +492,12 @@ MonoBehaviour:
   - id: 1035
     displayName: "\u4F20\u8BF4\u6218\u58EB\u957F\u5251 35"
     description: "\u3010\u4F20\u8BF4\u3011\u6218\u58EB\u6B66\u5668 \xB7 \u957F\u5251"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 10034
+    hideHair: 0
     careers: 02000000
     stats:
       maxHp: 0
@@ -448,10 +506,12 @@ MonoBehaviour:
   - id: 1036
     displayName: "\u4F20\u8BF4\u6218\u58EB\u957F\u5251 36"
     description: "\u3010\u4F20\u8BF4\u3011\u6218\u58EB\u6B66\u5668 \xB7 \u957F\u5251"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 10035
+    hideHair: 0
     careers: 02000000
     stats:
       maxHp: 0
@@ -460,10 +520,12 @@ MonoBehaviour:
   - id: 1037
     displayName: "\u666E\u901A\u6218\u58EB\u6218\u65A7 01"
     description: "\u3010\u666E\u901A\u3011\u6218\u58EB\u6B66\u5668 \xB7 \u6218\u65A7"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 10500
+    hideHair: 0
     careers: 02000000
     stats:
       maxHp: 0
@@ -472,10 +534,12 @@ MonoBehaviour:
   - id: 1038
     displayName: "\u666E\u901A\u6218\u58EB\u6218\u65A7 02"
     description: "\u3010\u666E\u901A\u3011\u6218\u58EB\u6B66\u5668 \xB7 \u6218\u65A7"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 10501
+    hideHair: 0
     careers: 02000000
     stats:
       maxHp: 0
@@ -484,10 +548,12 @@ MonoBehaviour:
   - id: 1039
     displayName: "\u666E\u901A\u6218\u58EB\u6218\u65A7 03"
     description: "\u3010\u666E\u901A\u3011\u6218\u58EB\u6B66\u5668 \xB7 \u6218\u65A7"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 10502
+    hideHair: 0
     careers: 02000000
     stats:
       maxHp: 0
@@ -496,10 +562,12 @@ MonoBehaviour:
   - id: 1040
     displayName: "\u7CBE\u826F\u6218\u58EB\u6218\u65A7 04"
     description: "\u3010\u7CBE\u826F\u3011\u6218\u58EB\u6B66\u5668 \xB7 \u6218\u65A7"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 10503
+    hideHair: 0
     careers: 02000000
     stats:
       maxHp: 0
@@ -508,10 +576,12 @@ MonoBehaviour:
   - id: 1041
     displayName: "\u7CBE\u826F\u6218\u58EB\u6218\u65A7 05"
     description: "\u3010\u7CBE\u826F\u3011\u6218\u58EB\u6B66\u5668 \xB7 \u6218\u65A7"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 10504
+    hideHair: 0
     careers: 02000000
     stats:
       maxHp: 0
@@ -520,10 +590,12 @@ MonoBehaviour:
   - id: 1042
     displayName: "\u7A00\u6709\u6218\u58EB\u6218\u65A7 06"
     description: "\u3010\u7A00\u6709\u3011\u6218\u58EB\u6B66\u5668 \xB7 \u6218\u65A7"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 10505
+    hideHair: 0
     careers: 02000000
     stats:
       maxHp: 0
@@ -532,10 +604,12 @@ MonoBehaviour:
   - id: 1043
     displayName: "\u7A00\u6709\u6218\u58EB\u6218\u65A7 07"
     description: "\u3010\u7A00\u6709\u3011\u6218\u58EB\u6B66\u5668 \xB7 \u6218\u65A7"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 10506
+    hideHair: 0
     careers: 02000000
     stats:
       maxHp: 0
@@ -544,10 +618,12 @@ MonoBehaviour:
   - id: 1044
     displayName: "\u53F2\u8BD7\u6218\u58EB\u6218\u65A7 08"
     description: "\u3010\u53F2\u8BD7\u3011\u6218\u58EB\u6B66\u5668 \xB7 \u6218\u65A7"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 10507
+    hideHair: 0
     careers: 02000000
     stats:
       maxHp: 0
@@ -556,10 +632,12 @@ MonoBehaviour:
   - id: 1045
     displayName: "\u53F2\u8BD7\u6218\u58EB\u6218\u65A7 09"
     description: "\u3010\u53F2\u8BD7\u3011\u6218\u58EB\u6B66\u5668 \xB7 \u6218\u65A7"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 10508
+    hideHair: 0
     careers: 02000000
     stats:
       maxHp: 0
@@ -568,10 +646,12 @@ MonoBehaviour:
   - id: 1046
     displayName: "\u4F20\u8BF4\u6218\u58EB\u6218\u65A7 10"
     description: "\u3010\u4F20\u8BF4\u3011\u6218\u58EB\u6B66\u5668 \xB7 \u6218\u65A7"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 10509
+    hideHair: 0
     careers: 02000000
     stats:
       maxHp: 0
@@ -580,10 +660,12 @@ MonoBehaviour:
   - id: 1047
     displayName: "\u4F20\u8BF4\u6218\u58EB\u6218\u65A7 11"
     description: "\u3010\u4F20\u8BF4\u3011\u6218\u58EB\u6B66\u5668 \xB7 \u6218\u65A7"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 10510
+    hideHair: 0
     careers: 02000000
     stats:
       maxHp: 0
@@ -592,10 +674,12 @@ MonoBehaviour:
   - id: 1048
     displayName: "\u666E\u901A\u6218\u58EB\u6218\u9524 01"
     description: "\u3010\u666E\u901A\u3011\u6218\u58EB\u6B66\u5668 \xB7 \u6218\u9524"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 13000
+    hideHair: 0
     careers: 02000000
     stats:
       maxHp: 10
@@ -604,10 +688,12 @@ MonoBehaviour:
   - id: 1049
     displayName: "\u666E\u901A\u6218\u58EB\u9489\u9524 01"
     description: "\u3010\u666E\u901A\u3011\u6218\u58EB\u6B66\u5668 \xB7 \u9489\u9524"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 14000
+    hideHair: 0
     careers: 02000000
     stats:
       maxHp: 0
@@ -616,10 +702,12 @@ MonoBehaviour:
   - id: 1050
     displayName: "\u7A00\u6709\u6218\u58EB\u9489\u9524 02"
     description: "\u3010\u7A00\u6709\u3011\u6218\u58EB\u6B66\u5668 \xB7 \u9489\u9524"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 14001
+    hideHair: 0
     careers: 02000000
     stats:
       maxHp: 0
@@ -628,10 +716,12 @@ MonoBehaviour:
   - id: 2001
     displayName: "\u666E\u901A\u6B66\u58EB\u6B66\u58EB\u5200 01"
     description: "\u3010\u666E\u901A\u3011\u6B66\u58EB\u6B66\u5668 \xB7 \u6B66\u58EB\u5200"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 10036
+    hideHair: 0
     careers: 03000000
     stats:
       maxHp: 0
@@ -640,10 +730,12 @@ MonoBehaviour:
   - id: 2002
     displayName: "\u666E\u901A\u6B66\u58EB\u6B66\u58EB\u5200 02"
     description: "\u3010\u666E\u901A\u3011\u6B66\u58EB\u6B66\u5668 \xB7 \u6B66\u58EB\u5200"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 10037
+    hideHair: 0
     careers: 03000000
     stats:
       maxHp: 0
@@ -652,10 +744,12 @@ MonoBehaviour:
   - id: 2003
     displayName: "\u7CBE\u826F\u6B66\u58EB\u6B66\u58EB\u5200 03"
     description: "\u3010\u7CBE\u826F\u3011\u6B66\u58EB\u6B66\u5668 \xB7 \u6B66\u58EB\u5200"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 10038
+    hideHair: 0
     careers: 03000000
     stats:
       maxHp: 0
@@ -664,10 +758,12 @@ MonoBehaviour:
   - id: 2004
     displayName: "\u7CBE\u826F\u6B66\u58EB\u6B66\u58EB\u5200 04"
     description: "\u3010\u7CBE\u826F\u3011\u6B66\u58EB\u6B66\u5668 \xB7 \u6B66\u58EB\u5200"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 10039
+    hideHair: 0
     careers: 03000000
     stats:
       maxHp: 0
@@ -676,10 +772,12 @@ MonoBehaviour:
   - id: 2005
     displayName: "\u7A00\u6709\u6B66\u58EB\u6B66\u58EB\u5200 05"
     description: "\u3010\u7A00\u6709\u3011\u6B66\u58EB\u6B66\u5668 \xB7 \u6B66\u58EB\u5200"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 10040
+    hideHair: 0
     careers: 03000000
     stats:
       maxHp: 0
@@ -688,10 +786,12 @@ MonoBehaviour:
   - id: 2006
     displayName: "\u7A00\u6709\u6B66\u58EB\u6B66\u58EB\u5200 06"
     description: "\u3010\u7A00\u6709\u3011\u6B66\u58EB\u6B66\u5668 \xB7 \u6B66\u58EB\u5200"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 10041
+    hideHair: 0
     careers: 03000000
     stats:
       maxHp: 0
@@ -700,10 +800,12 @@ MonoBehaviour:
   - id: 2007
     displayName: "\u53F2\u8BD7\u6B66\u58EB\u6B66\u58EB\u5200 07"
     description: "\u3010\u53F2\u8BD7\u3011\u6B66\u58EB\u6B66\u5668 \xB7 \u6B66\u58EB\u5200"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 10042
+    hideHair: 0
     careers: 03000000
     stats:
       maxHp: 0
@@ -712,10 +814,12 @@ MonoBehaviour:
   - id: 2008
     displayName: "\u53F2\u8BD7\u6B66\u58EB\u6B66\u58EB\u5200 08"
     description: "\u3010\u53F2\u8BD7\u3011\u6B66\u58EB\u6B66\u5668 \xB7 \u6B66\u58EB\u5200"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 10043
+    hideHair: 0
     careers: 03000000
     stats:
       maxHp: 0
@@ -724,10 +828,12 @@ MonoBehaviour:
   - id: 2009
     displayName: "\u4F20\u8BF4\u6B66\u58EB\u6B66\u58EB\u5200 09"
     description: "\u3010\u4F20\u8BF4\u3011\u6B66\u58EB\u6B66\u5668 \xB7 \u6B66\u58EB\u5200"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 10044
+    hideHair: 0
     careers: 03000000
     stats:
       maxHp: 0
@@ -736,10 +842,12 @@ MonoBehaviour:
   - id: 2010
     displayName: "\u4F20\u8BF4\u6B66\u58EB\u6B66\u58EB\u5200 10"
     description: "\u3010\u4F20\u8BF4\u3011\u6B66\u58EB\u6B66\u5668 \xB7 \u6B66\u58EB\u5200"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 10045
+    hideHair: 0
     careers: 03000000
     stats:
       maxHp: 0
@@ -748,10 +856,12 @@ MonoBehaviour:
   - id: 2011
     displayName: "\u666E\u901A\u6B66\u58EB\u957F\u67AA 01"
     description: "\u3010\u666E\u901A\u3011\u6B66\u58EB\u6B66\u5668 \xB7 \u957F\u67AA"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 12000
+    hideHair: 0
     careers: 03000000
     stats:
       maxHp: 10
@@ -760,10 +870,12 @@ MonoBehaviour:
   - id: 2012
     displayName: "\u666E\u901A\u6B66\u58EB\u957F\u67AA 02"
     description: "\u3010\u666E\u901A\u3011\u6B66\u58EB\u6B66\u5668 \xB7 \u957F\u67AA"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 12001
+    hideHair: 0
     careers: 03000000
     stats:
       maxHp: 10
@@ -772,10 +884,12 @@ MonoBehaviour:
   - id: 2013
     displayName: "\u7CBE\u826F\u6B66\u58EB\u957F\u67AA 03"
     description: "\u3010\u7CBE\u826F\u3011\u6B66\u58EB\u6B66\u5668 \xB7 \u957F\u67AA"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 12002
+    hideHair: 0
     careers: 03000000
     stats:
       maxHp: 15
@@ -784,10 +898,12 @@ MonoBehaviour:
   - id: 2014
     displayName: "\u7A00\u6709\u6B66\u58EB\u957F\u67AA 04"
     description: "\u3010\u7A00\u6709\u3011\u6B66\u58EB\u6B66\u5668 \xB7 \u957F\u67AA"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 12003
+    hideHair: 0
     careers: 03000000
     stats:
       maxHp: 20
@@ -796,10 +912,12 @@ MonoBehaviour:
   - id: 2015
     displayName: "\u53F2\u8BD7\u6B66\u58EB\u957F\u67AA 05"
     description: "\u3010\u53F2\u8BD7\u3011\u6B66\u58EB\u6B66\u5668 \xB7 \u957F\u67AA"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 12004
+    hideHair: 0
     careers: 03000000
     stats:
       maxHp: 25
@@ -808,10 +926,12 @@ MonoBehaviour:
   - id: 2016
     displayName: "\u4F20\u8BF4\u6B66\u58EB\u957F\u67AA 06"
     description: "\u3010\u4F20\u8BF4\u3011\u6B66\u58EB\u6B66\u5668 \xB7 \u957F\u67AA"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 12005
+    hideHair: 0
     careers: 03000000
     stats:
       maxHp: 30
@@ -820,10 +940,12 @@ MonoBehaviour:
   - id: 3001
     displayName: "\u666E\u901A\u6E38\u4FA0\u957F\u5F13 01"
     description: "\u3010\u666E\u901A\u3011\u6E38\u4FA0\u6B66\u5668 \xB7 \u957F\u5F13"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 11000
+    hideHair: 0
     careers: 04000000
     stats:
       maxHp: 0
@@ -832,10 +954,12 @@ MonoBehaviour:
   - id: 3002
     displayName: "\u666E\u901A\u6E38\u4FA0\u957F\u5F13 02"
     description: "\u3010\u666E\u901A\u3011\u6E38\u4FA0\u6B66\u5668 \xB7 \u957F\u5F13"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 11001
+    hideHair: 0
     careers: 04000000
     stats:
       maxHp: 0
@@ -844,10 +968,12 @@ MonoBehaviour:
   - id: 3003
     displayName: "\u666E\u901A\u6E38\u4FA0\u957F\u5F13 03"
     description: "\u3010\u666E\u901A\u3011\u6E38\u4FA0\u6B66\u5668 \xB7 \u957F\u5F13"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 11002
+    hideHair: 0
     careers: 04000000
     stats:
       maxHp: 0
@@ -856,10 +982,12 @@ MonoBehaviour:
   - id: 3004
     displayName: "\u7CBE\u826F\u6E38\u4FA0\u957F\u5F13 04"
     description: "\u3010\u7CBE\u826F\u3011\u6E38\u4FA0\u6B66\u5668 \xB7 \u957F\u5F13"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 11003
+    hideHair: 0
     careers: 04000000
     stats:
       maxHp: 0
@@ -868,10 +996,12 @@ MonoBehaviour:
   - id: 3005
     displayName: "\u7CBE\u826F\u6E38\u4FA0\u957F\u5F13 05"
     description: "\u3010\u7CBE\u826F\u3011\u6E38\u4FA0\u6B66\u5668 \xB7 \u957F\u5F13"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 11004
+    hideHair: 0
     careers: 04000000
     stats:
       maxHp: 0
@@ -880,10 +1010,12 @@ MonoBehaviour:
   - id: 3006
     displayName: "\u7CBE\u826F\u6E38\u4FA0\u957F\u5F13 06"
     description: "\u3010\u7CBE\u826F\u3011\u6E38\u4FA0\u6B66\u5668 \xB7 \u957F\u5F13"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 11005
+    hideHair: 0
     careers: 04000000
     stats:
       maxHp: 0
@@ -892,10 +1024,12 @@ MonoBehaviour:
   - id: 3007
     displayName: "\u7A00\u6709\u6E38\u4FA0\u957F\u5F13 07"
     description: "\u3010\u7A00\u6709\u3011\u6E38\u4FA0\u6B66\u5668 \xB7 \u957F\u5F13"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 11006
+    hideHair: 0
     careers: 04000000
     stats:
       maxHp: 0
@@ -904,10 +1038,12 @@ MonoBehaviour:
   - id: 3008
     displayName: "\u7A00\u6709\u6E38\u4FA0\u957F\u5F13 08"
     description: "\u3010\u7A00\u6709\u3011\u6E38\u4FA0\u6B66\u5668 \xB7 \u957F\u5F13"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 11007
+    hideHair: 0
     careers: 04000000
     stats:
       maxHp: 0
@@ -916,10 +1052,12 @@ MonoBehaviour:
   - id: 3009
     displayName: "\u7A00\u6709\u6E38\u4FA0\u957F\u5F13 09"
     description: "\u3010\u7A00\u6709\u3011\u6E38\u4FA0\u6B66\u5668 \xB7 \u957F\u5F13"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 11008
+    hideHair: 0
     careers: 04000000
     stats:
       maxHp: 0
@@ -928,10 +1066,12 @@ MonoBehaviour:
   - id: 3010
     displayName: "\u53F2\u8BD7\u6E38\u4FA0\u957F\u5F13 10"
     description: "\u3010\u53F2\u8BD7\u3011\u6E38\u4FA0\u6B66\u5668 \xB7 \u957F\u5F13"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 11009
+    hideHair: 0
     careers: 04000000
     stats:
       maxHp: 0
@@ -940,10 +1080,12 @@ MonoBehaviour:
   - id: 3011
     displayName: "\u53F2\u8BD7\u6E38\u4FA0\u957F\u5F13 11"
     description: "\u3010\u53F2\u8BD7\u3011\u6E38\u4FA0\u6B66\u5668 \xB7 \u957F\u5F13"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 11010
+    hideHair: 0
     careers: 04000000
     stats:
       maxHp: 0
@@ -952,10 +1094,12 @@ MonoBehaviour:
   - id: 3012
     displayName: "\u53F2\u8BD7\u6E38\u4FA0\u957F\u5F13 12"
     description: "\u3010\u53F2\u8BD7\u3011\u6E38\u4FA0\u6B66\u5668 \xB7 \u957F\u5F13"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 11011
+    hideHair: 0
     careers: 04000000
     stats:
       maxHp: 0
@@ -964,10 +1108,12 @@ MonoBehaviour:
   - id: 3013
     displayName: "\u4F20\u8BF4\u6E38\u4FA0\u957F\u5F13 13"
     description: "\u3010\u4F20\u8BF4\u3011\u6E38\u4FA0\u6B66\u5668 \xB7 \u957F\u5F13"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 11012
+    hideHair: 0
     careers: 04000000
     stats:
       maxHp: 0
@@ -976,10 +1122,12 @@ MonoBehaviour:
   - id: 3014
     displayName: "\u4F20\u8BF4\u6E38\u4FA0\u957F\u5F13 14"
     description: "\u3010\u4F20\u8BF4\u3011\u6E38\u4FA0\u6B66\u5668 \xB7 \u957F\u5F13"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 11013
+    hideHair: 0
     careers: 04000000
     stats:
       maxHp: 0
@@ -988,10 +1136,12 @@ MonoBehaviour:
   - id: 3015
     displayName: "\u666E\u901A\u6E38\u4FA0\u5315\u9996 01"
     description: "\u3010\u666E\u901A\u3011\u6E38\u4FA0\u6B66\u5668 \xB7 \u5315\u9996"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 13500
+    hideHair: 0
     careers: 04000000
     stats:
       maxHp: 0
@@ -1000,10 +1150,12 @@ MonoBehaviour:
   - id: 3016
     displayName: "\u7CBE\u826F\u6E38\u4FA0\u5315\u9996 02"
     description: "\u3010\u7CBE\u826F\u3011\u6E38\u4FA0\u6B66\u5668 \xB7 \u5315\u9996"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 13501
+    hideHair: 0
     careers: 04000000
     stats:
       maxHp: 0
@@ -1012,10 +1164,12 @@ MonoBehaviour:
   - id: 3017
     displayName: "\u7A00\u6709\u6E38\u4FA0\u5315\u9996 03"
     description: "\u3010\u7A00\u6709\u3011\u6E38\u4FA0\u6B66\u5668 \xB7 \u5315\u9996"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 13502
+    hideHair: 0
     careers: 04000000
     stats:
       maxHp: 0
@@ -1024,10 +1178,12 @@ MonoBehaviour:
   - id: 3018
     displayName: "\u53F2\u8BD7\u6E38\u4FA0\u5315\u9996 04"
     description: "\u3010\u53F2\u8BD7\u3011\u6E38\u4FA0\u6B66\u5668 \xB7 \u5315\u9996"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 13503
+    hideHair: 0
     careers: 04000000
     stats:
       maxHp: 0
@@ -1036,10 +1192,12 @@ MonoBehaviour:
   - id: 4001
     displayName: "\u666E\u901A\u6CD5\u5E08\u6CD5\u6756 01"
     description: "\u3010\u666E\u901A\u3011\u6CD5\u5E08\u6B66\u5668 \xB7 \u6CD5\u6756"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 12500
+    hideHair: 0
     careers: 00000000
     stats:
       maxHp: 0
@@ -1048,10 +1206,12 @@ MonoBehaviour:
   - id: 4002
     displayName: "\u666E\u901A\u6CD5\u5E08\u6CD5\u6756 02"
     description: "\u3010\u666E\u901A\u3011\u6CD5\u5E08\u6B66\u5668 \xB7 \u6CD5\u6756"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 12501
+    hideHair: 0
     careers: 00000000
     stats:
       maxHp: 0
@@ -1060,10 +1220,12 @@ MonoBehaviour:
   - id: 4003
     displayName: "\u666E\u901A\u6CD5\u5E08\u6CD5\u6756 03"
     description: "\u3010\u666E\u901A\u3011\u6CD5\u5E08\u6B66\u5668 \xB7 \u6CD5\u6756"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 12502
+    hideHair: 0
     careers: 00000000
     stats:
       maxHp: 0
@@ -1072,10 +1234,12 @@ MonoBehaviour:
   - id: 4004
     displayName: "\u666E\u901A\u6CD5\u5E08\u6CD5\u6756 04"
     description: "\u3010\u666E\u901A\u3011\u6CD5\u5E08\u6B66\u5668 \xB7 \u6CD5\u6756"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 12503
+    hideHair: 0
     careers: 00000000
     stats:
       maxHp: 0
@@ -1084,10 +1248,12 @@ MonoBehaviour:
   - id: 4005
     displayName: "\u7CBE\u826F\u6CD5\u5E08\u6CD5\u6756 05"
     description: "\u3010\u7CBE\u826F\u3011\u6CD5\u5E08\u6B66\u5668 \xB7 \u6CD5\u6756"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 12504
+    hideHair: 0
     careers: 00000000
     stats:
       maxHp: 0
@@ -1096,10 +1262,12 @@ MonoBehaviour:
   - id: 4006
     displayName: "\u7CBE\u826F\u6CD5\u5E08\u6CD5\u6756 06"
     description: "\u3010\u7CBE\u826F\u3011\u6CD5\u5E08\u6B66\u5668 \xB7 \u6CD5\u6756"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 12505
+    hideHair: 0
     careers: 00000000
     stats:
       maxHp: 0
@@ -1108,10 +1276,12 @@ MonoBehaviour:
   - id: 4007
     displayName: "\u7CBE\u826F\u6CD5\u5E08\u6CD5\u6756 07"
     description: "\u3010\u7CBE\u826F\u3011\u6CD5\u5E08\u6B66\u5668 \xB7 \u6CD5\u6756"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 12506
+    hideHair: 0
     careers: 00000000
     stats:
       maxHp: 0
@@ -1120,10 +1290,12 @@ MonoBehaviour:
   - id: 4008
     displayName: "\u7A00\u6709\u6CD5\u5E08\u6CD5\u6756 08"
     description: "\u3010\u7A00\u6709\u3011\u6CD5\u5E08\u6B66\u5668 \xB7 \u6CD5\u6756"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 12507
+    hideHair: 0
     careers: 00000000
     stats:
       maxHp: 0
@@ -1132,10 +1304,12 @@ MonoBehaviour:
   - id: 4009
     displayName: "\u7A00\u6709\u6CD5\u5E08\u6CD5\u6756 09"
     description: "\u3010\u7A00\u6709\u3011\u6CD5\u5E08\u6B66\u5668 \xB7 \u6CD5\u6756"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 12508
+    hideHair: 0
     careers: 00000000
     stats:
       maxHp: 0
@@ -1144,10 +1318,12 @@ MonoBehaviour:
   - id: 4010
     displayName: "\u7A00\u6709\u6CD5\u5E08\u6CD5\u6756 10"
     description: "\u3010\u7A00\u6709\u3011\u6CD5\u5E08\u6B66\u5668 \xB7 \u6CD5\u6756"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 12509
+    hideHair: 0
     careers: 00000000
     stats:
       maxHp: 0
@@ -1156,10 +1332,12 @@ MonoBehaviour:
   - id: 4011
     displayName: "\u53F2\u8BD7\u6CD5\u5E08\u6CD5\u6756 11"
     description: "\u3010\u53F2\u8BD7\u3011\u6CD5\u5E08\u6B66\u5668 \xB7 \u6CD5\u6756"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 12510
+    hideHair: 0
     careers: 00000000
     stats:
       maxHp: 0
@@ -1168,10 +1346,12 @@ MonoBehaviour:
   - id: 4012
     displayName: "\u53F2\u8BD7\u6CD5\u5E08\u6CD5\u6756 12"
     description: "\u3010\u53F2\u8BD7\u3011\u6CD5\u5E08\u6B66\u5668 \xB7 \u6CD5\u6756"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 12511
+    hideHair: 0
     careers: 00000000
     stats:
       maxHp: 0
@@ -1180,10 +1360,12 @@ MonoBehaviour:
   - id: 4013
     displayName: "\u53F2\u8BD7\u6CD5\u5E08\u6CD5\u6756 13"
     description: "\u3010\u53F2\u8BD7\u3011\u6CD5\u5E08\u6B66\u5668 \xB7 \u6CD5\u6756"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 12512
+    hideHair: 0
     careers: 00000000
     stats:
       maxHp: 0
@@ -1192,10 +1374,12 @@ MonoBehaviour:
   - id: 4014
     displayName: "\u4F20\u8BF4\u6CD5\u5E08\u6CD5\u6756 14"
     description: "\u3010\u4F20\u8BF4\u3011\u6CD5\u5E08\u6B66\u5668 \xB7 \u6CD5\u6756"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 12513
+    hideHair: 0
     careers: 00000000
     stats:
       maxHp: 0
@@ -1204,10 +1388,12 @@ MonoBehaviour:
   - id: 4015
     displayName: "\u4F20\u8BF4\u6CD5\u5E08\u6CD5\u6756 15"
     description: "\u3010\u4F20\u8BF4\u3011\u6CD5\u5E08\u6B66\u5668 \xB7 \u6CD5\u6756"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 12514
+    hideHair: 0
     careers: 00000000
     stats:
       maxHp: 0
@@ -1216,10 +1402,12 @@ MonoBehaviour:
   - id: 4016
     displayName: "\u4F20\u8BF4\u6CD5\u5E08\u6CD5\u6756 16"
     description: "\u3010\u4F20\u8BF4\u3011\u6CD5\u5E08\u6B66\u5668 \xB7 \u6CD5\u6756"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 12519
+    hideHair: 0
     careers: 00000000
     stats:
       maxHp: 0
@@ -1228,10 +1416,12 @@ MonoBehaviour:
   - id: 5001
     displayName: "\u666E\u901A\u53EC\u5524\u5E08\u53EC\u5524\u6756 01"
     description: "\u3010\u666E\u901A\u3011\u53EC\u5524\u5E08\u6B66\u5668 \xB7 \u53EC\u5524\u6756"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 12515
+    hideHair: 0
     careers: 01000000
     stats:
       maxHp: 15
@@ -1240,10 +1430,12 @@ MonoBehaviour:
   - id: 5002
     displayName: "\u7CBE\u826F\u53EC\u5524\u5E08\u53EC\u5524\u6756 02"
     description: "\u3010\u7CBE\u826F\u3011\u53EC\u5524\u5E08\u6B66\u5668 \xB7 \u53EC\u5524\u6756"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 12516
+    hideHair: 0
     careers: 01000000
     stats:
       maxHp: 22
@@ -1252,10 +1444,12 @@ MonoBehaviour:
   - id: 5003
     displayName: "\u7A00\u6709\u53EC\u5524\u5E08\u53EC\u5524\u6756 03"
     description: "\u3010\u7A00\u6709\u3011\u53EC\u5524\u5E08\u6B66\u5668 \xB7 \u53EC\u5524\u6756"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 12517
+    hideHair: 0
     careers: 01000000
     stats:
       maxHp: 30
@@ -1264,936 +1458,3166 @@ MonoBehaviour:
   - id: 5004
     displayName: "\u53F2\u8BD7\u53EC\u5524\u5E08\u53EC\u5524\u6756 04"
     description: "\u3010\u53F2\u8BD7\u3011\u53EC\u5524\u5E08\u6B66\u5668 \xB7 \u53EC\u5524\u6756"
+    category: 
     slot: 10
     parts:
     - nodeType: 10
       partId: 12518
+    hideHair: 0
     careers: 01000000
     stats:
       maxHp: 38
       attack: 18
       defense: 0
-  - id: 6001
-    displayName: "\u666E\u901A\u901A\u7528\u76FE\u724C 01"
-    description: "\u3010\u666E\u901A\u3011\u901A\u7528\u76FE\u724C \xB7 \u76FE\u724C"
-    slot: 11
+  - id: 8000
+    displayName: ChosunSet 001
+    description: "\u3010ChosunSet\u3011\u62A4\u7532"
+    category: ChosunSet
+    slot: 8
     parts:
-    - nodeType: 11
-      partId: 11503
+    - nodeType: 8
+      partId: 8000
+    hideHair: 0
     careers: 
     stats:
       maxHp: 10
       attack: 0
-      defense: 4
-  - id: 6002
-    displayName: "\u666E\u901A\u901A\u7528\u76FE\u724C 02"
-    description: "\u3010\u666E\u901A\u3011\u901A\u7528\u76FE\u724C \xB7 \u76FE\u724C"
-    slot: 11
-    parts:
-    - nodeType: 11
-      partId: 11504
-    careers: 
-    stats:
-      maxHp: 10
-      attack: 0
-      defense: 4
-  - id: 6003
-    displayName: "\u666E\u901A\u901A\u7528\u76FE\u724C 03"
-    description: "\u3010\u666E\u901A\u3011\u901A\u7528\u76FE\u724C \xB7 \u76FE\u724C"
-    slot: 11
-    parts:
-    - nodeType: 11
-      partId: 11505
-    careers: 
-    stats:
-      maxHp: 10
-      attack: 0
-      defense: 4
-  - id: 6004
-    displayName: "\u666E\u901A\u901A\u7528\u76FE\u724C 04"
-    description: "\u3010\u666E\u901A\u3011\u901A\u7528\u76FE\u724C \xB7 \u76FE\u724C"
-    slot: 11
-    parts:
-    - nodeType: 11
-      partId: 11506
-    careers: 
-    stats:
-      maxHp: 10
-      attack: 0
-      defense: 4
-  - id: 6005
-    displayName: "\u666E\u901A\u901A\u7528\u76FE\u724C 05"
-    description: "\u3010\u666E\u901A\u3011\u901A\u7528\u76FE\u724C \xB7 \u76FE\u724C"
-    slot: 11
-    parts:
-    - nodeType: 11
-      partId: 11507
-    careers: 
-    stats:
-      maxHp: 10
-      attack: 0
-      defense: 4
-  - id: 6006
-    displayName: "\u666E\u901A\u901A\u7528\u76FE\u724C 06"
-    description: "\u3010\u666E\u901A\u3011\u901A\u7528\u76FE\u724C \xB7 \u76FE\u724C"
-    slot: 11
-    parts:
-    - nodeType: 11
-      partId: 11528
-    careers: 
-    stats:
-      maxHp: 10
-      attack: 0
-      defense: 4
-  - id: 6007
-    displayName: "\u666E\u901A\u901A\u7528\u76FE\u724C 07"
-    description: "\u3010\u666E\u901A\u3011\u901A\u7528\u76FE\u724C \xB7 \u76FE\u724C"
-    slot: 11
-    parts:
-    - nodeType: 11
-      partId: 11529
-    careers: 
-    stats:
-      maxHp: 10
-      attack: 0
-      defense: 4
-  - id: 6008
-    displayName: "\u7CBE\u826F\u901A\u7528\u76FE\u724C 08"
-    description: "\u3010\u7CBE\u826F\u3011\u901A\u7528\u76FE\u724C \xB7 \u76FE\u724C"
-    slot: 11
-    parts:
-    - nodeType: 11
-      partId: 11530
-    careers: 
-    stats:
-      maxHp: 15
-      attack: 0
-      defense: 6
-  - id: 6009
-    displayName: "\u7CBE\u826F\u901A\u7528\u76FE\u724C 09"
-    description: "\u3010\u7CBE\u826F\u3011\u901A\u7528\u76FE\u724C \xB7 \u76FE\u724C"
-    slot: 11
-    parts:
-    - nodeType: 11
-      partId: 11531
-    careers: 
-    stats:
-      maxHp: 15
-      attack: 0
-      defense: 6
-  - id: 6010
-    displayName: "\u7CBE\u826F\u901A\u7528\u76FE\u724C 10"
-    description: "\u3010\u7CBE\u826F\u3011\u901A\u7528\u76FE\u724C \xB7 \u76FE\u724C"
-    slot: 11
-    parts:
-    - nodeType: 11
-      partId: 11509
-    careers: 
-    stats:
-      maxHp: 15
-      attack: 0
-      defense: 6
-  - id: 6011
-    displayName: "\u7CBE\u826F\u901A\u7528\u76FE\u724C 11"
-    description: "\u3010\u7CBE\u826F\u3011\u901A\u7528\u76FE\u724C \xB7 \u76FE\u724C"
-    slot: 11
-    parts:
-    - nodeType: 11
-      partId: 11500
-    careers: 
-    stats:
-      maxHp: 15
-      attack: 0
-      defense: 6
-  - id: 6012
-    displayName: "\u7CBE\u826F\u901A\u7528\u76FE\u724C 12"
-    description: "\u3010\u7CBE\u826F\u3011\u901A\u7528\u76FE\u724C \xB7 \u76FE\u724C"
-    slot: 11
-    parts:
-    - nodeType: 11
-      partId: 11501
-    careers: 
-    stats:
-      maxHp: 15
-      attack: 0
-      defense: 6
-  - id: 6013
-    displayName: "\u7CBE\u826F\u901A\u7528\u76FE\u724C 13"
-    description: "\u3010\u7CBE\u826F\u3011\u901A\u7528\u76FE\u724C \xB7 \u76FE\u724C"
-    slot: 11
-    parts:
-    - nodeType: 11
-      partId: 11502
-    careers: 
-    stats:
-      maxHp: 15
-      attack: 0
-      defense: 6
-  - id: 6014
-    displayName: "\u7A00\u6709\u901A\u7528\u76FE\u724C 14"
-    description: "\u3010\u7A00\u6709\u3011\u901A\u7528\u76FE\u724C \xB7 \u76FE\u724C"
-    slot: 11
-    parts:
-    - nodeType: 11
-      partId: 11510
-    careers: 
-    stats:
-      maxHp: 20
-      attack: 0
-      defense: 8
-  - id: 6015
-    displayName: "\u7A00\u6709\u901A\u7528\u76FE\u724C 15"
-    description: "\u3010\u7A00\u6709\u3011\u901A\u7528\u76FE\u724C \xB7 \u76FE\u724C"
-    slot: 11
-    parts:
-    - nodeType: 11
-      partId: 11511
-    careers: 
-    stats:
-      maxHp: 20
-      attack: 0
-      defense: 8
-  - id: 6016
-    displayName: "\u7A00\u6709\u901A\u7528\u76FE\u724C 16"
-    description: "\u3010\u7A00\u6709\u3011\u901A\u7528\u76FE\u724C \xB7 \u76FE\u724C"
-    slot: 11
-    parts:
-    - nodeType: 11
-      partId: 11512
-    careers: 
-    stats:
-      maxHp: 20
-      attack: 0
-      defense: 8
-  - id: 6017
-    displayName: "\u7A00\u6709\u901A\u7528\u76FE\u724C 17"
-    description: "\u3010\u7A00\u6709\u3011\u901A\u7528\u76FE\u724C \xB7 \u76FE\u724C"
-    slot: 11
-    parts:
-    - nodeType: 11
-      partId: 11513
-    careers: 
-    stats:
-      maxHp: 20
-      attack: 0
-      defense: 8
-  - id: 6018
-    displayName: "\u7A00\u6709\u901A\u7528\u76FE\u724C 18"
-    description: "\u3010\u7A00\u6709\u3011\u901A\u7528\u76FE\u724C \xB7 \u76FE\u724C"
-    slot: 11
-    parts:
-    - nodeType: 11
-      partId: 11514
-    careers: 
-    stats:
-      maxHp: 20
-      attack: 0
-      defense: 8
-  - id: 6019
-    displayName: "\u7A00\u6709\u901A\u7528\u76FE\u724C 19"
-    description: "\u3010\u7A00\u6709\u3011\u901A\u7528\u76FE\u724C \xB7 \u76FE\u724C"
-    slot: 11
-    parts:
-    - nodeType: 11
-      partId: 11515
-    careers: 
-    stats:
-      maxHp: 20
-      attack: 0
-      defense: 8
-  - id: 6020
-    displayName: "\u7A00\u6709\u901A\u7528\u76FE\u724C 20"
-    description: "\u3010\u7A00\u6709\u3011\u901A\u7528\u76FE\u724C \xB7 \u76FE\u724C"
-    slot: 11
-    parts:
-    - nodeType: 11
-      partId: 11508
-    careers: 
-    stats:
-      maxHp: 20
-      attack: 0
-      defense: 8
-  - id: 6021
-    displayName: "\u53F2\u8BD7\u901A\u7528\u76FE\u724C 21"
-    description: "\u3010\u53F2\u8BD7\u3011\u901A\u7528\u76FE\u724C \xB7 \u76FE\u724C"
-    slot: 11
-    parts:
-    - nodeType: 11
-      partId: 11516
-    careers: 
-    stats:
-      maxHp: 25
-      attack: 0
-      defense: 10
-  - id: 6022
-    displayName: "\u53F2\u8BD7\u901A\u7528\u76FE\u724C 22"
-    description: "\u3010\u53F2\u8BD7\u3011\u901A\u7528\u76FE\u724C \xB7 \u76FE\u724C"
-    slot: 11
-    parts:
-    - nodeType: 11
-      partId: 11517
-    careers: 
-    stats:
-      maxHp: 25
-      attack: 0
-      defense: 10
-  - id: 6023
-    displayName: "\u53F2\u8BD7\u901A\u7528\u76FE\u724C 23"
-    description: "\u3010\u53F2\u8BD7\u3011\u901A\u7528\u76FE\u724C \xB7 \u76FE\u724C"
-    slot: 11
-    parts:
-    - nodeType: 11
-      partId: 11518
-    careers: 
-    stats:
-      maxHp: 25
-      attack: 0
-      defense: 10
-  - id: 6024
-    displayName: "\u53F2\u8BD7\u901A\u7528\u76FE\u724C 24"
-    description: "\u3010\u53F2\u8BD7\u3011\u901A\u7528\u76FE\u724C \xB7 \u76FE\u724C"
-    slot: 11
-    parts:
-    - nodeType: 11
-      partId: 11519
-    careers: 
-    stats:
-      maxHp: 25
-      attack: 0
-      defense: 10
-  - id: 6025
-    displayName: "\u53F2\u8BD7\u901A\u7528\u76FE\u724C 25"
-    description: "\u3010\u53F2\u8BD7\u3011\u901A\u7528\u76FE\u724C \xB7 \u76FE\u724C"
-    slot: 11
-    parts:
-    - nodeType: 11
-      partId: 11523
-    careers: 
-    stats:
-      maxHp: 25
-      attack: 0
-      defense: 10
-  - id: 6026
-    displayName: "\u53F2\u8BD7\u901A\u7528\u76FE\u724C 26"
-    description: "\u3010\u53F2\u8BD7\u3011\u901A\u7528\u76FE\u724C \xB7 \u76FE\u724C"
-    slot: 11
-    parts:
-    - nodeType: 11
-      partId: 11520
-    careers: 
-    stats:
-      maxHp: 25
-      attack: 0
-      defense: 10
-  - id: 6027
-    displayName: "\u4F20\u8BF4\u901A\u7528\u76FE\u724C 27"
-    description: "\u3010\u4F20\u8BF4\u3011\u901A\u7528\u76FE\u724C \xB7 \u76FE\u724C"
-    slot: 11
-    parts:
-    - nodeType: 11
-      partId: 11521
-    careers: 
-    stats:
-      maxHp: 30
-      attack: 0
-      defense: 12
-  - id: 6028
-    displayName: "\u4F20\u8BF4\u901A\u7528\u76FE\u724C 28"
-    description: "\u3010\u4F20\u8BF4\u3011\u901A\u7528\u76FE\u724C \xB7 \u76FE\u724C"
-    slot: 11
-    parts:
-    - nodeType: 11
-      partId: 11522
-    careers: 
-    stats:
-      maxHp: 30
-      attack: 0
-      defense: 12
-  - id: 6029
-    displayName: "\u4F20\u8BF4\u901A\u7528\u76FE\u724C 29"
-    description: "\u3010\u4F20\u8BF4\u3011\u901A\u7528\u76FE\u724C \xB7 \u76FE\u724C"
-    slot: 11
-    parts:
-    - nodeType: 11
-      partId: 11524
-    careers: 
-    stats:
-      maxHp: 30
-      attack: 0
-      defense: 12
-  - id: 6030
-    displayName: "\u4F20\u8BF4\u901A\u7528\u76FE\u724C 30"
-    description: "\u3010\u4F20\u8BF4\u3011\u901A\u7528\u76FE\u724C \xB7 \u76FE\u724C"
-    slot: 11
-    parts:
-    - nodeType: 11
-      partId: 11525
-    careers: 
-    stats:
-      maxHp: 30
-      attack: 0
-      defense: 12
-  - id: 6031
-    displayName: "\u4F20\u8BF4\u901A\u7528\u76FE\u724C 31"
-    description: "\u3010\u4F20\u8BF4\u3011\u901A\u7528\u76FE\u724C \xB7 \u76FE\u724C"
-    slot: 11
-    parts:
-    - nodeType: 11
-      partId: 11526
-    careers: 
-    stats:
-      maxHp: 30
-      attack: 0
-      defense: 12
-  - id: 6032
-    displayName: "\u4F20\u8BF4\u901A\u7528\u76FE\u724C 32"
-    description: "\u3010\u4F20\u8BF4\u3011\u901A\u7528\u76FE\u724C \xB7 \u76FE\u724C"
-    slot: 11
-    parts:
-    - nodeType: 11
-      partId: 11527
-    careers: 
-    stats:
-      maxHp: 30
-      attack: 0
-      defense: 12
-  - id: 7001
-    displayName: "\u767D\u94B5\u5377"
-    description: "\u3010\u666E\u901A\u3011\u7F20\u5728\u989D\u4E0A\u7684\u767D\u5E03\u6761\u3002\u7CFB\u7D27\u5B83\u7684\u90A3\u4E00\u523B\uFF0C\u5FC3\u4E2D\u4FBF\u53EA\u5269\u4E0B\u773C\u524D\u7684\u5BF9\u624B\u3002"
-    slot: 7
-    parts:
-    - nodeType: 2
-      partId: 7000
-    careers: 03000000
-    stats:
-      maxHp: 0
-      attack: 2
-      defense: 1
-  - id: 7002
-    displayName: "\u8DB3\u8F7B\u94C1\u9635\u7B20"
-    description: "\u3010\u666E\u901A\u3011\u8DB3\u8F7B\u4EEC\u4EBA\u624B\u4E00\u9876\u7684\u94C1\u7B20\uFF0C\u80FD\u6321\u6D41\u77E2\uFF0C\u4E5F\u80FD\u5F53\u9505\u716E\u996D\u3002"
-    slot: 7
-    parts:
-    - nodeType: 2
-      partId: 7003
-    careers: 03000000
-    stats:
-      maxHp: 5
-      attack: 0
-      defense: 2
-  - id: 7003
-    displayName: "\u6D6A\u4EBA\u7F16\u7B20"
-    description: "\u3010\u7CBE\u826F\u3011\u538B\u4F4E\u7684\u7B20\u6A90\u906E\u4F4F\u4E86\u9762\u5BB9\u3002\u5931\u53BB\u4E3B\u541B\u7684\u6B66\u58EB\uFF0C\u53EA\u4E0E\u5200\u4E3A\u4F34\u3002"
-    slot: 7
-    parts:
-    - nodeType: 2
-      partId: 7009
-    careers: 03000000
-    stats:
-      maxHp: 5
-      attack: 2
-      defense: 2
-  - id: 7004
-    displayName: "\u6731\u6F06\u9635\u7B20"
-    description: "\u3010\u7CBE\u826F\u3011\u6731\u6F06\u6D82\u5C31\u7684\u9635\u7B20\uFF0C\u7F00\u7740\u6D41\u82CF\u3002\u8DB3\u8F7B\u7EC4\u5934\u7684\u8EAB\u4EFD\u6807\u8BB0\u3002"
-    slot: 7
-    parts:
-    - nodeType: 2
-      partId: 7008
-    careers: 03000000
-    stats:
-      maxHp: 8
-      attack: 1
       defense: 3
-  - id: 7005
-    displayName: "\u8D64\u7F28\u7B4B\u515C"
-    description: "\u3010\u7A00\u6709\u3011\u94C6\u9489\u6392\u6210\u7B4B\u72B6\u7684\u94C1\u515C\uFF0C\u9876\u4E0A\u7CFB\u7740\u8D64\u8272\u7F28\u7EF3\uFF0C\u51B2\u9635\u65F6\u6700\u4E3A\u663E\u773C\u3002"
-    slot: 7
-    parts:
-    - nodeType: 2
-      partId: 7006
-    careers: 03000000
-    stats:
-      maxHp: 10
-      attack: 1
-      defense: 4
-  - id: 7006
-    displayName: "\u5FCD\u4E4B\u5934\u5DFE"
-    description: "\u3010\u7A00\u6709\u3011\u53EA\u9732\u53CC\u773C\u7684\u9ED1\u5934\u5DFE\u3002\u591C\u8272\u4E4B\u4E2D\uFF0C\u8C01\u4E5F\u770B\u4E0D\u6E05\u4F60\u662F\u8C01\u3002"
-    slot: 7
-    parts:
-    - nodeType: 2
-      partId: 7112
-    careers: 03000000
-    stats:
-      maxHp: 0
-      attack: 4
-      defense: 2
-  - id: 7007
-    displayName: "\u9ED1\u6F06\u988A\u5F53\u515C"
-    description: "\u3010\u53F2\u8BD7\u3011\u9644\u6709\u62A4\u988A\u7684\u9ED1\u6F06\u515C\uFF0C\u4FA7\u9762\u5782\u4E0B\u7684\u953B\u94C1\u62A4\u4F4F\u4E86\u9762\u95E8\u4E0E\u9888\u4FA7\u3002"
-    slot: 7
-    parts:
-    - nodeType: 2
-      partId: 7005
-    careers: 03000000
-    stats:
-      maxHp: 15
-      attack: 2
-      defense: 6
-  - id: 7008
-    displayName: "\u591C\u53C9\u9B3C\u89D2\u515C"
-    description: "\u3010\u53F2\u8BD7\u3011\u7ACB\u7740\u4E00\u5BF9\u5F2F\u89D2\u7684\u9B3C\u9762\u515C\u3002\u654C\u4EBA\u770B\u6E05\u5B83\u65F6\uFF0C\u5F80\u5F80\u5DF2\u7ECF\u6765\u4E0D\u53CA\u9003\u4E86\u3002"
-    slot: 7
-    parts:
-    - nodeType: 2
-      partId: 7133
-    careers: 03000000
-    stats:
-      maxHp: 12
-      attack: 4
-      defense: 5
-  - id: 7009
-    displayName: "\u91D1\u7B94\u9762\u988A\u515C"
-    description: "\u3010\u4F20\u8BF4\u3011\u91D1\u7B94\u8D34\u9970\u3001\u914D\u6709\u9762\u988A\u7684\u5927\u5C06\u515C\u3002\u636E\u8BF4\u5386\u4EE3\u5BB6\u4E3B\u7686\u6234\u5B83\u51FA\u9635\uFF0C\u4ECE\u672A\u8D25\u9000\u3002"
-    slot: 7
-    parts:
-    - nodeType: 2
-      partId: 7010
-    careers: 03000000
-    stats:
-      maxHp: 20
-      attack: 3
-      defense: 8
-  - id: 7010
-    displayName: "\u5927\u5C06\u524D\u7ACB\u515C"
-    description: "\u3010\u4F20\u8BF4\u3011\u91D1\u515C\u4E4B\u524D\u9AD8\u9AD8\u7AD6\u8D77\u8D64\u8272\u524D\u7ACB\uFF0C\u662F\u6218\u573A\u4E0A\u5168\u519B\u671B\u4E4B\u800C\u8FDB\u7684\u65D7\u5E1C\u3002"
-    slot: 7
-    parts:
-    - nodeType: 2
-      partId: 7011
-    careers: 03000000
-    stats:
-      maxHp: 18
-      attack: 5
-      defense: 7
-  - id: 7011
-    displayName: "\u6708\u8F6E\u524D\u7ACB\u515C"
-    description: "\u3010\u53F2\u8BD7\u3011\u9ED1\u6F06\u515C\u4E0A\u7ACB\u7740\u4E00\u5F2F\u91D1\u8272\u6708\u8F6E\u524D\u7ACB\uFF0C\u591C\u6218\u4E4B\u4E2D\u4E5F\u80FD\u8BA9\u90E8\u4E0B\u8BA4\u51FA\u4E3B\u5C06\u3002"
-    slot: 7
-    parts:
-    - nodeType: 2
-      partId: 7138
-    careers: 03000000
-    stats:
-      maxHp: 14
-      attack: 4
-      defense: 5
-  - id: 7031
-    displayName: "\u6D6A\u4EBA\u7D20\u8863"
-    description: "\u3010\u666E\u901A\u3011\u6D17\u5F97\u53D1\u767D\u7684\u65E7\u8863\u4E0E\u88B4\u3002\u8863\u4E0A\u6CA1\u6709\u5BB6\u7EB9\uFF0C\u4E3B\u4EBA\u4E5F\u4E0D\u518D\u6548\u5FE0\u4EFB\u4F55\u4EBA\u3002"
+  - id: 8001
+    displayName: ChosunSet 002
+    description: "\u3010ChosunSet\u3011\u62A4\u7532"
+    category: ChosunSet
     slot: 8
     parts:
-    - nodeType: 1
-      partId: 5000
-    - nodeType: 13
-      partId: 5009
-    - nodeType: 14
-      partId: 5018
-    - nodeType: 15
-      partId: 6000
-    - nodeType: 16
-      partId: 6002
-    careers: 03000000
-    stats:
-      maxHp: 10
-      attack: 1
-      defense: 2
-  - id: 7032
-    displayName: "\u8DB3\u8F7B\u80F4\u4E38"
-    description: "\u3010\u666E\u901A\u3011\u6279\u91CF\u6253\u9020\u7684\u7B80\u6613\u80F4\u4E38\uFF0C\u62A4\u4F4F\u80F8\u8179\uFF0C\u8DB3\u8F7B\u4E0A\u9635\u7684\u6807\u914D\u3002"
-    slot: 8
-    parts:
-    - nodeType: 1
+    - nodeType: 8
       partId: 8001
-    - nodeType: 13
+    - nodeType: 18
       partId: 8005
-    - nodeType: 14
+    - nodeType: 19
       partId: 8009
-    careers: 03000000
+    hideHair: 0
+    careers: 
     stats:
       maxHp: 10
       attack: 0
       defense: 3
-  - id: 7033
-    displayName: "\u9ED1\u7EB9\u4ED8\u7FBD\u7EC7\u88B4"
-    description: "\u3010\u7CBE\u826F\u3011\u9ED1\u5E95\u767D\u7EB9\u7684\u6B63\u88C5\u7FBD\u7EC7\uFF0C\u914D\u540C\u8272\u9A6C\u4E58\u88B4\u3002\u793C\u88C5\u4EA6\u662F\u6218\u88C5\u3002"
+  - id: 8002
+    displayName: ChosunSet 003
+    description: "\u3010ChosunSet\u3011\u62A4\u7532"
+    category: ChosunSet
     slot: 8
     parts:
-    - nodeType: 1
-      partId: 5004
-    - nodeType: 13
-      partId: 5013
-    - nodeType: 14
-      partId: 5022
-    - nodeType: 15
-      partId: 6001
-    - nodeType: 16
-      partId: 6003
-    careers: 03000000
-    stats:
-      maxHp: 15
-      attack: 2
-      defense: 3
-  - id: 7034
-    displayName: "\u7EEF\u8272\u9635\u7FBD\u7EC7"
-    description: "\u3010\u7CBE\u826F\u3011\u7F69\u5728\u94E0\u7532\u5916\u7684\u7EEF\u7EA2\u9635\u7FBD\u7EC7\uFF0C\u8BA9\u4E3B\u5C06\u5728\u4E71\u519B\u4E4B\u4E2D\u4E00\u773C\u53EF\u8FA8\u3002"
-    slot: 8
-    parts:
-    - nodeType: 1
-      partId: 5002
-    - nodeType: 13
-      partId: 5011
-    - nodeType: 14
-      partId: 5020
-    - nodeType: 15
-      partId: 6001
-    - nodeType: 16
-      partId: 6003
-    careers: 03000000
-    stats:
-      maxHp: 12
-      attack: 3
-      defense: 3
-  - id: 7035
-    displayName: "\u8179\u5377\u94C1\u7532"
-    description: "\u3010\u7CBE\u826F\u3011\u4ECE\u8179\u90E8\u5377\u88F9\u81F3\u80CC\u540E\u7684\u94C1\u7532\uFF0C\u8F7B\u4FBF\u8010\u7528\uFF0C\u6DF1\u53D7\u4E0B\u7EA7\u6B66\u58EB\u559C\u7231\u3002"
-    slot: 8
-    parts:
-    - nodeType: 1
+    - nodeType: 8
       partId: 8002
-    - nodeType: 13
+    - nodeType: 18
       partId: 8006
-    - nodeType: 14
+    - nodeType: 19
       partId: 8010
-    careers: 03000000
-    stats:
-      maxHp: 15
-      attack: 0
-      defense: 5
-  - id: 7036
-    displayName: "\u5F71\u5FCD\u88C5\u675F"
-    description: "\u3010\u7A00\u6709\u3011\u6DF1\u8272\u7684\u5FCD\u8005\u88C5\u675F\uFF0C\u6D88\u53BB\u811A\u6B65\u58F0\uFF0C\u4E5F\u6D88\u53BB\u8EAB\u5F62\u3002"
-    slot: 8
-    parts:
-    - nodeType: 1
-      partId: 5005
-    - nodeType: 13
-      partId: 5014
-    - nodeType: 14
-      partId: 5023
-    - nodeType: 15
-      partId: 6001
-    - nodeType: 16
-      partId: 6003
-    careers: 03000000
+    hideHair: 0
+    careers: 
     stats:
       maxHp: 10
-      attack: 5
+      attack: 0
       defense: 3
-  - id: 7037
-    displayName: "\u9ED1\u91D1\u5BB6\u7EB9\u76F4\u5782"
-    description: "\u3010\u7A00\u6709\u3011\u4EE5\u91D1\u7EBF\u7EE3\u51FA\u5BB6\u7EB9\u7684\u9ED1\u8272\u76F4\u5782\uFF0C\u662F\u4E0A\u7EA7\u6B66\u58EB\u51FA\u4ED5\u65F6\u7684\u6B63\u88C5\u3002"
+  - id: 8003
+    displayName: ChosunSet 004
+    description: "\u3010ChosunSet\u3011\u62A4\u7532"
+    category: ChosunSet
     slot: 8
     parts:
-    - nodeType: 1
-      partId: 5006
-    - nodeType: 13
-      partId: 5015
-    - nodeType: 14
-      partId: 5024
-    - nodeType: 15
-      partId: 6001
-    - nodeType: 16
-      partId: 6003
-    careers: 03000000
-    stats:
-      maxHp: 20
-      attack: 2
-      defense: 6
-  - id: 7038
-    displayName: "\u9ED1\u6F06\u5F53\u4E16\u5177\u8DB3"
-    description: "\u3010\u53F2\u8BD7\u3011\u9ED1\u6F06\u94C1\u672D\u5C42\u5C42\u7F00\u5408\u7684\u5F53\u4E16\u5177\u8DB3\uFF0C\u6321\u5F97\u4F4F\u94C1\u70AE\uFF0C\u4E5F\u6321\u5F97\u4F4F\u957F\u67AA\u3002"
-    slot: 8
-    parts:
-    - nodeType: 1
+    - nodeType: 8
       partId: 8003
-    - nodeType: 13
+    - nodeType: 18
       partId: 8007
-    - nodeType: 14
+    - nodeType: 19
       partId: 8011
-    careers: 03000000
+    hideHair: 0
+    careers: 
     stats:
-      maxHp: 30
-      attack: 3
-      defense: 9
-  - id: 7039
-    displayName: "\u8D64\u5907\u5927\u94E0"
-    description: "\u3010\u4F20\u8BF4\u3011\u901A\u4F53\u6731\u7EA2\u7684\u5927\u94E0\u3002\u8D64\u5907\u4E4B\u540D\u4E00\u51FA\uFF0C\u654C\u9635\u672A\u6218\u5148\u4E71\u3002"
+      maxHp: 10
+      attack: 0
+      defense: 3
+  - id: 8004
+    displayName: ChosunSet 005
+    description: "\u3010ChosunSet\u3011\u62A4\u7532"
+    category: ChosunSet
     slot: 8
     parts:
-    - nodeType: 1
+    - nodeType: 8
       partId: 8004
-    - nodeType: 13
+    - nodeType: 18
       partId: 8008
-    - nodeType: 14
+    - nodeType: 19
       partId: 8012
-    careers: 03000000
+    hideHair: 0
+    careers: 
     stats:
-      maxHp: 40
-      attack: 5
-      defense: 12
-  - id: 7040
-    displayName: "\u7EA2\u7EEA\u80F4\u4E38"
-    description: "\u3010\u53F2\u8BD7\u3011\u8D64\u6F06\u5C0F\u672D\u4EE5\u9ED1\u7EEA\u5C42\u5C42\u7F00\u5408\uFF0C\u8F7B\u4FBF\u53C8\u575A\u56FA\uFF0C\u662F\u6B66\u58EB\u6700\u4FE1\u8D56\u7684\u4E00\u9886\u7532\u3002"
+      maxHp: 10
+      attack: 0
+      defense: 3
+  - id: 8013
+    displayName: Elf 01
+    description: "\u3010Elf\u3011\u62A4\u7532"
+    category: Elf
     slot: 8
     parts:
-    - nodeType: 1
-      partId: 5182
-    - nodeType: 13
-      partId: 5187
-    - nodeType: 14
-      partId: 5192
-    - nodeType: 15
-      partId: 6072
-    - nodeType: 16
-      partId: 6077
-    careers: 03000000
+    - nodeType: 18
+      partId: 8013
+    - nodeType: 19
+      partId: 8013
+    hideHair: 0
+    careers: 
     stats:
-      maxHp: 28
-      attack: 4
-      defense: 8
-  - id: 7061
-    displayName: "\u8D64\u7EF3\u8977"
-    description: "\u3010\u7CBE\u826F\u3011\u7528\u6765\u675F\u8D77\u8863\u8896\u7684\u7EA2\u7EF3\u3002\u8896\u5B50\u675F\u8D77\u6765\uFF0C\u6325\u5200\u4FBF\u518D\u65E0\u7275\u7ECA\u3002"
-    slot: 17
+      maxHp: 10
+      attack: 0
+      defense: 3
+  - id: 8014
+    displayName: Elf 02
+    description: "\u3010Elf\u3011\u62A4\u7532"
+    category: Elf
+    slot: 8
     parts:
-    - nodeType: 9
-      partId: 9026
-    careers: 03000000
+    - nodeType: 8
+      partId: 8014
+    - nodeType: 18
+      partId: 8014
+    - nodeType: 19
+      partId: 8014
+    hideHair: 0
+    careers: 
     stats:
-      maxHp: 0
-      attack: 3
-      defense: 0
-  - id: 7062
-    displayName: "\u5F71\u8D70\u62AB\u98CE"
-    description: "\u3010\u7A00\u6709\u3011\u5FCD\u8005\u591C\u884C\u65F6\u62AB\u7684\u6DF1\u8272\u6597\u7BF7\uFF0C\u6708\u5149\u7167\u4E0D\u5230\u5B83\u7684\u8FB9\u7F18\u3002"
-    slot: 17
+      maxHp: 10
+      attack: 0
+      defense: 3
+  - id: 8015
+    displayName: Elf 03
+    description: "\u3010Elf\u3011\u62A4\u7532"
+    category: Elf
+    slot: 8
     parts:
-    - nodeType: 9
-      partId: 9027
-    careers: 03000000
+    - nodeType: 18
+      partId: 8015
+    - nodeType: 19
+      partId: 8015
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 10
+      attack: 0
+      defense: 3
+  - id: 8016
+    displayName: Elf 04
+    description: "\u3010Elf\u3011\u62A4\u7532"
+    category: Elf
+    slot: 8
+    parts:
+    - nodeType: 8
+      partId: 8016
+    - nodeType: 18
+      partId: 8016
+    - nodeType: 19
+      partId: 8016
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 10
+      attack: 0
+      defense: 3
+  - id: 8017
+    displayName: Elf 05
+    description: "\u3010Elf\u3011\u62A4\u7532"
+    category: Elf
+    slot: 8
+    parts:
+    - nodeType: 18
+      partId: 8017
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 10
+      attack: 0
+      defense: 3
+  - id: 8018
+    displayName: Elf 06
+    description: "\u3010Elf\u3011\u62A4\u7532"
+    category: Elf
+    slot: 8
+    parts:
+    - nodeType: 8
+      partId: 8018
+    - nodeType: 18
+      partId: 8018
+    - nodeType: 19
+      partId: 8018
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 10
+      attack: 0
+      defense: 3
+  - id: 8019
+    displayName: Elf 07
+    description: "\u3010Elf\u3011\u62A4\u7532"
+    category: Elf
+    slot: 8
+    parts:
+    - nodeType: 8
+      partId: 8019
+    - nodeType: 18
+      partId: 8019
+    - nodeType: 19
+      partId: 8019
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 10
+      attack: 0
+      defense: 3
+  - id: 8020
+    displayName: Elf 08
+    description: "\u3010Elf\u3011\u62A4\u7532"
+    category: Elf
+    slot: 8
+    parts:
+    - nodeType: 18
+      partId: 8020
+    - nodeType: 19
+      partId: 8020
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 10
+      attack: 0
+      defense: 3
+  - id: 8021
+    displayName: Elf 09
+    description: "\u3010Elf\u3011\u62A4\u7532"
+    category: Elf
+    slot: 8
+    parts:
+    - nodeType: 18
+      partId: 8021
+    - nodeType: 19
+      partId: 8021
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 10
+      attack: 0
+      defense: 3
+  - id: 8022
+    displayName: Elf 10
+    description: "\u3010Elf\u3011\u62A4\u7532"
+    category: Elf
+    slot: 8
+    parts:
+    - nodeType: 8
+      partId: 8022
+    - nodeType: 18
+      partId: 8022
+    - nodeType: 19
+      partId: 8022
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 10
+      attack: 0
+      defense: 3
+  - id: 8023
+    displayName: Elf 11
+    description: "\u3010Elf\u3011\u62A4\u7532"
+    category: Elf
+    slot: 8
+    parts:
+    - nodeType: 18
+      partId: 8023
+    - nodeType: 19
+      partId: 8023
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 10
+      attack: 0
+      defense: 3
+  - id: 8024
+    displayName: Elf 12
+    description: "\u3010Elf\u3011\u62A4\u7532"
+    category: Elf
+    slot: 8
+    parts:
+    - nodeType: 8
+      partId: 8024
+    - nodeType: 18
+      partId: 8024
+    - nodeType: 19
+      partId: 8024
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 10
+      attack: 0
+      defense: 3
+  - id: 8025
+    displayName: Elf 13
+    description: "\u3010Elf\u3011\u62A4\u7532"
+    category: Elf
+    slot: 8
+    parts:
+    - nodeType: 8
+      partId: 8025
+    - nodeType: 18
+      partId: 8025
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 10
+      attack: 0
+      defense: 3
+  - id: 8026
+    displayName: Elf 14
+    description: "\u3010Elf\u3011\u62A4\u7532"
+    category: Elf
+    slot: 8
+    parts:
+    - nodeType: 18
+      partId: 8026
+    - nodeType: 19
+      partId: 8026
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 10
+      attack: 0
+      defense: 3
+  - id: 8027
+    displayName: Elf 15
+    description: "\u3010Elf\u3011\u62A4\u7532"
+    category: Elf
+    slot: 8
+    parts:
+    - nodeType: 18
+      partId: 8027
+    - nodeType: 19
+      partId: 8027
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 10
+      attack: 0
+      defense: 3
+  - id: 8028
+    displayName: Elf 16
+    description: "\u3010Elf\u3011\u62A4\u7532"
+    category: Elf
+    slot: 8
+    parts:
+    - nodeType: 8
+      partId: 8028
+    - nodeType: 18
+      partId: 8028
+    - nodeType: 19
+      partId: 8028
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 10
+      attack: 0
+      defense: 3
+  - id: 8029
+    displayName: Elf 17
+    description: "\u3010Elf\u3011\u62A4\u7532"
+    category: Elf
+    slot: 8
+    parts:
+    - nodeType: 18
+      partId: 8029
+    - nodeType: 19
+      partId: 8029
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 10
+      attack: 0
+      defense: 3
+  - id: 8030
+    displayName: Elf 18
+    description: "\u3010Elf\u3011\u62A4\u7532"
+    category: Elf
+    slot: 8
+    parts:
+    - nodeType: 8
+      partId: 8030
+    - nodeType: 18
+      partId: 8030
+    - nodeType: 19
+      partId: 8030
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 10
+      attack: 0
+      defense: 3
+  - id: 8031
+    displayName: Elf 19
+    description: "\u3010Elf\u3011\u62A4\u7532"
+    category: Elf
+    slot: 8
+    parts:
+    - nodeType: 18
+      partId: 8031
+    - nodeType: 19
+      partId: 8031
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 10
+      attack: 0
+      defense: 3
+  - id: 8032
+    displayName: Legacy 1
+    description: "\u3010Legacy\u3011\u62A4\u7532"
+    category: Legacy
+    slot: 8
+    parts:
+    - nodeType: 8
+      partId: 8032
+    - nodeType: 18
+      partId: 8032
+    - nodeType: 19
+      partId: 8032
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 10
+      attack: 0
+      defense: 3
+  - id: 8033
+    displayName: Legacy 2
+    description: "\u3010Legacy\u3011\u62A4\u7532"
+    category: Legacy
+    slot: 8
+    parts:
+    - nodeType: 8
+      partId: 8033
+    - nodeType: 18
+      partId: 8033
+    - nodeType: 19
+      partId: 8033
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 10
+      attack: 0
+      defense: 3
+  - id: 8034
+    displayName: Legacy 3
+    description: "\u3010Legacy\u3011\u62A4\u7532"
+    category: Legacy
+    slot: 8
+    parts:
+    - nodeType: 8
+      partId: 8034
+    - nodeType: 18
+      partId: 8034
+    - nodeType: 19
+      partId: 8034
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 10
+      attack: 0
+      defense: 3
+  - id: 8035
+    displayName: Legacy 4
+    description: "\u3010Legacy\u3011\u62A4\u7532"
+    category: Legacy
+    slot: 8
+    parts:
+    - nodeType: 8
+      partId: 8035
+    - nodeType: 18
+      partId: 8035
+    - nodeType: 19
+      partId: 8035
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 10
+      attack: 0
+      defense: 3
+  - id: 8036
+    displayName: Legacy 5
+    description: "\u3010Legacy\u3011\u62A4\u7532"
+    category: Legacy
+    slot: 8
+    parts:
+    - nodeType: 8
+      partId: 8036
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 10
+      attack: 0
+      defense: 3
+  - id: 8037
+    displayName: Legacy 6
+    description: "\u3010Legacy\u3011\u62A4\u7532"
+    category: Legacy
+    slot: 8
+    parts:
+    - nodeType: 8
+      partId: 8037
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 10
+      attack: 0
+      defense: 3
+  - id: 8038
+    displayName: Legacy 7
+    description: "\u3010Legacy\u3011\u62A4\u7532"
+    category: Legacy
+    slot: 8
+    parts:
+    - nodeType: 8
+      partId: 8038
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 10
+      attack: 0
+      defense: 3
+  - id: 8039
+    displayName: Legacy 8
+    description: "\u3010Legacy\u3011\u62A4\u7532"
+    category: Legacy
+    slot: 8
+    parts:
+    - nodeType: 8
+      partId: 8039
+    - nodeType: 18
+      partId: 8039
+    - nodeType: 19
+      partId: 8039
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 10
+      attack: 0
+      defense: 3
+  - id: 8040
+    displayName: MS_Orc 01
+    description: "\u3010MS_Orc\u3011\u62A4\u7532"
+    category: MS_Orc
+    slot: 8
+    parts:
+    - nodeType: 8
+      partId: 8040
+    - nodeType: 18
+      partId: 8040
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 10
+      attack: 0
+      defense: 3
+  - id: 8041
+    displayName: MS_Orc 02
+    description: "\u3010MS_Orc\u3011\u62A4\u7532"
+    category: MS_Orc
+    slot: 8
+    parts:
+    - nodeType: 8
+      partId: 8041
+    - nodeType: 18
+      partId: 8041
+    - nodeType: 19
+      partId: 8041
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 10
+      attack: 0
+      defense: 3
+  - id: 8042
+    displayName: MS_Orc 03
+    description: "\u3010MS_Orc\u3011\u62A4\u7532"
+    category: MS_Orc
+    slot: 8
+    parts:
+    - nodeType: 8
+      partId: 8042
+    - nodeType: 18
+      partId: 8042
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 10
+      attack: 0
+      defense: 3
+  - id: 8043
+    displayName: MS_Orc 04
+    description: "\u3010MS_Orc\u3011\u62A4\u7532"
+    category: MS_Orc
+    slot: 8
+    parts:
+    - nodeType: 8
+      partId: 8043
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 10
+      attack: 0
+      defense: 3
+  - id: 8044
+    displayName: PaladinSet 01
+    description: "\u3010PaladinSet\u3011\u62A4\u7532"
+    category: PaladinSet
+    slot: 8
+    parts:
+    - nodeType: 8
+      partId: 8044
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 10
+      attack: 0
+      defense: 3
+  - id: 8045
+    displayName: PaladinSet 02
+    description: "\u3010PaladinSet\u3011\u62A4\u7532"
+    category: PaladinSet
+    slot: 8
+    parts:
+    - nodeType: 8
+      partId: 8045
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 10
+      attack: 0
+      defense: 3
+  - id: 8046
+    displayName: PaladinSet 03
+    description: "\u3010PaladinSet\u3011\u62A4\u7532"
+    category: PaladinSet
+    slot: 8
+    parts:
+    - nodeType: 8
+      partId: 8046
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 10
+      attack: 0
+      defense: 3
+  - id: 8047
+    displayName: PaladinSet 04
+    description: "\u3010PaladinSet\u3011\u62A4\u7532"
+    category: PaladinSet
+    slot: 8
+    parts:
+    - nodeType: 8
+      partId: 8047
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 10
+      attack: 0
+      defense: 3
+  - id: 8048
+    displayName: PaladinSet 05
+    description: "\u3010PaladinSet\u3011\u62A4\u7532"
+    category: PaladinSet
+    slot: 8
+    parts:
+    - nodeType: 8
+      partId: 8048
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 10
+      attack: 0
+      defense: 3
+  - id: 8049
+    displayName: PaladinSet 06
+    description: "\u3010PaladinSet\u3011\u62A4\u7532"
+    category: PaladinSet
+    slot: 8
+    parts:
+    - nodeType: 8
+      partId: 8049
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 10
+      attack: 0
+      defense: 3
+  - id: 8050
+    displayName: PaladinSet 07
+    description: "\u3010PaladinSet\u3011\u62A4\u7532"
+    category: PaladinSet
+    slot: 8
+    parts:
+    - nodeType: 8
+      partId: 8050
+    - nodeType: 18
+      partId: 8051
+    - nodeType: 19
+      partId: 8052
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 10
+      attack: 0
+      defense: 3
+  - id: 8053
+    displayName: RetroHeroes Archer 1
+    description: "\u3010RetroHeroes\u3011\u62A4\u7532"
+    category: RetroHeroes
+    slot: 8
+    parts:
+    - nodeType: 8
+      partId: 8053
+    - nodeType: 18
+      partId: 8053
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 10
+      attack: 0
+      defense: 3
+  - id: 8054
+    displayName: RetroHeroes Archer 2
+    description: "\u3010RetroHeroes\u3011\u62A4\u7532"
+    category: RetroHeroes
+    slot: 8
+    parts:
+    - nodeType: 8
+      partId: 8054
+    - nodeType: 18
+      partId: 8054
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 10
+      attack: 0
+      defense: 3
+  - id: 8055
+    displayName: RetroHeroes Healer 1
+    description: "\u3010RetroHeroes\u3011\u62A4\u7532"
+    category: RetroHeroes
+    slot: 8
+    parts:
+    - nodeType: 8
+      partId: 8055
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 10
+      attack: 0
+      defense: 3
+  - id: 8056
+    displayName: RetroHeroes Healer 2
+    description: "\u3010RetroHeroes\u3011\u62A4\u7532"
+    category: RetroHeroes
+    slot: 8
+    parts:
+    - nodeType: 8
+      partId: 8056
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 10
+      attack: 0
+      defense: 3
+  - id: 8057
+    displayName: RetroHeroes Knight 1
+    description: "\u3010RetroHeroes\u3011\u62A4\u7532"
+    category: RetroHeroes
+    slot: 8
+    parts:
+    - nodeType: 8
+      partId: 8057
+    - nodeType: 18
+      partId: 8057
+    - nodeType: 19
+      partId: 8057
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 10
+      attack: 0
+      defense: 3
+  - id: 8058
+    displayName: RetroHeroes Knight 2
+    description: "\u3010RetroHeroes\u3011\u62A4\u7532"
+    category: RetroHeroes
+    slot: 8
+    parts:
+    - nodeType: 8
+      partId: 8058
+    - nodeType: 18
+      partId: 8058
+    - nodeType: 19
+      partId: 8058
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 10
+      attack: 0
+      defense: 3
+  - id: 8059
+    displayName: RetroHeroes Rogue 1
+    description: "\u3010RetroHeroes\u3011\u62A4\u7532"
+    category: RetroHeroes
+    slot: 8
+    parts:
+    - nodeType: 8
+      partId: 8059
+    - nodeType: 18
+      partId: 8059
+    - nodeType: 19
+      partId: 8059
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 10
+      attack: 0
+      defense: 3
+  - id: 8060
+    displayName: RetroHeroes Rogue 2
+    description: "\u3010RetroHeroes\u3011\u62A4\u7532"
+    category: RetroHeroes
+    slot: 8
+    parts:
+    - nodeType: 8
+      partId: 8060
+    - nodeType: 18
+      partId: 8060
+    - nodeType: 19
+      partId: 8060
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 10
+      attack: 0
+      defense: 3
+  - id: 8061
+    displayName: RetroHeroes Sorcerer
+    description: "\u3010RetroHeroes\u3011\u62A4\u7532"
+    category: RetroHeroes
+    slot: 8
+    parts:
+    - nodeType: 8
+      partId: 8061
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 10
+      attack: 0
+      defense: 3
+  - id: 8062
+    displayName: Undead 01
+    description: "\u3010Undead\u3011\u62A4\u7532"
+    category: Undead
+    slot: 8
+    parts:
+    - nodeType: 8
+      partId: 8062
+    - nodeType: 18
+      partId: 8062
+    - nodeType: 19
+      partId: 8062
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 10
+      attack: 0
+      defense: 3
+  - id: 8063
+    displayName: Undead 02
+    description: "\u3010Undead\u3011\u62A4\u7532"
+    category: Undead
+    slot: 8
+    parts:
+    - nodeType: 8
+      partId: 8063
+    - nodeType: 18
+      partId: 8063
+    - nodeType: 19
+      partId: 8063
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 10
+      attack: 0
+      defense: 3
+  - id: 8064
+    displayName: Undead 03
+    description: "\u3010Undead\u3011\u62A4\u7532"
+    category: Undead
+    slot: 8
+    parts:
+    - nodeType: 8
+      partId: 8064
+    - nodeType: 18
+      partId: 8064
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 10
+      attack: 0
+      defense: 3
+  - id: 8065
+    displayName: Undead 04
+    description: "\u3010Undead\u3011\u62A4\u7532"
+    category: Undead
+    slot: 8
+    parts:
+    - nodeType: 8
+      partId: 8065
+    - nodeType: 18
+      partId: 8065
+    - nodeType: 19
+      partId: 8065
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 10
+      attack: 0
+      defense: 3
+  - id: 8066
+    displayName: Undead 05
+    description: "\u3010Undead\u3011\u62A4\u7532"
+    category: Undead
+    slot: 8
+    parts:
+    - nodeType: 8
+      partId: 8066
+    - nodeType: 18
+      partId: 8066
+    - nodeType: 19
+      partId: 8066
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 10
+      attack: 0
+      defense: 3
+  - id: 8067
+    displayName: Undead 06
+    description: "\u3010Undead\u3011\u62A4\u7532"
+    category: Undead
+    slot: 8
+    parts:
+    - nodeType: 8
+      partId: 8067
+    - nodeType: 18
+      partId: 8067
+    - nodeType: 19
+      partId: 8067
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 10
+      attack: 0
+      defense: 3
+  - id: 8068
+    displayName: Undead 07
+    description: "\u3010Undead\u3011\u62A4\u7532"
+    category: Undead
+    slot: 8
+    parts:
+    - nodeType: 8
+      partId: 8068
+    - nodeType: 18
+      partId: 8068
+    - nodeType: 19
+      partId: 8068
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 10
+      attack: 0
+      defense: 3
+  - id: 8069
+    displayName: Ver121 1
+    description: "\u3010Ver121\u3011\u62A4\u7532"
+    category: Ver121
+    slot: 8
+    parts:
+    - nodeType: 8
+      partId: 8069
+    - nodeType: 18
+      partId: 8069
+    - nodeType: 19
+      partId: 8069
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 10
+      attack: 0
+      defense: 3
+  - id: 8070
+    displayName: Ver300 01
+    description: "\u3010Ver300\u3011\u62A4\u7532"
+    category: Ver300
+    slot: 8
+    parts:
+    - nodeType: 8
+      partId: 8070
+    - nodeType: 18
+      partId: 8070
+    - nodeType: 19
+      partId: 8070
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 10
+      attack: 0
+      defense: 3
+  - id: 8071
+    displayName: Ver300 02
+    description: "\u3010Ver300\u3011\u62A4\u7532"
+    category: Ver300
+    slot: 8
+    parts:
+    - nodeType: 8
+      partId: 8071
+    - nodeType: 18
+      partId: 8071
+    - nodeType: 19
+      partId: 8071
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 10
+      attack: 0
+      defense: 3
+  - id: 8072
+    displayName: Ver300 03
+    description: "\u3010Ver300\u3011\u62A4\u7532"
+    category: Ver300
+    slot: 8
+    parts:
+    - nodeType: 8
+      partId: 8072
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 10
+      attack: 0
+      defense: 3
+  - id: 8073
+    displayName: Ver300 04
+    description: "\u3010Ver300\u3011\u62A4\u7532"
+    category: Ver300
+    slot: 8
+    parts:
+    - nodeType: 8
+      partId: 8073
+    - nodeType: 18
+      partId: 8073
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 10
+      attack: 0
+      defense: 3
+  - id: 8074
+    displayName: Ver300 05
+    description: "\u3010Ver300\u3011\u62A4\u7532"
+    category: Ver300
+    slot: 8
+    parts:
+    - nodeType: 8
+      partId: 8074
+    - nodeType: 18
+      partId: 8074
+    - nodeType: 19
+      partId: 8074
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 10
+      attack: 0
+      defense: 3
+  - id: 8075
+    displayName: Ver300 06
+    description: "\u3010Ver300\u3011\u62A4\u7532"
+    category: Ver300
+    slot: 8
+    parts:
+    - nodeType: 8
+      partId: 8075
+    - nodeType: 18
+      partId: 8075
+    - nodeType: 19
+      partId: 8075
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 10
+      attack: 0
+      defense: 3
+  - id: 8076
+    displayName: Ver300 07
+    description: "\u3010Ver300\u3011\u62A4\u7532"
+    category: Ver300
+    slot: 8
+    parts:
+    - nodeType: 8
+      partId: 8076
+    - nodeType: 18
+      partId: 8076
+    - nodeType: 19
+      partId: 8076
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 10
+      attack: 0
+      defense: 3
+  - id: 8077
+    displayName: Ver300 08
+    description: "\u3010Ver300\u3011\u62A4\u7532"
+    category: Ver300
+    slot: 8
+    parts:
+    - nodeType: 8
+      partId: 8077
+    - nodeType: 18
+      partId: 8077
+    - nodeType: 19
+      partId: 8077
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 10
+      attack: 0
+      defense: 3
+  - id: 8078
+    displayName: Ver300 09
+    description: "\u3010Ver300\u3011\u62A4\u7532"
+    category: Ver300
+    slot: 8
+    parts:
+    - nodeType: 8
+      partId: 8078
+    - nodeType: 18
+      partId: 8078
+    - nodeType: 19
+      partId: 8078
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 10
+      attack: 0
+      defense: 3
+  - id: 8079
+    displayName: Ver300 10
+    description: "\u3010Ver300\u3011\u62A4\u7532"
+    category: Ver300
+    slot: 8
+    parts:
+    - nodeType: 8
+      partId: 8079
+    - nodeType: 18
+      partId: 8079
+    - nodeType: 19
+      partId: 8079
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 10
+      attack: 0
+      defense: 3
+  - id: 8080
+    displayName: Ver300 12
+    description: "\u3010Ver300\u3011\u62A4\u7532"
+    category: Ver300
+    slot: 8
+    parts:
+    - nodeType: 8
+      partId: 8080
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 10
+      attack: 0
+      defense: 3
+  - id: 9000
+    displayName: ChosunSet 001
+    description: "\u3010ChosunSet\u3011\u5934\u76D4"
+    category: ChosunSet
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7000
+    hideHair: 0
+    careers: 
     stats:
       maxHp: 5
-      attack: 3
-      defense: 1
-  - id: 7063
-    displayName: "\u8D64\u6BCD\u8863"
-    description: "\u3010\u53F2\u8BD7\u3011\u80CC\u5728\u8EAB\u540E\u9F13\u98CE\u800C\u8D77\u7684\u8D64\u8272\u6BCD\u8863\uFF0C\u80FD\u6321\u4F4F\u80CC\u540E\u5C04\u6765\u7684\u6D41\u77E2\u3002\u53EA\u6709\u7CBE\u9510\u4F7F\u756A\u624D\u6709\u8D44\u683C\u80CC\u8D1F\u3002"
-    slot: 17
-    parts:
-    - nodeType: 9
-      partId: 9024
-    careers: 03000000
-    stats:
-      maxHp: 25
-      attack: 2
-      defense: 3
-  - id: 7064
-    displayName: "\u65ED\u65E5\u6307\u7269"
-    description: "\u3010\u53F2\u8BD7\u3011\u63D2\u5728\u80CC\u540E\u7684\u65ED\u65E5\u65D7\u6307\u7269\u3002\u65D7\u5728\uFF0C\u9635\u5C31\u5728\u3002"
-    slot: 17
-    parts:
-    - nodeType: 9
-      partId: 9036
-    careers: 03000000
-    stats:
-      maxHp: 12
-      attack: 5
+      attack: 0
       defense: 2
-  - id: 7101
-    displayName: "\u8D64\u7FBD\u94C1\u536B\u76D4"
-    description: "\u3010\u53F2\u8BD7\u3011\u94A2\u94C1\u5706\u76D4\u9876\u7740\u4E00\u9053\u8D64\u8272\u7FBD\u51A0\uFF0C\u51B2\u950B\u65F6\u5982\u540C\u4E00\u56E2\u71C3\u70E7\u7684\u706B\u3002"
+  - id: 9001
+    displayName: ChosunSet 002
+    description: "\u3010ChosunSet\u3011\u5934\u76D4"
+    category: ChosunSet
     slot: 7
     parts:
-    - nodeType: 2
-      partId: 7140
-    careers: 02000000
-    stats:
-      maxHp: 18
-      attack: 1
-      defense: 7
-  - id: 7131
-    displayName: "\u94C1\u536B\u80F8\u7532"
-    description: "\u3010\u53F2\u8BD7\u3011\u7CBE\u94A2\u80F8\u7532\u5916\u7F69\u4E00\u4EF6\u7EE3\u91D1\u5341\u5B57\u7684\u8D64\u8272\u7F69\u888D\uFF0C\u662F\u738B\u56FD\u94C1\u536B\u7684\u5236\u5F0F\u88C5\u675F\u3002"
-    slot: 8
-    parts:
-    - nodeType: 1
-      partId: 5184
-    - nodeType: 13
-      partId: 5189
-    - nodeType: 14
-      partId: 5194
-    - nodeType: 15
-      partId: 6074
-    - nodeType: 16
-      partId: 6079
-    careers: 02000000
-    stats:
-      maxHp: 35
-      attack: 1
-      defense: 11
-  - id: 7161
-    displayName: "\u94C1\u536B\u7EA2\u62AB\u98CE"
-    description: "\u3010\u53F2\u8BD7\u3011\u8FB9\u7F18\u9576\u91D1\u7684\u539A\u91CD\u7EA2\u62AB\u98CE\u3002\u62AB\u4E0A\u5B83\uFF0C\u5C31\u610F\u5473\u7740\u8981\u7AD9\u5728\u6240\u6709\u4EBA\u524D\u9762\u3002"
-    slot: 17
-    parts:
-    - nodeType: 9
-      partId: 9038
-    careers: 02000000
-    stats:
-      maxHp: 25
-      attack: 1
-      defense: 4
-  - id: 7201
-    displayName: "\u6797\u884C\u8005\u515C\u5E3D"
-    description: "\u3010\u53F2\u8BD7\u3011\u957F\u5C3E\u7EFF\u515C\u5E3D\u63D2\u7740\u4E00\u6839\u96C0\u7FBD\uFF0C\u80FD\u628A\u4EBA\u6574\u4E2A\u85CF\u8FDB\u6811\u5F71\u91CC\u3002"
-    slot: 7
-    parts:
-    - nodeType: 2
-      partId: 7137
-    careers: 04000000
-    stats:
-      maxHp: 8
-      attack: 5
-      defense: 3
-  - id: 7231
-    displayName: "\u6797\u884C\u8005\u76AE\u7532"
-    description: "\u3010\u53F2\u8BD7\u3011\u7EFF\u8272\u77ED\u8863\u5916\u5957\u97A3\u76AE\u80CC\u5FC3\uFF0C\u659C\u630E\u7740\u7BAD\u5E26\uFF0C\u8DD1\u8D77\u6765\u6084\u65E0\u58F0\u606F\u3002"
-    slot: 8
-    parts:
-    - nodeType: 1
-      partId: 5181
-    - nodeType: 13
-      partId: 5186
-    - nodeType: 14
-      partId: 5191
-    - nodeType: 15
-      partId: 6071
-    - nodeType: 16
-      partId: 6076
-    careers: 04000000
-    stats:
-      maxHp: 20
-      attack: 5
-      defense: 5
-  - id: 7261
-    displayName: "\u7EA2\u7FBD\u7BAD\u888B"
-    description: "\u3010\u53F2\u8BD7\u3011\u659C\u80CC\u7684\u76AE\u9769\u7BAD\u888B\uFF0C\u6EE1\u63D2\u7EA2\u767D\u7BAD\u7FBD\u3002\u7BAD\u5C3D\u4E4B\u524D\uFF0C\u730E\u7269\u5C31\u5DF2\u5012\u4E0B\u3002"
-    slot: 17
-    parts:
-    - nodeType: 9
-      partId: 9035
-    careers: 04000000
+    - nodeType: 7
+      partId: 7001
+    hideHair: 0
+    careers: 
     stats:
       maxHp: 5
-      attack: 6
-      defense: 1
-  - id: 7301
-    displayName: "\u661F\u8F89\u5C16\u5E3D"
-    description: "\u3010\u53F2\u8BD7\u3011\u7F00\u7740\u91D1\u661F\u7684\u5BBD\u6A90\u5C16\u5E3D\uFF0C\u5E3D\u5C16\u603B\u4F1A\u671D\u65BD\u6CD5\u8005\u601D\u8003\u7684\u65B9\u5411\u504F\u53BB\u3002"
+      attack: 0
+      defense: 2
+  - id: 9002
+    displayName: ChosunSet 003
+    description: "\u3010ChosunSet\u3011\u5934\u76D4"
+    category: ChosunSet
     slot: 7
     parts:
-    - nodeType: 2
+    - nodeType: 7
+      partId: 7002
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9003
+    displayName: ChosunSet 004
+    description: "\u3010ChosunSet\u3011\u5934\u76D4"
+    category: ChosunSet
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7003
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9004
+    displayName: ChosunSet 005
+    description: "\u3010ChosunSet\u3011\u5934\u76D4"
+    category: ChosunSet
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7004
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9005
+    displayName: ChosunSet 006
+    description: "\u3010ChosunSet\u3011\u5934\u76D4"
+    category: ChosunSet
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7005
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9006
+    displayName: ChosunSet 007
+    description: "\u3010ChosunSet\u3011\u5934\u76D4"
+    category: ChosunSet
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7006
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9007
+    displayName: ChosunSet 008
+    description: "\u3010ChosunSet\u3011\u5934\u76D4"
+    category: ChosunSet
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7007
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9008
+    displayName: ChosunSet 009
+    description: "\u3010ChosunSet\u3011\u5934\u76D4"
+    category: ChosunSet
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7008
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9009
+    displayName: ChosunSet 010
+    description: "\u3010ChosunSet\u3011\u5934\u76D4"
+    category: ChosunSet
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7009
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9010
+    displayName: ChosunSet 011
+    description: "\u3010ChosunSet\u3011\u5934\u76D4"
+    category: ChosunSet
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7010
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9011
+    displayName: ChosunSet 012
+    description: "\u3010ChosunSet\u3011\u5934\u76D4"
+    category: ChosunSet
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7011
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9012
+    displayName: Elf 01
+    description: "\u3010Elf\u3011\u5934\u76D4"
+    category: Elf
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7012
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9013
+    displayName: Elf 02
+    description: "\u3010Elf\u3011\u5934\u76D4"
+    category: Elf
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7013
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9014
+    displayName: Elf 03
+    description: "\u3010Elf\u3011\u5934\u76D4"
+    category: Elf
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7014
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9015
+    displayName: Elf 04
+    description: "\u3010Elf\u3011\u5934\u76D4"
+    category: Elf
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7015
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9016
+    displayName: Elf 05
+    description: "\u3010Elf\u3011\u5934\u76D4"
+    category: Elf
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7016
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9017
+    displayName: Elf 06
+    description: "\u3010Elf\u3011\u5934\u76D4"
+    category: Elf
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7017
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9018
+    displayName: Elf 07
+    description: "\u3010Elf\u3011\u5934\u76D4"
+    category: Elf
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7018
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9019
+    displayName: Elf 08
+    description: "\u3010Elf\u3011\u5934\u76D4"
+    category: Elf
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7019
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9020
+    displayName: Elf 09
+    description: "\u3010Elf\u3011\u5934\u76D4"
+    category: Elf
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7020
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9021
+    displayName: Elf 10
+    description: "\u3010Elf\u3011\u5934\u76D4"
+    category: Elf
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7021
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9022
+    displayName: Elf 11
+    description: "\u3010Elf\u3011\u5934\u76D4"
+    category: Elf
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7022
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9023
+    displayName: Elf 12
+    description: "\u3010Elf\u3011\u5934\u76D4"
+    category: Elf
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7023
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9024
+    displayName: Elf 13
+    description: "\u3010Elf\u3011\u5934\u76D4"
+    category: Elf
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7024
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9025
+    displayName: Elf 14
+    description: "\u3010Elf\u3011\u5934\u76D4"
+    category: Elf
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7025
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9026
+    displayName: Elf 15
+    description: "\u3010Elf\u3011\u5934\u76D4"
+    category: Elf
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7026
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9027
+    displayName: Elf 16
+    description: "\u3010Elf\u3011\u5934\u76D4"
+    category: Elf
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7027
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9028
+    displayName: Elf 17
+    description: "\u3010Elf\u3011\u5934\u76D4"
+    category: Elf
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7028
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9029
+    displayName: Elf 18
+    description: "\u3010Elf\u3011\u5934\u76D4"
+    category: Elf
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7029
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9030
+    displayName: Elf 19
+    description: "\u3010Elf\u3011\u5934\u76D4"
+    category: Elf
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7030
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9031
+    displayName: Elf 20
+    description: "\u3010Elf\u3011\u5934\u76D4"
+    category: Elf
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7031
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9032
+    displayName: Legacy F SR
+    description: "\u3010Legacy\u3011\u5934\u76D4"
+    category: Legacy
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7032
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9033
+    displayName: Legacy 1
+    description: "\u3010Legacy\u3011\u5934\u76D4"
+    category: Legacy
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7033
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9034
+    displayName: Legacy 2
+    description: "\u3010Legacy\u3011\u5934\u76D4"
+    category: Legacy
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7034
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9035
+    displayName: Legacy 3
+    description: "\u3010Legacy\u3011\u5934\u76D4"
+    category: Legacy
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7035
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9036
+    displayName: Legacy 4
+    description: "\u3010Legacy\u3011\u5934\u76D4"
+    category: Legacy
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7036
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9037
+    displayName: Legacy 5
+    description: "\u3010Legacy\u3011\u5934\u76D4"
+    category: Legacy
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7037
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9038
+    displayName: Legacy 6
+    description: "\u3010Legacy\u3011\u5934\u76D4"
+    category: Legacy
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7038
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9039
+    displayName: Legacy 7
+    description: "\u3010Legacy\u3011\u5934\u76D4"
+    category: Legacy
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7039
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9040
+    displayName: Legacy 8
+    description: "\u3010Legacy\u3011\u5934\u76D4"
+    category: Legacy
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7040
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9041
+    displayName: Legacy 9
+    description: "\u3010Legacy\u3011\u5934\u76D4"
+    category: Legacy
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7041
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9042
+    displayName: MS_Orc 02
+    description: "\u3010MS_Orc\u3011\u5934\u76D4"
+    category: MS_Orc
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7042
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9043
+    displayName: MS_Orc 03
+    description: "\u3010MS_Orc\u3011\u5934\u76D4"
+    category: MS_Orc
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7043
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9044
+    displayName: MS_Orc 04
+    description: "\u3010MS_Orc\u3011\u5934\u76D4"
+    category: MS_Orc
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7044
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9045
+    displayName: MS_Orc 05
+    description: "\u3010MS_Orc\u3011\u5934\u76D4"
+    category: MS_Orc
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7045
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9046
+    displayName: MS_Orc 06
+    description: "\u3010MS_Orc\u3011\u5934\u76D4"
+    category: MS_Orc
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7046
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9047
+    displayName: ModernPackVer1 m01
+    description: "\u3010ModernPackVer1\u3011\u5934\u76D4"
+    category: ModernPackVer1
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7047
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9048
+    displayName: ModernPackVer1 m01 black
+    description: "\u3010ModernPackVer1\u3011\u5934\u76D4"
+    category: ModernPackVer1
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7048
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9049
+    displayName: ModernPackVer1 m01 blonde
+    description: "\u3010ModernPackVer1\u3011\u5934\u76D4"
+    category: ModernPackVer1
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7049
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9050
+    displayName: ModernPackVer1 m01 brown
+    description: "\u3010ModernPackVer1\u3011\u5934\u76D4"
+    category: ModernPackVer1
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7050
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9051
+    displayName: ModernPackVer1 m01 color
+    description: "\u3010ModernPackVer1\u3011\u5934\u76D4"
+    category: ModernPackVer1
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7051
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9052
+    displayName: ModernPackVer1 m02
+    description: "\u3010ModernPackVer1\u3011\u5934\u76D4"
+    category: ModernPackVer1
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7052
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9053
+    displayName: ModernPackVer1 m02 black
+    description: "\u3010ModernPackVer1\u3011\u5934\u76D4"
+    category: ModernPackVer1
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7053
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9054
+    displayName: ModernPackVer1 m02 blonde
+    description: "\u3010ModernPackVer1\u3011\u5934\u76D4"
+    category: ModernPackVer1
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7054
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9055
+    displayName: ModernPackVer1 m02 brown
+    description: "\u3010ModernPackVer1\u3011\u5934\u76D4"
+    category: ModernPackVer1
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7055
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9056
+    displayName: ModernPackVer1 m02 color
+    description: "\u3010ModernPackVer1\u3011\u5934\u76D4"
+    category: ModernPackVer1
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7056
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9057
+    displayName: ModernPackVer1 m03
+    description: "\u3010ModernPackVer1\u3011\u5934\u76D4"
+    category: ModernPackVer1
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7057
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9058
+    displayName: ModernPackVer1 m03 black
+    description: "\u3010ModernPackVer1\u3011\u5934\u76D4"
+    category: ModernPackVer1
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7058
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9059
+    displayName: ModernPackVer1 m03 blonde
+    description: "\u3010ModernPackVer1\u3011\u5934\u76D4"
+    category: ModernPackVer1
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7059
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9060
+    displayName: ModernPackVer1 m03 brown
+    description: "\u3010ModernPackVer1\u3011\u5934\u76D4"
+    category: ModernPackVer1
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7060
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9061
+    displayName: ModernPackVer1 m03 color
+    description: "\u3010ModernPackVer1\u3011\u5934\u76D4"
+    category: ModernPackVer1
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7061
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9062
+    displayName: ModernPackVer1 m04
+    description: "\u3010ModernPackVer1\u3011\u5934\u76D4"
+    category: ModernPackVer1
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7062
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9063
+    displayName: ModernPackVer1 m04 black
+    description: "\u3010ModernPackVer1\u3011\u5934\u76D4"
+    category: ModernPackVer1
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7063
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9064
+    displayName: ModernPackVer1 m04 blonde
+    description: "\u3010ModernPackVer1\u3011\u5934\u76D4"
+    category: ModernPackVer1
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7064
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9065
+    displayName: ModernPackVer1 m04 brown
+    description: "\u3010ModernPackVer1\u3011\u5934\u76D4"
+    category: ModernPackVer1
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7065
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9066
+    displayName: ModernPackVer1 m04 color
+    description: "\u3010ModernPackVer1\u3011\u5934\u76D4"
+    category: ModernPackVer1
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7066
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9067
+    displayName: ModernPackVer1 m05
+    description: "\u3010ModernPackVer1\u3011\u5934\u76D4"
+    category: ModernPackVer1
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7067
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9068
+    displayName: ModernPackVer1 m05 black
+    description: "\u3010ModernPackVer1\u3011\u5934\u76D4"
+    category: ModernPackVer1
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7068
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9069
+    displayName: ModernPackVer1 m05 blonde
+    description: "\u3010ModernPackVer1\u3011\u5934\u76D4"
+    category: ModernPackVer1
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7069
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9070
+    displayName: ModernPackVer1 m05 brown
+    description: "\u3010ModernPackVer1\u3011\u5934\u76D4"
+    category: ModernPackVer1
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7070
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9071
+    displayName: ModernPackVer1 m05 color
+    description: "\u3010ModernPackVer1\u3011\u5934\u76D4"
+    category: ModernPackVer1
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7071
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9072
+    displayName: ModernPackVer1 m06
+    description: "\u3010ModernPackVer1\u3011\u5934\u76D4"
+    category: ModernPackVer1
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7072
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9073
+    displayName: ModernPackVer1 m06 black
+    description: "\u3010ModernPackVer1\u3011\u5934\u76D4"
+    category: ModernPackVer1
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7073
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9074
+    displayName: ModernPackVer1 m06 blonde
+    description: "\u3010ModernPackVer1\u3011\u5934\u76D4"
+    category: ModernPackVer1
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7074
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9075
+    displayName: ModernPackVer1 m06 brown
+    description: "\u3010ModernPackVer1\u3011\u5934\u76D4"
+    category: ModernPackVer1
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7075
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9076
+    displayName: ModernPackVer1 m06 color
+    description: "\u3010ModernPackVer1\u3011\u5934\u76D4"
+    category: ModernPackVer1
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7076
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9077
+    displayName: ModernPackVer1 m07
+    description: "\u3010ModernPackVer1\u3011\u5934\u76D4"
+    category: ModernPackVer1
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7077
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9078
+    displayName: ModernPackVer1 m07 black
+    description: "\u3010ModernPackVer1\u3011\u5934\u76D4"
+    category: ModernPackVer1
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7078
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9079
+    displayName: ModernPackVer1 m07 blonde
+    description: "\u3010ModernPackVer1\u3011\u5934\u76D4"
+    category: ModernPackVer1
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7079
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9080
+    displayName: ModernPackVer1 m07 brown
+    description: "\u3010ModernPackVer1\u3011\u5934\u76D4"
+    category: ModernPackVer1
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7080
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9081
+    displayName: ModernPackVer1 m07 color
+    description: "\u3010ModernPackVer1\u3011\u5934\u76D4"
+    category: ModernPackVer1
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7081
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9082
+    displayName: ModernPackVer1 m08
+    description: "\u3010ModernPackVer1\u3011\u5934\u76D4"
+    category: ModernPackVer1
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7082
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9083
+    displayName: ModernPackVer1 m08 black
+    description: "\u3010ModernPackVer1\u3011\u5934\u76D4"
+    category: ModernPackVer1
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7083
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9084
+    displayName: ModernPackVer1 m08 blonde
+    description: "\u3010ModernPackVer1\u3011\u5934\u76D4"
+    category: ModernPackVer1
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7084
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9085
+    displayName: ModernPackVer1 m08 brown
+    description: "\u3010ModernPackVer1\u3011\u5934\u76D4"
+    category: ModernPackVer1
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7085
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9086
+    displayName: ModernPackVer1 m08 color
+    description: "\u3010ModernPackVer1\u3011\u5934\u76D4"
+    category: ModernPackVer1
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7086
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9087
+    displayName: ModernPackVer1 m09
+    description: "\u3010ModernPackVer1\u3011\u5934\u76D4"
+    category: ModernPackVer1
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7087
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9088
+    displayName: ModernPackVer1 m09 black
+    description: "\u3010ModernPackVer1\u3011\u5934\u76D4"
+    category: ModernPackVer1
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7088
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9089
+    displayName: ModernPackVer1 m09 blonde
+    description: "\u3010ModernPackVer1\u3011\u5934\u76D4"
+    category: ModernPackVer1
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7089
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9090
+    displayName: ModernPackVer1 m09 brown
+    description: "\u3010ModernPackVer1\u3011\u5934\u76D4"
+    category: ModernPackVer1
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7090
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9091
+    displayName: ModernPackVer1 m09 color
+    description: "\u3010ModernPackVer1\u3011\u5934\u76D4"
+    category: ModernPackVer1
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7091
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9092
+    displayName: ModernPackVer1 m10
+    description: "\u3010ModernPackVer1\u3011\u5934\u76D4"
+    category: ModernPackVer1
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7092
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9093
+    displayName: ModernPackVer1 m10 black
+    description: "\u3010ModernPackVer1\u3011\u5934\u76D4"
+    category: ModernPackVer1
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7093
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9094
+    displayName: ModernPackVer1 m10 blonde
+    description: "\u3010ModernPackVer1\u3011\u5934\u76D4"
+    category: ModernPackVer1
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7094
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9095
+    displayName: ModernPackVer1 m10 brown
+    description: "\u3010ModernPackVer1\u3011\u5934\u76D4"
+    category: ModernPackVer1
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7095
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9096
+    displayName: ModernPackVer1 m10 color
+    description: "\u3010ModernPackVer1\u3011\u5934\u76D4"
+    category: ModernPackVer1
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7096
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9097
+    displayName: ModernPackVer1 m11
+    description: "\u3010ModernPackVer1\u3011\u5934\u76D4"
+    category: ModernPackVer1
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7097
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9098
+    displayName: ModernPackVer1 m11 black
+    description: "\u3010ModernPackVer1\u3011\u5934\u76D4"
+    category: ModernPackVer1
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7098
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9099
+    displayName: ModernPackVer1 m11 blonde
+    description: "\u3010ModernPackVer1\u3011\u5934\u76D4"
+    category: ModernPackVer1
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7099
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9100
+    displayName: ModernPackVer1 m11 brown
+    description: "\u3010ModernPackVer1\u3011\u5934\u76D4"
+    category: ModernPackVer1
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7100
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9101
+    displayName: ModernPackVer1 m11 color
+    description: "\u3010ModernPackVer1\u3011\u5934\u76D4"
+    category: ModernPackVer1
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7101
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9102
+    displayName: PaladinSet 01
+    description: "\u3010PaladinSet\u3011\u5934\u76D4"
+    category: PaladinSet
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7102
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9103
+    displayName: PaladinSet 02
+    description: "\u3010PaladinSet\u3011\u5934\u76D4"
+    category: PaladinSet
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7103
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9104
+    displayName: PaladinSet 03
+    description: "\u3010PaladinSet\u3011\u5934\u76D4"
+    category: PaladinSet
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7104
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9105
+    displayName: PaladinSet 04
+    description: "\u3010PaladinSet\u3011\u5934\u76D4"
+    category: PaladinSet
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7105
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9106
+    displayName: RetroHeroes Archer 1
+    description: "\u3010RetroHeroes\u3011\u5934\u76D4"
+    category: RetroHeroes
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7106
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9107
+    displayName: RetroHeroes Archer 2
+    description: "\u3010RetroHeroes\u3011\u5934\u76D4"
+    category: RetroHeroes
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7107
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9108
+    displayName: RetroHeroes Healer 1
+    description: "\u3010RetroHeroes\u3011\u5934\u76D4"
+    category: RetroHeroes
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7108
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9109
+    displayName: RetroHeroes Healer 2
+    description: "\u3010RetroHeroes\u3011\u5934\u76D4"
+    category: RetroHeroes
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7109
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9110
+    displayName: RetroHeroes Knight 1
+    description: "\u3010RetroHeroes\u3011\u5934\u76D4"
+    category: RetroHeroes
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7110
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9111
+    displayName: RetroHeroes Knight 2
+    description: "\u3010RetroHeroes\u3011\u5934\u76D4"
+    category: RetroHeroes
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7111
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9112
+    displayName: RetroHeroes Rogue 1
+    description: "\u3010RetroHeroes\u3011\u5934\u76D4"
+    category: RetroHeroes
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7112
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9113
+    displayName: RetroHeroes Rogue 2
+    description: "\u3010RetroHeroes\u3011\u5934\u76D4"
+    category: RetroHeroes
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7113
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9114
+    displayName: RetroHeroes Sorcerer
+    description: "\u3010RetroHeroes\u3011\u5934\u76D4"
+    category: RetroHeroes
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7114
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9115
+    displayName: RetroHeroes Sorceress
+    description: "\u3010RetroHeroes\u3011\u5934\u76D4"
+    category: RetroHeroes
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7115
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9116
+    displayName: Undead 01
+    description: "\u3010Undead\u3011\u5934\u76D4"
+    category: Undead
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7116
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9117
+    displayName: Undead 02
+    description: "\u3010Undead\u3011\u5934\u76D4"
+    category: Undead
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7117
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9118
+    displayName: Undead 03
+    description: "\u3010Undead\u3011\u5934\u76D4"
+    category: Undead
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7118
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9119
+    displayName: Undead 04
+    description: "\u3010Undead\u3011\u5934\u76D4"
+    category: Undead
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7119
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9120
+    displayName: Undead 05
+    description: "\u3010Undead\u3011\u5934\u76D4"
+    category: Undead
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7120
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9121
+    displayName: Undead 06
+    description: "\u3010Undead\u3011\u5934\u76D4"
+    category: Undead
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7121
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9122
+    displayName: Undead 07
+    description: "\u3010Undead\u3011\u5934\u76D4"
+    category: Undead
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7122
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9123
+    displayName: Ver121 1
+    description: "\u3010Ver121\u3011\u5934\u76D4"
+    category: Ver121
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7123
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9124
+    displayName: Ver121 2
+    description: "\u3010Ver121\u3011\u5934\u76D4"
+    category: Ver121
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7124
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9125
+    displayName: Ver121 3
+    description: "\u3010Ver121\u3011\u5934\u76D4"
+    category: Ver121
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7125
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9126
+    displayName: Ver300 01
+    description: "\u3010Ver300\u3011\u5934\u76D4"
+    category: Ver300
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7126
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9127
+    displayName: Ver300 02
+    description: "\u3010Ver300\u3011\u5934\u76D4"
+    category: Ver300
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7127
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9128
+    displayName: Ver300 03
+    description: "\u3010Ver300\u3011\u5934\u76D4"
+    category: Ver300
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7128
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9129
+    displayName: Ver300 04
+    description: "\u3010Ver300\u3011\u5934\u76D4"
+    category: Ver300
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7129
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9130
+    displayName: Ver300 05
+    description: "\u3010Ver300\u3011\u5934\u76D4"
+    category: Ver300
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7130
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9131
+    displayName: Ver300 06
+    description: "\u3010Ver300\u3011\u5934\u76D4"
+    category: Ver300
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7131
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9132
+    displayName: Ver300 07
+    description: "\u3010Ver300\u3011\u5934\u76D4"
+    category: Ver300
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7132
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9133
+    displayName: Ver300 08
+    description: "\u3010Ver300\u3011\u5934\u76D4"
+    category: Ver300
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7133
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9134
+    displayName: Ver300 09
+    description: "\u3010Ver300\u3011\u5934\u76D4"
+    category: Ver300
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7134
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9135
+    displayName: Ver300 10
+    description: "\u3010Ver300\u3011\u5934\u76D4"
+    category: Ver300
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7135
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9136
+    displayName: CareerSet Mage 01
+    description: "\u3010CareerSet\u3011\u5934\u76D4"
+    category: CareerSet
+    slot: 7
+    parts:
+    - nodeType: 7
       partId: 7136
-    careers: 00000000
+    hideHair: 0
+    careers: 
     stats:
       maxHp: 5
-      attack: 6
+      attack: 0
       defense: 2
-  - id: 7331
-    displayName: "\u661F\u8F89\u957F\u888D"
-    description: "\u3010\u53F2\u8BD7\u3011\u6DF1\u84DD\u957F\u888D\u4EE5\u91D1\u7EBF\u6536\u8FB9\uFF0C\u636E\u8BF4\u6BCF\u4E00\u9488\u90FD\u7F1D\u8FDB\u4E86\u4E00\u53E5\u5492\u6587\u3002"
-    slot: 8
-    parts:
-    - nodeType: 1
-      partId: 5180
-    - nodeType: 13
-      partId: 5185
-    - nodeType: 14
-      partId: 5190
-    - nodeType: 15
-      partId: 6070
-    - nodeType: 16
-      partId: 6075
-    careers: 00000000
-    stats:
-      maxHp: 15
-      attack: 7
-      defense: 3
-  - id: 7361
-    displayName: "\u661F\u591C\u6597\u7BF7"
-    description: "\u3010\u53F2\u8BD7\u3011\u591C\u8272\u822C\u7684\u6597\u7BF7\u4E0A\u6563\u843D\u7740\u91D1\u8272\u661F\u70B9\uFF0C\u5C55\u5F00\u65F6\u4EFF\u4F5B\u62AB\u7740\u6574\u7247\u661F\u7A7A\u3002"
-    slot: 17
-    parts:
-    - nodeType: 9
-      partId: 9034
-    careers: 00000000
-    stats:
-      maxHp: 8
-      attack: 6
-      defense: 1
-  - id: 7401
-    displayName: "\u9AA8\u89D2\u515C\u5E3D"
-    description: "\u3010\u53F2\u8BD7\u3011\u7D2B\u8272\u515C\u5E3D\u989D\u524D\u70D9\u7740\u4E00\u679A\u53D1\u5149\u7684\u5951\u7EA6\u4E4B\u773C\uFF0C\u4E24\u4FA7\u4F38\u51FA\u517D\u9AA8\u957F\u89D2\u3002"
+  - id: 9137
+    displayName: CareerSet Ranger 01
+    description: "\u3010CareerSet\u3011\u5934\u76D4"
+    category: CareerSet
     slot: 7
     parts:
-    - nodeType: 2
+    - nodeType: 7
+      partId: 7137
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9138
+    displayName: CareerSet Samurai 01
+    description: "\u3010CareerSet\u3011\u5934\u76D4"
+    category: CareerSet
+    slot: 7
+    parts:
+    - nodeType: 7
+      partId: 7138
+    hideHair: 0
+    careers: 
+    stats:
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9139
+    displayName: CareerSet Summoner 01
+    description: "\u3010CareerSet\u3011\u5934\u76D4"
+    category: CareerSet
+    slot: 7
+    parts:
+    - nodeType: 7
       partId: 7139
-    careers: 01000000
+    hideHair: 0
+    careers: 
     stats:
-      maxHp: 20
-      attack: 3
-      defense: 3
-  - id: 7431
-    displayName: "\u5951\u7EA6\u6CD5\u888D"
-    description: "\u3010\u53F2\u8BD7\u3011\u80F8\u524D\u7EE3\u7740\u53EC\u5524\u6CD5\u5370\u7684\u7D2B\u8272\u957F\u888D\uFF0C\u8170\u95F4\u7CFB\u7740\u9AA8\u73E0\u4E32\u6210\u7684\u8170\u5E26\u3002"
-    slot: 8
+      maxHp: 5
+      attack: 0
+      defense: 2
+  - id: 9140
+    displayName: CareerSet Warrior 01
+    description: "\u3010CareerSet\u3011\u5934\u76D4"
+    category: CareerSet
+    slot: 7
     parts:
-    - nodeType: 1
-      partId: 5183
-    - nodeType: 13
-      partId: 5188
-    - nodeType: 14
-      partId: 5193
-    - nodeType: 15
-      partId: 6073
-    - nodeType: 16
-      partId: 6078
-    careers: 01000000
+    - nodeType: 7
+      partId: 7140
+    hideHair: 0
+    careers: 
     stats:
-      maxHp: 38
-      attack: 3
-      defense: 4
-  - id: 7461
-    displayName: "\u53EC\u5524\u6CD5\u9635"
-    description: "\u3010\u53F2\u8BD7\u3011\u5728\u53EC\u5524\u5E08\u8EAB\u540E\u7F13\u7F13\u65CB\u8F6C\u7684\u9752\u8272\u6CD5\u9635\uFF0C\u5F02\u754C\u7684\u751F\u7075\u6B63\u4ECE\u4E2D\u6CE8\u89C6\u7740\u8FD9\u8FB9\u3002"
-    slot: 17
-    parts:
-    - nodeType: 9
-      partId: 9037
-    careers: 01000000
-    stats:
-      maxHp: 30
-      attack: 4
-      defense: 1
+      maxHp: 5
+      attack: 0
+      defense: 2

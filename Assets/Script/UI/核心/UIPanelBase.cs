@@ -159,7 +159,8 @@ public class UIPanelBase : MonoBehaviour, IPoolableUI
 
     // ---- IPoolableUI：配合 UIcol 对象池自动显示 / 隐藏 ----
 
-    public void OnSpawned()
+    /// <summary>生成时默认直接显示；嵌在别的面板里、要等点击才打开的子面板可以重写</summary>
+    public virtual void OnSpawned()
     {
         Show();
     }

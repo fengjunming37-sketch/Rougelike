@@ -24,6 +24,8 @@ public class CardDataBase : ScriptableObject
     public int cost;
     public CardType cardType;
     public int price;
+    [Tooltip("卡图（39x58 像素图，不随表格同步，重新生成卡牌时会保留）")]
+    public Sprite cardArt;
 
 
 

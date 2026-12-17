@@ -1,0 +1,72 @@
+﻿装备ID,类别,名称,最大生命,攻击力,防御力,部位,Resources路径
+8000,ChosunSet,ChosunSet 001,10,0,3,护甲,UnitParts/Armor/ChosunSet/Armor_Body_001
+8001,ChosunSet,ChosunSet 002,10,0,3,护甲 左肩甲 右肩甲,UnitParts/Armor/ChosunSet/Armor_Body_002
+8002,ChosunSet,ChosunSet 003,10,0,3,护甲 左肩甲 右肩甲,UnitParts/Armor/ChosunSet/Armor_Body_003
+8003,ChosunSet,ChosunSet 004,10,0,3,护甲 左肩甲 右肩甲,UnitParts/Armor/ChosunSet/Armor_Body_004
+8004,ChosunSet,ChosunSet 005,10,0,3,护甲 左肩甲 右肩甲,UnitParts/Armor/ChosunSet/Armor_Body_005
+8013,Elf,Elf 01,10,0,3,左肩甲 右肩甲,UnitParts/Armor/Elf/Elf_Armor_01
+8014,Elf,Elf 02,10,0,3,护甲 左肩甲 右肩甲,UnitParts/Armor/Elf/Elf_Armor_02
+8015,Elf,Elf 03,10,0,3,左肩甲 右肩甲,UnitParts/Armor/Elf/Elf_Armor_03
+8016,Elf,Elf 04,10,0,3,护甲 左肩甲 右肩甲,UnitParts/Armor/Elf/Elf_Armor_04
+8017,Elf,Elf 05,10,0,3,左肩甲,UnitParts/Armor/Elf/Elf_Armor_05
+8018,Elf,Elf 06,10,0,3,护甲 左肩甲 右肩甲,UnitParts/Armor/Elf/Elf_Armor_06
+8019,Elf,Elf 07,10,0,3,护甲 左肩甲 右肩甲,UnitParts/Armor/Elf/Elf_Armor_07
+8020,Elf,Elf 08,10,0,3,左肩甲 右肩甲,UnitParts/Armor/Elf/Elf_Armor_08
+8021,Elf,Elf 09,10,0,3,左肩甲 右肩甲,UnitParts/Armor/Elf/Elf_Armor_09
+8022,Elf,Elf 10,10,0,3,护甲 左肩甲 右肩甲,UnitParts/Armor/Elf/Elf_Armor_10
+8023,Elf,Elf 11,10,0,3,左肩甲 右肩甲,UnitParts/Armor/Elf/Elf_Armor_11
+8024,Elf,Elf 12,10,0,3,护甲 左肩甲 右肩甲,UnitParts/Armor/Elf/Elf_Armor_12
+8025,Elf,Elf 13,10,0,3,护甲 左肩甲,UnitParts/Armor/Elf/Elf_Armor_13
+8026,Elf,Elf 14,10,0,3,左肩甲 右肩甲,UnitParts/Armor/Elf/Elf_Armor_14
+8027,Elf,Elf 15,10,0,3,左肩甲 右肩甲,UnitParts/Armor/Elf/Elf_Armor_15
+8028,Elf,Elf 16,10,0,3,护甲 左肩甲 右肩甲,UnitParts/Armor/Elf/Elf_Armor_16
+8029,Elf,Elf 17,10,0,3,左肩甲 右肩甲,UnitParts/Armor/Elf/Elf_Armor_17
+8030,Elf,Elf 18,10,0,3,护甲 左肩甲 右肩甲,UnitParts/Armor/Elf/Elf_Armor_18
+8031,Elf,Elf 19,10,0,3,左肩甲 右肩甲,UnitParts/Armor/Elf/Elf_Armor_19
+8032,Legacy,Legacy 1,10,0,3,护甲 左肩甲 右肩甲,UnitParts/Armor/Legacy/Armor_1
+8033,Legacy,Legacy 2,10,0,3,护甲 左肩甲 右肩甲,UnitParts/Armor/Legacy/Armor_2
+8034,Legacy,Legacy 3,10,0,3,护甲 左肩甲 右肩甲,UnitParts/Armor/Legacy/Armor_3
+8035,Legacy,Legacy 4,10,0,3,护甲 左肩甲 右肩甲,UnitParts/Armor/Legacy/Armor_4
+8036,Legacy,Legacy 5,10,0,3,护甲,UnitParts/Armor/Legacy/Armor_5
+8037,Legacy,Legacy 6,10,0,3,护甲,UnitParts/Armor/Legacy/Armor_6
+8038,Legacy,Legacy 7,10,0,3,护甲,UnitParts/Armor/Legacy/Armor_7
+8039,Legacy,Legacy 8,10,0,3,护甲 左肩甲 右肩甲,UnitParts/Armor/Legacy/Armor_8
+8040,MS_Orc,MS_Orc 01,10,0,3,护甲 左肩甲,UnitParts/Armor/MS_Orc/Orc_Armor_01
+8041,MS_Orc,MS_Orc 02,10,0,3,护甲 左肩甲 右肩甲,UnitParts/Armor/MS_Orc/Orc_Armor_02
+8042,MS_Orc,MS_Orc 03,10,0,3,护甲 左肩甲,UnitParts/Armor/MS_Orc/Orc_Armor_03
+8043,MS_Orc,MS_Orc 04,10,0,3,护甲,UnitParts/Armor/MS_Orc/Orc_Armor_04
+8044,PaladinSet,PaladinSet 01,10,0,3,护甲,UnitParts/Armor/PaladinSet/Armor_Body_01
+8045,PaladinSet,PaladinSet 02,10,0,3,护甲,UnitParts/Armor/PaladinSet/Armor_Body_02
+8046,PaladinSet,PaladinSet 03,10,0,3,护甲,UnitParts/Armor/PaladinSet/Armor_Body_03
+8047,PaladinSet,PaladinSet 04,10,0,3,护甲,UnitParts/Armor/PaladinSet/Armor_Body_04
+8048,PaladinSet,PaladinSet 05,10,0,3,护甲,UnitParts/Armor/PaladinSet/Armor_Body_05
+8049,PaladinSet,PaladinSet 06,10,0,3,护甲,UnitParts/Armor/PaladinSet/Armor_Body_06
+8050,PaladinSet,PaladinSet 07,10,0,3,护甲 左肩甲 右肩甲,UnitParts/Armor/PaladinSet/Armor_Body_07
+8053,RetroHeroes,RetroHeroes Archer 1,10,0,3,护甲 左肩甲,UnitParts/Armor/RetroHeroes/Armor_Archer_1
+8054,RetroHeroes,RetroHeroes Archer 2,10,0,3,护甲 左肩甲,UnitParts/Armor/RetroHeroes/Armor_Archer_2
+8055,RetroHeroes,RetroHeroes Healer 1,10,0,3,护甲,UnitParts/Armor/RetroHeroes/Armor_Healer_1
+8056,RetroHeroes,RetroHeroes Healer 2,10,0,3,护甲,UnitParts/Armor/RetroHeroes/Armor_Healer_2
+8057,RetroHeroes,RetroHeroes Knight 1,10,0,3,护甲 左肩甲 右肩甲,UnitParts/Armor/RetroHeroes/Armor_Knight_1
+8058,RetroHeroes,RetroHeroes Knight 2,10,0,3,护甲 左肩甲 右肩甲,UnitParts/Armor/RetroHeroes/Armor_Knight_2
+8059,RetroHeroes,RetroHeroes Rogue 1,10,0,3,护甲 左肩甲 右肩甲,UnitParts/Armor/RetroHeroes/Armor_Rogue_1
+8060,RetroHeroes,RetroHeroes Rogue 2,10,0,3,护甲 左肩甲 右肩甲,UnitParts/Armor/RetroHeroes/Armor_Rogue_2
+8061,RetroHeroes,RetroHeroes Sorcerer,10,0,3,护甲,UnitParts/Armor/RetroHeroes/Armor_Sorcerer
+8062,Undead,Undead 01,10,0,3,护甲 左肩甲 右肩甲,UnitParts/Armor/Undead/Undead_Armor_01
+8063,Undead,Undead 02,10,0,3,护甲 左肩甲 右肩甲,UnitParts/Armor/Undead/Undead_Armor_02
+8064,Undead,Undead 03,10,0,3,护甲 左肩甲,UnitParts/Armor/Undead/Undead_Armor_03
+8065,Undead,Undead 04,10,0,3,护甲 左肩甲 右肩甲,UnitParts/Armor/Undead/Undead_Armor_04
+8066,Undead,Undead 05,10,0,3,护甲 左肩甲 右肩甲,UnitParts/Armor/Undead/Undead_Armor_05
+8067,Undead,Undead 06,10,0,3,护甲 左肩甲 右肩甲,UnitParts/Armor/Undead/Undead_Armor_06
+8068,Undead,Undead 07,10,0,3,护甲 左肩甲 右肩甲,UnitParts/Armor/Undead/Undead_Armor_07
+8069,Ver121,Ver121 1,10,0,3,护甲 左肩甲 右肩甲,UnitParts/Armor/Ver121/Normal_Armor1
+8070,Ver300,Ver300 01,10,0,3,护甲 左肩甲 右肩甲,UnitParts/Armor/Ver300/New_Armor_01
+8071,Ver300,Ver300 02,10,0,3,护甲 左肩甲 右肩甲,UnitParts/Armor/Ver300/New_Armor_02
+8072,Ver300,Ver300 03,10,0,3,护甲,UnitParts/Armor/Ver300/New_Armor_03
+8073,Ver300,Ver300 04,10,0,3,护甲 左肩甲,UnitParts/Armor/Ver300/New_Armor_04
+8074,Ver300,Ver300 05,10,0,3,护甲 左肩甲 右肩甲,UnitParts/Armor/Ver300/New_Armor_05
+8075,Ver300,Ver300 06,10,0,3,护甲 左肩甲 右肩甲,UnitParts/Armor/Ver300/New_Armor_06
+8076,Ver300,Ver300 07,10,0,3,护甲 左肩甲 右肩甲,UnitParts/Armor/Ver300/New_Armor_07
+8077,Ver300,Ver300 08,10,0,3,护甲 左肩甲 右肩甲,UnitParts/Armor/Ver300/New_Armor_08
+8078,Ver300,Ver300 09,10,0,3,护甲 左肩甲 右肩甲,UnitParts/Armor/Ver300/New_Armor_09
+8079,Ver300,Ver300 10,10,0,3,护甲 左肩甲 右肩甲,UnitParts/Armor/Ver300/New_Armor_10
+8080,Ver300,Ver300 12,10,0,3,护甲,UnitParts/Armor/Ver300/New_Armor_12

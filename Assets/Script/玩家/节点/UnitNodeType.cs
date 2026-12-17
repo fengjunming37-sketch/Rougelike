@@ -24,6 +24,8 @@ public enum UnitNodeType
     [InspectorName("左鞋")] ShoeLeft,
     [InspectorName("右鞋")] ShoeRight,
     [InspectorName("饰品")] Accessory,
+    [InspectorName("左肩甲")] ShoulderLeft,
+    [InspectorName("右肩甲")] ShoulderRight,
 }
 
 public static class UnitNodeTypeUtil
@@ -49,7 +51,9 @@ public static class UnitNodeTypeUtil
             case UnitNodeType.Cloth: return new[] { "Cloth" };
             case UnitNodeType.Pant: return new[] { "Pant" };
             case UnitNodeType.Helmet: return new[] { "Helmet" };
-            case UnitNodeType.Armor: return new[] { "Armor" };
+            case UnitNodeType.Armor:
+            case UnitNodeType.ShoulderLeft:
+            case UnitNodeType.ShoulderRight: return new[] { "Armor" };
             case UnitNodeType.Back: return new[] { "Back" };
             case UnitNodeType.Weapon: return WeaponCategories;
             case UnitNodeType.Shield: return new[] { "Weapons/Shield" };
@@ -170,6 +174,8 @@ public static class UnitNodeTypeUtil
             case UnitNodeType.ShoeLeft: return "左鞋";
             case UnitNodeType.ShoeRight: return "右鞋";
             case UnitNodeType.Accessory: return "饰品";
+            case UnitNodeType.ShoulderLeft: return "左肩甲";
+            case UnitNodeType.ShoulderRight: return "右肩甲";
             default: return "未指定";
         }
     }

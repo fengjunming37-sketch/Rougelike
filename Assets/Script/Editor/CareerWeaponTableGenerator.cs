@@ -9,7 +9,7 @@ using UnityEngine;
 /// <summary>
 /// 按 Resources/Weapon/{职业}/{类型}/ 下的武器图，生成五个职业的武器装备，写进装备表（EquipmentTable）。
 ///   Warrior / Samurai / Ranger / Mage / Summoner 五个文件夹 → 只能该职业装备的武器
-///   Shared/Shield → 所有职业都能用的盾牌
+///   Shared/Shield → 所有职业都能用的盾牌（暂时关闭，见 IncludeShields）
 ///   Props（啤酒、笔记本之类的道具）不生成
 ///
 /// 装备 ID 按职业分段，同一张图重新生成时保留原 ID（存档只存 ID）：
@@ -29,6 +29,9 @@ public static class CareerWeaponTableGenerator
     private const int ManagedMax = 7000;   // 不含
     private const int BlockSize = 1000;
     private const int ShieldBlock = 6000;
+
+    // 盾牌暂时不用。要恢复：改成 true 再执行一次菜单，装备 ID 和原来一样（6001 起）
+    private static readonly bool IncludeShields = false;
 
     private static readonly string[] TierNames = { "普通", "精良", "稀有", "史诗", "传说" };
     private static readonly float[] TierScale = { 1f, 1.5f, 2f, 2.5f, 3f };
@@ -148,9 +151,12 @@ public static class CareerWeaponTableGenerator
         }
 
         // 通用盾牌
-        List<UnitPartTable.Entry> shields = Collect(parts, "Shared", "Weapons/Shield");
-        Build(new List<List<UnitPartTable.Entry>> { shields }, new List<WeaponKind> { ShieldKind }, ShieldBlock,
-              UnitNodeType.Shield, CareerType.Warrior, false, "通用", oldIdByPart, generated, csvRows);
+        if (IncludeShields)
+        {
+            List<UnitPartTable.Entry> shields = Collect(parts, "Shared", "Weapons/Shield");
+            Build(new List<List<UnitPartTable.Entry>> { shields }, new List<WeaponKind> { ShieldKind }, ShieldBlock,
+                  UnitNodeType.Shield, CareerType.Warrior, false, "通用", oldIdByPart, generated, csvRows);
+        }
 
         kept.AddRange(generated);
         kept.Sort((a, b) => a.id.CompareTo(b.id));

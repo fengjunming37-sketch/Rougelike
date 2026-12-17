@@ -46,11 +46,17 @@ public class EquipmentData
     [TextArea(2, 4)]
     public string description;
 
+    [Tooltip("类别；护甲暂时用图片所在的文件夹名（UnitParts/Armor/{类别}/），武器不填")]
+    public string category;
+
     [Tooltip("装备位：同一个装备位只能穿一件")]
     public UnitNodeType slot = UnitNodeType.None;
 
     [Tooltip("装备图片：穿上后换到角色节点上的图。鞋 / 袖套这类分左右的装备配两条")]
     public List<EquipPart> parts = new List<EquipPart>();
+
+    [Tooltip("只对头盔有效：戴上后隐藏头发（全包的头盔用；草帽、头带这类露头发的不要勾）")]
+    public bool hideHair;
 
     [Tooltip("可穿戴的职业；留空 = 所有职业都能穿")]
     public List<CareerType> careers = new List<CareerType>();
@@ -78,12 +84,17 @@ public class EquipmentData
         }
     }
 
-    /// <summary>图标（从部件表取图）</summary>
+    /// <summary>图标（从部件表取第一张有效的图）</summary>
     public Sprite GetIcon()
     {
-        int partId = IconPartId;
         UnitPartTable table = UnitPartTable.Instance;
-        return partId > 0 && table != null ? table.GetSprite(partId) : null;
+        if (table == null || parts == null) return null;
+
+        for (int i = 0; i < parts.Count; i++)
+        {
+            if (parts[i] != null && parts[i].partId > 0) return table.GetSprite(parts[i].partId, parts[i].nodeType);
+        }
+        return null;
     }
 }
 

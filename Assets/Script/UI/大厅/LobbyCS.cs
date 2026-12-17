@@ -9,7 +9,7 @@ using UnityEngine.UI;
 ///   按钮留空时按 nodeName 在子树里自动查找；节点没 Button 组件会自动补一个
 ///
 /// 点击行为：
-///   面板未打开 → UIcol.Spawn 生成（UIPanelBase 自动 Show）
+///   面板未打开（包括被面板自己的关闭按钮关掉）→ UIcol.Spawn 生成（UIPanelBase 自动 Show）
 ///   面板已打开 → UIcol.Recycle 回收（UIPanelBase 自动 Hide）
 ///
 /// 需要额外点击逻辑时，直接在按钮的 Button.onClick 里挂，不必走本脚本。
@@ -123,16 +123,17 @@ public class LobbyCS : MonoBehaviour
             return;
         }
 
-        // 已打开 → 回收；未打开 → 生成
+        // 面板可能被自己的关闭按钮隐藏了（没走回收），所以看实际有没有显示，不能只看 instance 在不在
+        bool isOpen = e.instance != null && e.instance.activeInHierarchy;
+
         if (e.instance != null)
         {
             UIcol.Instance.Recycle(e.instance);
             e.instance = null;
         }
-        else
-        {
-            e.instance = UIcol.Instance.Spawn(e.panelPrefab);
-        }
+
+        // 已打开 → 上面回收完就算关闭；未打开 → 生成
+        if (!isOpen) e.instance = UIcol.Instance.Spawn(e.panelPrefab);
     }
 }
 

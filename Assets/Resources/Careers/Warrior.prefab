@@ -55,4 +55,4 @@ MonoBehaviour:
     rightWeapon: {fileID: 21300000, guid: 66f6630565a87e0a8d8f729b7f791042, type: 3}
     leftWeapon: {fileID: 0}
     rightShield: {fileID: 0}
-    leftShield: {fileID: 21300000, guid: 593e038a6bf9fe397da880f3a7bea788, type: 3}
+    leftShield: {fileID: 0}

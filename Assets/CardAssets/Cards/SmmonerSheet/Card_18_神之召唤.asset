@@ -19,3 +19,4 @@ MonoBehaviour:
   cost: 9
   cardType: 1
   price: 0
+  cardArt: {fileID: 21300000, guid: 5e6878c3776a1e941b7a010fdc3cc9f1, type: 3}
